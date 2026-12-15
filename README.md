@@ -8,7 +8,7 @@ built from English Wikipedia and shipped as a single-file [Relate](https://relat
 ## Data source
 
 [`scripts/cartoons_graph.py`](scripts/cartoons_graph.py) builds the graph from Wikipedia's
-MediaWiki API. It reads:
+MediaWiki API, reading two sets of pages.
 
 - the ten "United States network television schedule (daytime)" pages from 1980–81 to
   1989–90: every show each season lists under ABC, CBS and NBC, and whether it sat in the
@@ -17,9 +17,9 @@ MediaWiki API. It reads:
   subcategories) and "Category:First-run syndicated animated television series" whose
   infobox or debut category puts its run in 1980 to 1989.
 
-From each show's infobox and cast section it takes the studios, distributors, creators,
-developers, composers, source work and its maker, genres, networks, voice actors and the
-characters they played. Non-animated shows, season pages and episode lists are dropped.
+The builder takes each show's studios, distributors, creators, developers, composers,
+source work and its maker, genres, networks, voice actors and their characters from the
+infobox and cast section. The build drops non-animated shows, season pages and episode lists.
 
 ```bash
 python3 scripts/cartoons_graph.py build    # writes data/graph.json; standard library only
@@ -73,14 +73,14 @@ revision ids are in `graph.json` under `provenance.schedules`.
 **Known gaps.** The cast parser reads bulleted cast lists, so a show whose cast is a table
 or prose has voice actors from its infobox and no characters. Twelve character keys still
 carry wiki markup, such as `ALF]] @ ALF: The Animated Series`, where a link held a comma or
-"and". A few `Source` nodes are infobox prose rather than works, such as `A concept`, and
+"and". A few `Source` nodes hold infobox prose, such as `A concept`, and
 one has an empty key.
 
 ## The Relate store
 
 [`data/cartoons.rl`](data/cartoons.rl) is `graph.json` written into one Relate file, with a
 uniqueness constraint on `key` for each label. The export uses the `relate-db` Python
-client, pinned to 1.6.0 (see [decisions.md](decisions.md)):
+client, pinned to 1.6.0 for the reasons in [decisions.md](decisions.md).
 
 ```bash
 uv run --no-project --with relate-db==1.6.0 python3 scripts/cartoons_graph.py export
@@ -108,7 +108,7 @@ or a push.
 
 Each query below runs against `data/cartoons.rl`; the end-to-end tests run every one.
 
-The busiest voices of the decade:
+Query 1 lists the busiest voices of the decade.
 
 ```cypher
 MATCH (p:Person)-[:VOICED_IN]->(s:Show)
@@ -120,7 +120,7 @@ LIMIT 10
 Frank Welker leads with 81 shows, then Peter Cullen (36), Don Messick (35) and Michael
 Bell (30).
 
-Shows linked by the voice actors they share:
+Query 2 ranks pairs of shows by their shared voice actors.
 
 ```cypher
 MATCH (a:Show)<-[:VOICED_IN]-(p:Person)-[:VOICED_IN]->(b:Show)
@@ -132,7 +132,7 @@ LIMIT 10
 
 *The Flintstone Kids* and *The Smurfs* share 17; *G.I. Joe* and *The Transformers* share 9.
 
-One season's Saturday morning lineup per network:
+Query 3 gives each network's Saturday morning lineup for the 1985–86 season.
 
 ```cypher
 MATCH (s:Show)-[a:AIRED_IN]->(:Season {start_year: 1985})
@@ -141,7 +141,7 @@ RETURN a.network AS network, count(s) AS shows, collect(s.name) AS saturday_line
 ORDER BY network
 ```
 
-The studios behind the most shows:
+Query 4 ranks the studios by show count.
 
 ```cypher
 MATCH (s:Show)-[:PRODUCED_BY]->(st:Studio)
@@ -152,7 +152,7 @@ LIMIT 10
 
 Hanna-Barbera leads with 55, then DIC Entertainment (33) and Marvel Productions (25).
 
-Cartoons sold from a toy box:
+Query 5 lists the shows based on Hasbro, Mattel and Tonka toy lines.
 
 ```cypher
 MATCH (s:Show)-[:BASED_ON]->(:Source)-[:MADE_BY]->(m:Maker)
@@ -161,7 +161,7 @@ RETURN m.name AS toy_maker, collect(DISTINCT s.name) AS shows
 ORDER BY toy_maker
 ```
 
-Characters that crossed into several shows, and who voiced them:
+Query 6 finds characters in three or more shows, with their voice actors.
 
 ```cypher
 MATCH (c:Character)-[:APPEARS_IN]->(s:Show)
@@ -173,7 +173,7 @@ ORDER BY shows DESC, character
 LIMIT 10
 ```
 
-Where a fact came from:
+Query 7 traces one fact to its Wikipedia page and revision.
 
 ```cypher
 MATCH (:Person {name: 'Peter Cullen'})-[r:VOICED_IN]->(s:Show {name: 'The Transformers'})
@@ -193,7 +193,7 @@ RETURN s.url AS page, s.revid AS revision, r.source AS fact_from
 ## License
 
 The code is Apache 2.0 ([LICENSE](LICENSE)). The facts in `data/graph.json` and
-`data/cartoons.rl` are derived from English Wikipedia and are available under
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each show's `url` and
-`revid` name the article and revision they came from. The builder came from
+`data/cartoons.rl` derive from English Wikipedia under the
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license; each show's `url` and
+`revid` name its source article and revision. The builder's origin is
 peopleforrester/neo4j-learning at commit `d7309d5`.
