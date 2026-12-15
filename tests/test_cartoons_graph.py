@@ -1,0 +1,285 @@
+# ABOUTME: Unit tests for the 1980s cartoons graph builder's wikitext parsing, graph derivation and export statements.
+# ABOUTME: Fixtures are trimmed real wikitext shapes; no network, Wikipedia or Relate store is touched.
+import contextlib
+import io
+import pathlib
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import cartoons_graph as cg  # noqa: E402
+
+SCHEDULE = """==Schedule==
+===Saturday===
+{| class="wikitable"
+| ''[[The Smurfs (1981 TV series)|The Smurfs]]''
+| ''[[Saturday Supercade]]''
+|}
+===Sunday===
+| ''[[Meet the Press]]''
+==By network==
+===[[American Broadcasting Company|ABC]]===
+{{col-begin}}
+'''Returning series'''
+*''[[The Littles]]''
+*''[[General Hospital]]''
+'''New Series'''
+*'''''[[Mighty Orbots]]'''''
+'''Not Returning From 1983-84'''
+*''[[Pac-Man (TV series)|Pac-Man]]''
+{{col-end}}
+
+===[[CBS]]===
+'''Returning series'''
+*''[[Saturday Supercade]]''
+===[[NBC]]===
+'''New series'''
+*''[[The Smurfs (1981 TV series)|The Smurfs]]'' {{small|(reruns)}}
+==See also==
+"""
+
+ARTICLE = """{{Short description|American animated series}}
+{{Infobox television
+| image = [[File:Logo.png|250px]]
+| genre = [[Animation|Animated]] [[Science fiction]]
+| creator = [[Bob Budiansky]]
+| based_on = {{based on|[[Transformers (toy line)|Transformers]]|[[Hasbro]]}}
+| voices = {{plainlist|
+* [[Peter Cullen]]
+* [[Frank Welker]]
+* Chris Latta
+}}
+| composer = [[Johnny Douglas (composer)|Johnny Douglas]]
+| network = [[First-run syndication|Syndication]]
+| company = [[Sunbow Productions]]<br />[[Marvel Productions]]<br>[[Toei Animation]]
+| num_episodes = 98<ref>cite</ref>
+| first_aired = {{Start date|1984|9|17}}
+| last_aired = {{End date|1987|11|11}}
+}}
+'''''The Transformers''''' is an animated series.
+
+== Voice cast ==
+* [[Peter Cullen]] as [[Optimus Prime]], Ironhide
+* [[Frank Welker]] as [[Megatron]], Soundwave
+* [[Grimlock]] (voiced by [[Gregg Berger]])
+* Starscream – voiced by Chris Latta
+* Narrator – [[Victor Caroli]]
+
+== Production ==
+* [[Someone Else]] as a producer note that is not cast
+"""
+
+
+def transformers_graph() -> dict:
+    show = cg.show_record("The Transformers (TV series)", ARTICLE, [], revid=123)
+    return cg.build_graph(
+        [show],
+        airings=[("The Transformers (TV series)", "Syndication", "1984–85", False)],
+    )
+
+
+class ScheduleTest(unittest.TestCase):
+    def test_by_network_keeps_current_season_and_drops_not_returning(self):
+        nets = cg.by_network(SCHEDULE)
+        self.assertEqual(nets["ABC"], ["The Littles", "General Hospital", "Mighty Orbots"])
+        self.assertEqual(nets["CBS"], ["Saturday Supercade"])
+        self.assertEqual(nets["NBC"], ["The Smurfs (1981 TV series)"])
+
+    def test_section_links_reads_only_the_named_section(self):
+        self.assertEqual(
+            cg.section_links(SCHEDULE, "Saturday"),
+            {"The Smurfs (1981 TV series)", "Saturday Supercade"},
+        )
+
+
+class ArticleTest(unittest.TestCase):
+    def setUp(self):
+        self.box = cg.infobox(ARTICLE)
+
+    def test_infobox_is_brace_aware(self):
+        self.assertTrue(self.box["num_episodes"].startswith("98"))
+        self.assertIn("Chris Latta", self.box["voices"])
+        self.assertEqual(self.box["company"].count("[["), 3)
+
+    def test_names_prefers_link_targets_and_keeps_plain_items(self):
+        self.assertEqual(
+            cg.names(self.box["voices"]), ["Peter Cullen", "Frank Welker", "Chris Latta"]
+        )
+        self.assertEqual(
+            cg.names(self.box["company"]),
+            ["Sunbow Productions", "Marvel Productions", "Toei Animation"],
+        )
+        self.assertEqual(cg.names(self.box["composer"]), ["Johnny Douglas (composer)"])
+
+    def test_years_from_date_templates(self):
+        self.assertEqual(cg.year(self.box["first_aired"]), 1984)
+        self.assertEqual(cg.year(self.box["last_aired"]), 1987)
+        self.assertEqual(cg.number(self.box["num_episodes"]), 98)
+
+    def test_cast_lines_parse_three_shapes_and_validate_dash_form(self):
+        cast = cg.cast(ARTICLE, known_actors={"Peter Cullen", "Frank Welker", "Chris Latta"})
+        self.assertIn(("Peter Cullen", "Optimus Prime", "Optimus Prime"), cast)
+        self.assertIn(("Peter Cullen", "Ironhide", None), cast)
+        self.assertIn(("Frank Welker", "Megatron", "Megatron"), cast)
+        self.assertIn(("Gregg Berger", "Grimlock", "Grimlock"), cast)
+        self.assertIn(("Chris Latta", "Starscream", None), cast)
+        # A dash line whose actor is not in the infobox is ambiguous and dropped;
+        # lines outside a cast section are never read.
+        self.assertFalse(any(a == "Victor Caroli" for a, _, _ in cast))
+        self.assertFalse(any(a == "Someone Else" for a, _, _ in cast))
+
+    def test_cast_drops_generic_credits(self):
+        text = "== Cast ==\n* [[Frank Welker]] as Additional voices, Announcer #2, Alien #1, Narrator\n"
+        self.assertEqual(cg.cast(text, set()), [])
+
+
+class FilterTest(unittest.TestCase):
+    def test_is_animated_uses_categories_or_genre(self):
+        self.assertTrue(cg.is_animated(["Category:1980s American animated television series"], {}))
+        self.assertTrue(cg.is_animated([], {"genre": "[[Animation|Animated]] comedy"}))
+        self.assertFalse(
+            cg.is_animated(["Category:American soap operas"], {"genre": "[[Soap opera]]"})
+        )
+
+    def test_network_and_genre_names_merge_variants_and_drop_noise(self):
+        for raw in ("Syndicated", "First run syndication", "first-run syndication"):
+            self.assertEqual(cg.network_name(raw), "Syndication")
+        self.assertEqual(cg.network_name("The Disney Channel"), "Disney Channel")
+        self.assertEqual(cg.network_name("American Broadcasting Company"), "ABC")
+        self.assertIsNone(cg.network_name("Disney DVD"))
+        self.assertIsNone(cg.network_name("Disney+"))
+        self.assertEqual(cg.genre_name("Children's television series"), "Children's")
+        self.assertEqual(cg.genre_name("Comedy-drama"), cg.genre_name("Comedy drama"))
+        self.assertIsNone(cg.genre_name("Cartoon series"))
+
+    def test_is_series_page_drops_season_and_list_pages(self):
+        self.assertTrue(cg.is_series_page("Teenage Mutant Ninja Turtles (1987 TV series)"))
+        self.assertFalse(
+            cg.is_series_page("Teenage Mutant Ninja Turtles (1987 TV series) season 1")
+        )
+        self.assertFalse(cg.is_series_page("List of DuckTales episodes"))
+
+    def test_aired_in_80s_uses_years_then_debut_categories(self):
+        self.assertTrue(cg.aired_in_80s({"first_year": 1983, "last_year": 1985}, []))
+        self.assertTrue(cg.aired_in_80s({"first_year": 1977, "last_year": 1984}, []))
+        self.assertFalse(cg.aired_in_80s({"first_year": 1992, "last_year": 1995}, []))
+        self.assertFalse(cg.aired_in_80s({"first_year": 1975, "last_year": 1978}, []))
+        debut = ["Category:1986 American animated television series debuts"]
+        self.assertTrue(cg.aired_in_80s({"first_year": None, "last_year": None}, debut))
+        self.assertFalse(cg.aired_in_80s({"first_year": None, "last_year": None}, []))
+
+
+class BuildGraphTest(unittest.TestCase):
+    def test_build_graph_links_shows_people_studios_and_characters(self):
+        graph = transformers_graph()
+        keys = {(n["label"], n["key"]) for n in graph["nodes"]}
+        self.assertIn(("Show", "The Transformers (TV series)"), keys)
+        self.assertIn(("Person", "Frank Welker"), keys)
+        self.assertIn(("Studio", "Sunbow Productions"), keys)
+        self.assertIn(("Character", "Megatron"), keys)
+        # An unlinked character is scoped to its show so equal names never merge.
+        self.assertIn(("Character", "Ironhide @ The Transformers (TV series)"), keys)
+        self.assertIn(("Source", "Transformers (toy line)"), keys)
+        rels = {(r["type"], r["from"], r["to"]) for r in graph["rels"]}
+        self.assertIn(("VOICED_IN", "Frank Welker", "The Transformers (TV series)"), rels)
+        self.assertIn(("VOICES", "Frank Welker", "Megatron"), rels)
+        self.assertIn(("APPEARS_IN", "Megatron", "The Transformers (TV series)"), rels)
+        self.assertIn(("PRODUCED_BY", "The Transformers (TV series)", "Toei Animation"), rels)
+        self.assertIn(("CREATED", "Bob Budiansky", "The Transformers (TV series)"), rels)
+        self.assertIn(("BASED_ON", "The Transformers (TV series)", "Transformers (toy line)"), rels)
+        self.assertIn(("AIRED_ON", "The Transformers (TV series)", "Syndication"), rels)
+        # Hasbro is the toy line's maker, not a source work, so it is not a Source node.
+        self.assertNotIn(("Source", "Hasbro"), keys)
+
+    def test_show_carries_its_page_and_revision(self):
+        graph = transformers_graph()
+        show = next(n for n in graph["nodes"] if n["label"] == "Show")
+        self.assertEqual(
+            show["props"]["url"], "https://en.wikipedia.org/wiki/The_Transformers_%28TV_series%29"
+        )
+        self.assertEqual(show["props"]["revid"], 123)
+        voiced = next(r for r in graph["rels"] if r["type"] == "VOICED_IN")
+        self.assertEqual(voiced["props"]["source"], show["props"]["url"])
+
+
+class ExportStatementsTest(unittest.TestCase):
+    def setUp(self):
+        self.graph = transformers_graph()
+        self.statements = cg.export_statements(self.graph)
+
+    def test_constraints_come_first_one_per_label(self):
+        constraints = [c for c, _ in self.statements if c.startswith("CREATE CONSTRAINT")]
+        self.assertEqual(len(constraints), len(cg.LABELS))
+        self.assertEqual([c for c, _ in self.statements[: len(cg.LABELS)]], constraints)
+        self.assertIn(
+            "CREATE CONSTRAINT cartoon_show_key IF NOT EXISTS FOR (n:Show) REQUIRE n.key IS UNIQUE",
+            constraints,
+        )
+
+    def test_every_node_and_relationship_is_written_once(self):
+        node_rows = [
+            row
+            for c, p in self.statements
+            if c.startswith("UNWIND") and "MERGE (n:" in c
+            for row in p["rows"]
+        ]
+        rel_rows = [
+            row for c, p in self.statements if "MERGE (a)-[r:" in c for row in p["rows"]
+        ]
+        self.assertEqual(len(node_rows), len(self.graph["nodes"]))
+        self.assertEqual(len(rel_rows), len(self.graph["rels"]))
+
+    def test_nodes_are_written_before_relationships(self):
+        kinds = ["rel" if "MERGE (a)-[r:" in c else "other" for c, _ in self.statements]
+        self.assertEqual(kinds, sorted(kinds, key=lambda k: k == "rel"))
+
+    def test_relationship_statement_names_its_labels_and_type(self):
+        self.assertIn(
+            "UNWIND $rows AS row MATCH (a:Person {key: row.a}) MATCH (b:Character {key: row.b}) "
+            "MERGE (a)-[r:VOICES]->(b) SET r += row.props",
+            [c for c, _ in self.statements],
+        )
+
+    def test_large_groups_are_split_into_batches_of_2000(self):
+        graph = {
+            "nodes": [],
+            "rels": [
+                {"type": "VOICED_IN", "from_label": "Person", "from": f"p{i}",
+                 "to_label": "Show", "to": "s", "props": {}}
+                for i in range(4500)
+            ],
+        }
+        sizes = [len(p["rows"]) for c, p in cg.export_statements(graph) if "rows" in p]
+        self.assertEqual(sizes, [2000, 2000, 500])
+
+    def test_unknown_label_and_odd_type_are_refused(self):
+        with self.assertRaisesRegex(cg.CartoonsError, "not one of"):
+            cg.export_statements(
+                {"nodes": [{"label": "Robot", "key": "x", "props": {}}], "rels": []}
+            )
+        with self.assertRaisesRegex(cg.CartoonsError, "not a plain name"):
+            cg.export_statements(
+                {"nodes": [], "rels": [{"type": "X]->() DETACH DELETE (", "from_label": "Show",
+                                        "from": "a", "to_label": "Show", "to": "b", "props": {}}]}
+            )
+
+
+class MainTest(unittest.TestCase):
+    def test_export_without_graph_json_fails_with_a_clear_message(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            missing = pathlib.Path(tmp) / "graph.json"
+            err = io.StringIO()
+            with mock.patch.object(cg, "OUT", missing), mock.patch.object(
+                cg, "REPO", pathlib.Path(tmp)
+            ), contextlib.redirect_stderr(err):
+                code = cg.main(["export"])
+        self.assertEqual(code, 1)
+        self.assertEqual(err.getvalue(), "error: graph.json is missing; run build first\n")
+
+
+if __name__ == "__main__":
+    unittest.main()

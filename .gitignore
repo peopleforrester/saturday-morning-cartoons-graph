@@ -1,0 +1,4 @@
+# The Wikipedia response cache and scratch stores; data/ holds the committed outputs.
+/tmp/
+__pycache__/
+/data/.*.partial.rl

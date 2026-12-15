@@ -1,0 +1,85 @@
+# ABOUTME: Checks the committed data/graph.json holds together and the README's model tables match its counts.
+# ABOUTME: Reads files from the checkout only; standard library, no network or Relate store.
+import collections
+import json
+import pathlib
+import re
+import sys
+import unittest
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import cartoons_graph as cg  # noqa: E402
+
+GRAPH = json.loads((ROOT / "data" / "graph.json").read_text(encoding="utf-8"))
+README = (ROOT / "README.md").read_text(encoding="utf-8")
+
+
+class GraphJsonTest(unittest.TestCase):
+    def test_labels_are_the_exported_ones_and_keys_are_unique(self):
+        self.assertLessEqual({n["label"] for n in GRAPH["nodes"]}, set(cg.LABELS))
+        keys = [(n["label"], n["key"]) for n in GRAPH["nodes"]]
+        self.assertEqual(len(keys), len(set(keys)))
+
+    def test_every_relationship_joins_two_nodes_in_the_file(self):
+        keys = {(n["label"], n["key"]) for n in GRAPH["nodes"]}
+        for r in GRAPH["rels"]:
+            self.assertIn((r["from_label"], r["from"]), keys)
+            self.assertIn((r["to_label"], r["to"]), keys)
+
+    def test_every_show_names_its_page_and_revision(self):
+        shows = [n["props"] for n in GRAPH["nodes"] if n["label"] == "Show"]
+        self.assertTrue(shows)
+        for props in shows:
+            with self.subTest(show=props["name"]):
+                self.assertTrue(props["url"].startswith("https://en.wikipedia.org/wiki/"))
+                self.assertIsInstance(props["revid"], int)
+
+    def test_provenance_names_each_schedule_revision_and_the_license(self):
+        schedules = GRAPH["provenance"]["schedules"]
+        self.assertEqual(list(schedules), cg.SEASONS)
+        for season, page in schedules.items():
+            self.assertEqual(
+                page["title"], f"{season} United States network television schedule (daytime)"
+            )
+            self.assertIsInstance(page["revid"], int)
+        self.assertIn("CC BY-SA 4.0", GRAPH["provenance"]["license"])
+
+
+class ReadmeModelTest(unittest.TestCase):
+    def test_label_table_matches_graph_json(self):
+        counts = collections.Counter(n["label"] for n in GRAPH["nodes"])
+        table = {
+            m.group(1): int(m.group(2).replace(",", ""))
+            for m in re.finditer(r"^\| `(\w+)` \| ([\d,]+) \|", README, re.MULTILINE)
+        }
+        self.assertEqual(table, dict(counts))
+
+    def test_relationship_table_matches_graph_json(self):
+        counts = collections.Counter(
+            (r["from_label"], r["type"], r["to_label"]) for r in GRAPH["rels"]
+        )
+        table = {
+            (m.group(1), m.group(2), m.group(3)): int(m.group(4).replace(",", ""))
+            for m in re.finditer(
+                r"^\| `\(:(\w+)\)-\[:(\w+)\]->\(:(\w+)\)` \| ([\d,]+) \|", README, re.MULTILINE
+            )
+        }
+        self.assertEqual(table, dict(counts))
+
+    def test_headline_counts_match_graph_json(self):
+        counts = collections.Counter(n["label"] for n in GRAPH["nodes"])
+        line = (
+            f"{counts['Show']:,} shows, {counts['Person']:,} people, "
+            f"{counts['Character']:,} characters, {counts['Studio']:,} studios and "
+            f"{len(GRAPH['rels']):,} relationships"
+        )
+        self.assertIn(line, " ".join(README.split()))
+
+    def test_readme_has_sample_queries(self):
+        self.assertGreaterEqual(len(re.findall(r"^```cypher$", README, re.MULTILINE)), 5)
+
+
+if __name__ == "__main__":
+    unittest.main()
