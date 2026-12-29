@@ -286,7 +286,11 @@ def _characters(fragment: str) -> list[tuple[str, str | None]]:
             or re.search(r"\[\[|\]\]|\{\{|\}\}", name)
         ):
             continue
-        out.append((name, clean_target(link.group(1)) if link else None))
+        # A link to a section (`[[List of Archie Comics characters#Miss Geraldine Grundy|...]]`)
+        # names a list or group, not the character's own page, so the character is left
+        # unlinked and keyed by its name within the show.
+        page = link.group(1) if link and "#" not in link.group(1) else None
+        out.append((name, clean_target(page) if page else None))
     return out
 
 

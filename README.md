@@ -1,7 +1,7 @@
 # saturday-morning-cartoons-graph
 1980s US Saturday morning cartoons: shows, studios, networks, air years and the voice actors who link them. A Relate showcase.
 
-The graph has 248 shows, 1,280 people, 2,044 characters, 229 studios and 8,837 relationships,
+The graph has 248 shows, 1,280 people, 2,048 characters, 229 studios and 8,841 relationships,
 built from English Wikipedia and shipped as a single-file [Relate](https://relatedb.ai/) store,
 [`data/cartoons.rl`](data/cartoons.rl), that opens with no server.
 
@@ -54,7 +54,7 @@ Every node has a unique `key` (the Wikipedia page title, or a constructed key be
 |---|---|---|
 | `Show` | 248 | `url` and `revid` (the page and revision read), `first_year`, `last_year`, `episodes`, `seasons`, `syndicated` |
 | `Person` | 1,280 | voice actors, creators, developers and composers |
-| `Character` | 2,044 | keyed by its own page when the cast list links one, else `<name> @ <show key>`, so two unrelated characters with one name never merge |
+| `Character` | 2,048 | keyed by its own page when the cast list links one, else `<name> @ <show key>`, so two unrelated characters with one name never merge; a link to a section of a page, such as a list of characters, counts as no link |
 | `Studio` | 229 | production companies and distributors |
 | `Source` | 93 | the work a show is based on: a toy line, comic or book |
 | `Maker` | 107 | who made the source work: Hasbro, Mattel, Charles M. Schulz |
@@ -66,7 +66,7 @@ Every node has a unique `key` (the Wikipedia page title, or a constructed key be
 |---|---|---|
 | `(:Person)-[:VOICED_IN]->(:Show)` | 2,112 | `source` |
 | `(:Person)-[:VOICES]->(:Character)` | 2,125 | `shows` (show keys), `source` |
-| `(:Character)-[:APPEARS_IN]->(:Show)` | 2,083 | `source` |
+| `(:Character)-[:APPEARS_IN]->(:Show)` | 2,087 | `source` |
 | `(:Person)-[:CREATED]->(:Show)` | 185 | `source` |
 | `(:Person)-[:DEVELOPED]->(:Show)` | 142 | `source` |
 | `(:Person)-[:COMPOSED_FOR]->(:Show)` | 359 | `source` |
@@ -84,9 +84,9 @@ every relationship read from a show page carries that page as `source`. Schedule
 revision ids are in `graph.json` under `provenance.schedules`.
 
 **Known gaps.** The cast parser reads bulleted cast lists, so a show whose cast is a table
-or prose has voice actors from its infobox and no characters. A cast link to a section of a
-list page, such as `[[List of Archie Comics characters#Miss Geraldine Grundy|Miss Grundy]]`,
-keys the character by the list page, so two characters linked into one list share a node.
+or prose has voice actors from its infobox and no characters. A cast link to a whole page
+that holds a group, such as `[[Bebop and Rocksteady|Bebop]]` or `[[Ghosts (Pac-Man)|Blinky]]`,
+keys each character by that page, so the group's members share a node.
 
 ## The Relate store
 

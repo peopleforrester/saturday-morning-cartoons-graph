@@ -28,6 +28,14 @@ class GraphJsonTest(unittest.TestCase):
                 self.assertTrue(n["key"].strip())
                 self.assertNotRegex(n["key"], r"\[\[|\]\]|\{\{|\}\}")
 
+    def test_no_character_is_keyed_by_a_list_page_or_a_section_of_one(self):
+        # A character linked to a list or a section of a page is keyed `<name> @ <show>`,
+        # so two characters linked into one list never share a node.
+        for n in GRAPH["nodes"]:
+            if n["label"] == "Character" and " @ " not in n["key"]:
+                with self.subTest(key=n["key"]):
+                    self.assertNotRegex(n["key"], r"#|^List of | characters( and species)?$")
+
     def test_every_relationship_joins_two_nodes_in_the_file(self):
         keys = {(n["label"], n["key"]) for n in GRAPH["nodes"]}
         for r in GRAPH["rels"]:

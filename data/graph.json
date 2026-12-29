@@ -3096,6 +3096,13 @@
   },
   {
    "label": "Character",
+   "key": "Doctor Wily from Mega Man @ Captain N: The Game Master",
+   "props": {
+    "name": "Doctor Wily from Mega Man"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Doctor Wright @ Captain N: The Game Master",
    "props": {
     "name": "Doctor Wright"
@@ -3649,6 +3656,13 @@
   },
   {
    "label": "Character",
+   "key": "Eggplant Wizard from Kid Icarus @ Captain N: The Game Master",
+   "props": {
+    "name": "Eggplant Wizard from Kid Icarus"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Egon Spengler",
    "props": {
     "name": "Egon Spengler"
@@ -3722,6 +3736,13 @@
    "key": "Enchanter Homnibus @ The Smurfs (1981 TV series)",
    "props": {
     "name": "Enchanter Homnibus"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Enik @ Land of the Lost (1974 TV series)",
+   "props": {
+    "name": "Enik"
    }
   },
   {
@@ -6141,9 +6162,9 @@
   },
   {
    "label": "Character",
-   "key": "Kid Icarus (series)",
+   "key": "Kid Icarus from Kid Icarus @ Captain N: The Game Master",
    "props": {
-    "name": "Eggplant Wizard from Kid Icarus"
+    "name": "Kid Icarus from Kid Icarus"
    }
   },
   {
@@ -6484,13 +6505,6 @@
   },
   {
    "label": "Character",
-   "key": "Land of the Lost (1974 TV series) characters and species",
-   "props": {
-    "name": "Enik"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Landor @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "name": "Landor"
@@ -6701,34 +6715,6 @@
   },
   {
    "label": "Character",
-   "key": "List of Archie Comics characters",
-   "props": {
-    "name": "Miss Grundy"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "List of Mega Man characters",
-   "props": {
-    "name": "Doctor Wily from Mega Man"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "List of Sanrio characters",
-   "props": {
-    "name": "Tuxedo Sam"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "List of Star Wars characters",
-   "props": {
-    "name": "Teebo"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Little Chicken @ The Adventures of Raggedy Ann and Andy",
    "props": {
     "name": "Little Chicken"
@@ -6816,6 +6802,13 @@
    "key": "Lorelei @ The Adventures of Raggedy Ann and Andy",
    "props": {
     "name": "Lorelei"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Lothar @ Defenders of the Earth",
+   "props": {
+    "name": "Lothar"
    }
   },
   {
@@ -7116,7 +7109,7 @@
    "label": "Character",
    "key": "Mandrake the Magician",
    "props": {
-    "name": "Lothar"
+    "name": "Mandrake the Magician"
    }
   },
   {
@@ -7670,6 +7663,13 @@
    "key": "Miss Emmy Lou @ Kissyfur",
    "props": {
     "name": "Miss Emmy Lou"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Miss Grundy @ The New Archies",
+   "props": {
+    "name": "Miss Grundy"
    }
   },
   {
@@ -8314,6 +8314,13 @@
    "key": "Mr. Van Pire @ The Plastic Man Comedy/Adventure Show",
    "props": {
     "name": "Mr. Van Pire"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Mr. Weatherbee @ The New Archies",
+   "props": {
+    "name": "Mr. Weatherbee"
    }
   },
   {
@@ -10572,6 +10579,13 @@
   },
   {
    "label": "Character",
+   "key": "Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)",
+   "props": {
+    "name": "Rick Marshall (seasons 1"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Rider @ Thundarr the Barbarian",
    "props": {
     "name": "Rider"
@@ -12693,6 +12707,13 @@
   },
   {
    "label": "Character",
+   "key": "Teebo @ Star Wars: Ewoks",
+   "props": {
+    "name": "Teebo"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Teela",
    "props": {
     "name": "Teela"
@@ -13333,6 +13354,13 @@
    "key": "Tuskador @ The New Adventures of He-Man",
    "props": {
     "name": "Tuskador"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Tuxedo Sam @ Hello Kitty's Furry Tale Theater",
+   "props": {
+    "name": "Tuxedo Sam"
    }
   },
   {
@@ -42079,6 +42107,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Doctor Wily from Mega Man @ Captain N: The Game Master",
+   "to_label": "Show",
+   "to": "Captain N: The Game Master",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Doctor Wright @ Captain N: The Game Master",
    "to_label": "Show",
    "to": "Captain N: The Game Master",
@@ -42869,6 +42907,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Eggplant Wizard from Kid Icarus @ Captain N: The Game Master",
+   "to_label": "Show",
+   "to": "Captain N: The Game Master",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Egon Spengler",
    "to_label": "Show",
    "to": "The Real Ghostbusters",
@@ -42974,6 +43022,16 @@
    "to": "The Smurfs (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Enik @ Land of the Lost (1974 TV series)",
+   "to_label": "Show",
+   "to": "Land of the Lost (1974 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
    }
   },
   {
@@ -46519,7 +46577,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Kid Icarus (series)",
+   "from": "Kid Icarus from Kid Icarus @ Captain N: The Game Master",
    "to_label": "Show",
    "to": "Captain N: The Game Master",
    "props": {
@@ -47009,16 +47067,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Land of the Lost (1974 TV series) characters and species",
-   "to_label": "Show",
-   "to": "Land of the Lost (1974 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Landor @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "to_label": "Show",
    "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
@@ -47319,46 +47367,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "List of Archie Comics characters",
-   "to_label": "Show",
-   "to": "The New Archies",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_New_Archies"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "List of Mega Man characters",
-   "to_label": "Show",
-   "to": "Captain N: The Game Master",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "List of Sanrio characters",
-   "to_label": "Show",
-   "to": "Hello Kitty's Furry Tale Theater",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Hello_Kitty%27s_Furry_Tale_Theater"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "List of Star Wars characters",
-   "to_label": "Show",
-   "to": "Star Wars: Ewoks",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Ewoks"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Little Chicken @ The Adventures of Raggedy Ann and Andy",
    "to_label": "Show",
    "to": "The Adventures of Raggedy Ann and Andy",
@@ -47484,6 +47492,16 @@
    "to": "The Adventures of Raggedy Ann and Andy",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Adventures_of_Raggedy_Ann_and_Andy"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Lothar @ Defenders of the Earth",
+   "to_label": "Show",
+   "to": "Defenders of the Earth",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
    }
   },
   {
@@ -48709,6 +48727,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Miss Grundy @ The New Archies",
+   "to_label": "Show",
+   "to": "The New Archies",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_New_Archies"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Miss Piggy",
    "to_label": "Show",
    "to": "Little Muppet Monsters",
@@ -49624,6 +49652,16 @@
    "to": "The Plastic Man Comedy/Adventure Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Mr. Weatherbee @ The New Archies",
+   "to_label": "Show",
+   "to": "The New Archies",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_New_Archies"
    }
   },
   {
@@ -52869,6 +52907,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)",
+   "to_label": "Show",
+   "to": "Land of the Lost (1974 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Rider @ Thundarr the Barbarian",
    "to_label": "Show",
    "to": "Thundarr the Barbarian",
@@ -55979,6 +56027,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Teebo @ Star Wars: Ewoks",
+   "to_label": "Show",
+   "to": "Star Wars: Ewoks",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Ewoks"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Teela",
    "to_label": "Show",
    "to": "He-Man and the Masters of the Universe",
@@ -56904,6 +56962,16 @@
    "to": "The New Adventures of He-Man",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Tuxedo Sam @ Hello Kitty's Furry Tale Theater",
+   "to_label": "Show",
+   "to": "Hello Kitty's Furry Tale Theater",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Hello_Kitty%27s_Furry_Tale_Theater"
    }
   },
   {
@@ -99043,7 +99111,7 @@
    "from_label": "Person",
    "from": "Alessandro Juliani",
    "to_label": "Character",
-   "to": "Kid Icarus (series)",
+   "to": "Kid Icarus from Kid Icarus @ Captain N: The Game Master",
    "props": {
     "shows": [
      "Captain N: The Game Master"
@@ -101125,7 +101193,7 @@
    "from_label": "Person",
    "from": "Buster Jones",
    "to_label": "Character",
-   "to": "Mandrake the Magician",
+   "to": "Lothar @ Defenders of the Earth",
    "props": {
     "shows": [
      "Defenders of the Earth"
@@ -105302,12 +105370,12 @@
    "from_label": "Person",
    "from": "Eric Peterson",
    "to_label": "Character",
-   "to": "List of Star Wars characters",
+   "to": "Noop Yeldarb @ Star Wars: Droids",
    "props": {
     "shows": [
-     "Star Wars: Ewoks"
+     "Star Wars: Droids"
     ],
-    "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Ewoks"
+    "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Droids"
    }
   },
   {
@@ -105315,12 +105383,12 @@
    "from_label": "Person",
    "from": "Eric Peterson",
    "to_label": "Character",
-   "to": "Noop Yeldarb @ Star Wars: Droids",
+   "to": "Teebo @ Star Wars: Ewoks",
    "props": {
     "shows": [
-     "Star Wars: Droids"
+     "Star Wars: Ewoks"
     ],
-    "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Droids"
+    "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Ewoks"
    }
   },
   {
@@ -109937,7 +110005,7 @@
    "from_label": "Person",
    "from": "Ian James Corlett",
    "to_label": "Character",
-   "to": "List of Mega Man characters",
+   "to": "Doctor Wily from Mega Man @ Captain N: The Game Master",
    "props": {
     "shows": [
      "Captain N: The Game Master"
@@ -115516,7 +115584,7 @@
    "from_label": "Person",
    "from": "Linda Sorenson",
    "to_label": "Character",
-   "to": "List of Archie Comics characters",
+   "to": "Miss Grundy @ The New Archies",
    "props": {
     "shows": [
      "The New Archies"
@@ -116868,7 +116936,7 @@
    "from_label": "Person",
    "from": "Marvin Goldhar",
    "to_label": "Character",
-   "to": "List of Archie Comics characters",
+   "to": "Mr. Weatherbee @ The New Archies",
    "props": {
     "shows": [
      "The New Archies"
@@ -117992,12 +118060,12 @@
    "from_label": "Person",
    "from": "Michael Donovan",
    "to_label": "Character",
-   "to": "General Nifel @ The New Adventures of He-Man",
+   "to": "Eggplant Wizard from Kid Icarus @ Captain N: The Game Master",
    "props": {
     "shows": [
-     "The New Adventures of He-Man"
+     "Captain N: The Game Master"
     ],
-    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
+    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
    }
   },
   {
@@ -118005,12 +118073,12 @@
    "from_label": "Person",
    "from": "Michael Donovan",
    "to_label": "Character",
-   "to": "Kid Icarus (series)",
+   "to": "General Nifel @ The New Adventures of He-Man",
    "props": {
     "shows": [
-     "Captain N: The Game Master"
+     "The New Adventures of He-Man"
     ],
-    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
+    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
    }
   },
   {
@@ -123206,7 +123274,7 @@
    "from_label": "Person",
    "from": "Sean Roberge",
    "to_label": "Character",
-   "to": "List of Sanrio characters",
+   "to": "Tuxedo Sam @ Hello Kitty's Furry Tale Theater",
    "props": {
     "shows": [
      "Hello Kitty's Furry Tale Theater"
@@ -123596,7 +123664,7 @@
    "from_label": "Person",
    "from": "Spencer Milligan",
    "to_label": "Character",
-   "to": "Land of the Lost (1974 TV series) characters and species",
+   "to": "Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)",
    "props": {
     "shows": [
      "Land of the Lost (1974 TV series)"
@@ -125637,7 +125705,7 @@
    "from_label": "Person",
    "from": "Walker Edmiston",
    "to_label": "Character",
-   "to": "Land of the Lost (1974 TV series) characters and species",
+   "to": "Enik @ Land of the Lost (1974 TV series)",
    "props": {
     "shows": [
      "Land of the Lost (1974 TV series)"

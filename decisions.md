@@ -128,3 +128,30 @@ a graph.json byte for byte equal to the committed one in 19 requests. An E2E
 test repeats that check, so a category or redirect edit that changes a
 rebuild shows up there. A rebuild keeps at most the recorded shows; a parser
 change that would admit a show the recorded build left out needs a `build`.
+
+## 2026-12-28 · A cast link to a section of a page keys the character by name within its show (#19)
+
+`[[List of Archie Comics characters#Miss Geraldine Grundy|Miss Grundy]]` used to key the
+Character by the page with the anchor dropped, so Miss Grundy and Mr. Weatherbee shared one
+node, as did Rick Marshall and Enik in Land of the Lost and Lothar with Mandrake the Magician
+in Defenders of the Earth. The issue offered two keys: the page with its anchor, or the
+name within the show. The anchor was ruled out because many anchors name a section, not a
+character: Land of the Lost links both Sa and Ta to `#Ta and Sa`, the Ewoks page links Teebo
+to the letter section `#T`, and Defenders of the Earth links Lothar to `#Supporting`. A
+section link now counts as no link, and the character takes the `<name> @ <show key>` key
+that unlinked characters already use.
+
+graph.json was rebuilt the way the #5 entry describes: every show page and schedule page
+fetched at the `revid` the committed file records, then `show_record`, `by_network` and
+`build_graph` in the order `build` meets the shows. Run with the parser before this fix (the
+#18 parser), that replay wrote a file byte for byte equal to the committed graph.json, so the
+diff holds only the fix: it changes Character nodes and their `VOICES` and `APPEARS_IN`
+relationships and nothing else. One page had moved since: `Vytor: The Starfire Champion` is
+now titled without the colon at the same revision, so the replay matched pages by revision id
+and kept the recorded title as the key. Characters moved from 2,044 to 2,048 and
+relationships from 8,837 to 8,841, all four of them `APPEARS_IN`.
+
+A link to a whole page that holds a group (`Bebop and Rocksteady`, `Chip 'n' Dale`,
+`Ghosts (Pac-Man)`, `The Frankenstones`) still merges its members. No rule from the link
+alone separates those from one character under two names (`Baby Kermit` and `Kermit the
+Frog` both link `Kermit the Frog`), so the README's Known gaps lists it.

@@ -159,6 +159,24 @@ class ArticleTest(unittest.TestCase):
             ],
         )
 
+    def test_cast_link_to_a_section_of_a_page_is_not_the_characters_own_page(self):
+        text = (
+            "== Cast ==\n"
+            "* [[Marvin Goldhar]] as [[List of Archie Comics characters#Mr. Waldo Weatherbee|"
+            "Mr. Weatherbee]]\n"
+            "* [[Linda Sorenson]] as [[List of Archie Comics characters#Miss Geraldine Grundy|"
+            "Miss Grundy]]\n"
+            "* [[Mandrake the Magician#Supporting|Lothar]] (voiced by [[Buster Jones]])\n"
+        )
+        self.assertEqual(
+            cg.cast(text, set()),
+            [
+                ("Marvin Goldhar", "Mr. Weatherbee", None),
+                ("Linda Sorenson", "Miss Grundy", None),
+                ("Buster Jones", "Lothar", None),
+            ],
+        )
+
     def test_names_skip_links_to_a_section_of_the_same_page(self):
         self.assertEqual(cg.names("[[#Voice cast|See below]]"), [])
         self.assertEqual(cg.names("See [[#Voice cast and characters|Voices]]"), [])
@@ -319,6 +337,27 @@ class BuildGraphTest(unittest.TestCase):
         self.assertNotIn(("MADE_BY", "Phantom (character)", "Alex Raymond"), rels)
         self.assertNotIn(("Source", "Alex Raymond"), keys)
         self.assertNotIn(("Source", "Lee Falk"), keys)
+
+    def test_characters_linked_into_one_list_page_keep_their_own_nodes(self):
+        article = (
+            "== Cast ==\n"
+            "* [[Marvin Goldhar]] as [[List of Archie Comics characters#Mr. Waldo Weatherbee|"
+            "Mr. Weatherbee]]\n"
+            "* [[Linda Sorenson]] as [[List of Archie Comics characters#Miss Geraldine Grundy|"
+            "Miss Grundy]]\n"
+        )
+        graph = cg.build_graph([cg.show_record("The New Archies", article, [])], [])
+        chars = {n["key"]: n["props"]["name"] for n in graph["nodes"] if n["label"] == "Character"}
+        self.assertEqual(
+            chars,
+            {
+                "Mr. Weatherbee @ The New Archies": "Mr. Weatherbee",
+                "Miss Grundy @ The New Archies": "Miss Grundy",
+            },
+        )
+        rels = {(r["type"], r["from"], r["to"]) for r in graph["rels"]}
+        self.assertIn(("VOICES", "Linda Sorenson", "Miss Grundy @ The New Archies"), rels)
+        self.assertIn(("VOICES", "Marvin Goldhar", "Mr. Weatherbee @ The New Archies"), rels)
 
     def test_show_carries_its_page_and_revision(self):
         graph = transformers_graph()
