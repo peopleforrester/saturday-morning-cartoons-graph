@@ -18,14 +18,7 @@
    "label": "Character",
    "key": "ALF (character)",
    "props": {
-    "name": "Gordon \"ALF\" Shumway"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "ALF]] @ ALF: The Animated Series",
-   "props": {
-    "name": "ALF]]"
+    "name": "Gordon Shumway / ALF"
    }
   },
   {
@@ -779,9 +772,9 @@
   },
   {
    "label": "Character",
-   "key": "Battle Cat]] @ He-Man and the Masters of the Universe",
+   "key": "Battle Cat",
    "props": {
-    "name": "Battle Cat]]"
+    "name": "Cringer / Battle Cat"
    }
   },
   {
@@ -866,6 +859,13 @@
    "key": "Beaversaurus @ The Flintstone Kids",
    "props": {
     "name": "Beaversaurus"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Bebop and Rocksteady",
+   "props": {
+    "name": "Bebop"
    }
   },
   {
@@ -1850,6 +1850,13 @@
   },
   {
    "label": "Character",
+   "key": "Captain Caveman and the Teen Angels",
+   "props": {
+    "name": "Captain Caveman (\"Captain Caveman"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Captain Ernie Mauser @ Police Academy (TV series)",
    "props": {
     "name": "Captain Ernie Mauser"
@@ -2112,13 +2119,6 @@
    "key": "Chester Thistlethorn @ Sylvanian Families (1987 TV series)",
    "props": {
     "name": "Chester Thistlethorn"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Chester]] @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Chester]]"
    }
   },
   {
@@ -2924,13 +2924,6 @@
    "key": "Devil Smurf @ The Smurfs (1981 TV series)",
    "props": {
     "name": "Devil Smurf"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Dewey @ DuckTales (1987 TV series)",
-   "props": {
-    "name": "Dewey"
    }
   },
   {
@@ -4205,6 +4198,13 @@
    "key": "Fluid Man @ The Super Globetrotters",
    "props": {
     "name": "Fluid Man"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Fonzie",
+   "props": {
+    "name": "Arthur \"Fonzie\"/\"The Fonz\" Fonzarelli"
    }
   },
   {
@@ -5497,6 +5497,13 @@
   },
   {
    "label": "Character",
+   "key": "Huey, Dewey, and Louie Duck",
+   "props": {
+    "name": "Huey, Dewey, and Louie Duck"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Hugh S. \"Bullseye\" Forward @ COPS (animated TV series)",
    "props": {
     "name": "Hugh S. \"Bullseye\" Forward"
@@ -5885,6 +5892,13 @@
    "key": "Joey McDonald @ Dennis the Menace (1986 TV series)",
    "props": {
     "name": "Joey McDonald"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Johan and Peewit",
+   "props": {
+    "name": "Johan"
    }
   },
   {
@@ -6470,6 +6484,13 @@
   },
   {
    "label": "Character",
+   "key": "Land of the Lost (1974 TV series) characters and species",
+   "props": {
+    "name": "Enik"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Landor @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "name": "Landor"
@@ -6802,13 +6823,6 @@
    "key": "Lou Granite @ The Flintstone Comedy Show",
    "props": {
     "name": "Lou Granite"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Louie Duck]] @ DuckTales (1987 TV series)",
-   "props": {
-    "name": "Louie Duck]]"
    }
   },
   {
@@ -7373,9 +7387,9 @@
   },
   {
    "label": "Character",
-   "key": "Megan{{efn|Although Megan's surname @ My Little Pony (TV series)",
+   "key": "Megan @ My Little Pony (TV series)",
    "props": {
-    "name": "Megan{{efn|Although Megan's surname"
+    "name": "Megan"
    }
   },
   {
@@ -9284,13 +9298,6 @@
   },
   {
    "label": "Character",
-   "key": "Peewit|Johan]] @ The Smurfs (1981 TV series)",
-   "props": {
-    "name": "Peewit|Johan]]"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Peggy Darrow @ Pandamonium (TV series)",
    "props": {
     "name": "Peggy Darrow"
@@ -9735,13 +9742,6 @@
    "key": "Pretty Bit @ Popples (1986 TV series)",
    "props": {
     "name": "Pretty Bit"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Prince Adam]] @ He-Man and the Masters of the Universe",
-   "props": {
-    "name": "Prince Adam]]"
    }
   },
   {
@@ -10740,20 +10740,6 @@
   },
   {
    "label": "Character",
-   "key": "Rocksteady|Bebop]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "name": "Rocksteady|Bebop]]"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Rocksteady|Rocksteady]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "name": "Rocksteady|Rocksteady]]"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Rocky Babblebrook @ Sylvanian Families (1987 TV series)",
    "props": {
     "name": "Rocky Babblebrook"
@@ -11510,6 +11496,13 @@
   },
   {
    "label": "Character",
+   "key": "Shredder (Teenage Mutant Ninja Turtles)",
+   "props": {
+    "name": "Oroku Saki/The Shredder"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Shy Violet @ Rainbow Brite (1984 TV series)",
    "props": {
     "name": "Shy Violet"
@@ -12042,16 +12035,16 @@
   },
   {
    "label": "Character",
-   "key": "Spider-Man]] @ Spider-Woman (TV series)",
+   "key": "Spider-Man",
    "props": {
-    "name": "Spider-Man]]"
+    "name": "Peter Parker/Spider-Man"
    }
   },
   {
    "label": "Character",
-   "key": "Spider-Woman]] @ Spider-Woman (TV series)",
+   "key": "Spider-Woman (Jessica Drew)",
    "props": {
-    "name": "Spider-Woman]]"
+    "name": "Jessica Drew / Spider-Woman"
    }
   },
   {
@@ -12857,13 +12850,6 @@
    "key": "The Scrambler @ RoboCop (1988 TV series)",
    "props": {
     "name": "The Scrambler"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "The Shredder]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "name": "The Shredder]]"
    }
   },
   {
@@ -13918,13 +13904,6 @@
   },
   {
    "label": "Character",
-   "key": "Williams @ My Little Pony (TV series)",
-   "props": {
-    "name": "Williams"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Willy @ Sport Billy",
    "props": {
     "name": "Willy"
@@ -13998,6 +13977,13 @@
    "key": "Winnie the Wondersaurus' Mom @ The Flintstone Comedy Show",
    "props": {
     "name": "Winnie the Wondersaurus' Mom"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Winston Zeddemore",
+   "props": {
+    "name": "Winston Zeddemore"
    }
   },
   {
@@ -14215,13 +14201,6 @@
    "key": "Zatec-Cha @ Star Wars: Droids",
    "props": {
     "name": "Zatec-Cha"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Zeddmore.}} @ The Real Ghostbusters",
-   "props": {
-    "name": "Zeddmore.}}"
    }
   },
   {
@@ -14758,13 +14737,6 @@
   },
   {
    "label": "Maker",
-   "key": "Anthony Paul Productions",
-   "props": {
-    "name": "Anthony Paul Productions"
-   }
-  },
-  {
-   "label": "Maker",
    "key": "Archie Goodwin (comics)",
    "props": {
     "name": "Archie Goodwin"
@@ -15199,20 +15171,6 @@
   },
   {
    "label": "Maker",
-   "key": "Part 2",
-   "props": {
-    "name": "Part 2"
-   }
-  },
-  {
-   "label": "Maker",
-   "key": "Part 3",
-   "props": {
-    "name": "Part 3"
-   }
-  },
-  {
-   "label": "Maker",
    "key": "Pat Proft",
    "props": {
     "name": "Pat Proft"
@@ -15545,13 +15503,6 @@
    "key": "USA Network",
    "props": {
     "name": "USA Network"
-   }
-  },
-  {
-   "label": "Person",
-   "key": "",
-   "props": {
-    "name": ""
    }
   },
   {
@@ -23270,6 +23221,13 @@
   },
   {
    "label": "Person",
+   "key": "Spencer Milligan",
+   "props": {
+    "name": "Spencer Milligan"
+   }
+  },
+  {
+   "label": "Person",
    "key": "Stacy Keach Sr.",
    "props": {
     "name": "Stacy Keach Sr."
@@ -27931,20 +27889,6 @@
   },
   {
    "label": "Source",
-   "key": "",
-   "props": {
-    "name": ""
-   }
-  },
-  {
-   "label": "Source",
-   "key": "A concept",
-   "props": {
-    "name": "A concept"
-   }
-  },
-  {
-   "label": "Source",
    "key": "A. A. Milne",
    "props": {
     "name": "A. A. Milne"
@@ -28046,13 +27990,6 @@
    "key": "Casper the Friendly Ghost",
    "props": {
     "name": "Casper the Friendly Ghost"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Characters",
-   "props": {
-    "name": "Characters"
    }
   },
   {
@@ -28340,13 +28277,6 @@
    "key": "Paddington Bear",
    "props": {
     "name": "Paddington Bear"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Part 1",
-   "props": {
-    "name": "Part 1"
    }
   },
   {
@@ -37602,7 +37532,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "ALF]] @ ALF: The Animated Series",
+   "from": "ALF (character)",
    "to_label": "Show",
    "to": "ALF: The Animated Series",
    "props": {
@@ -38732,7 +38662,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Battle Cat]] @ He-Man and the Masters of the Universe",
+   "from": "Battle Cat",
    "to_label": "Show",
    "to": "He-Man and the Masters of the Universe",
    "props": {
@@ -38867,6 +38797,16 @@
    "to": "The Flintstone Kids",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Bebop and Rocksteady",
+   "to_label": "Show",
+   "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
    }
   },
   {
@@ -40302,6 +40242,26 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Captain Caveman and the Teen Angels",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Captain Caveman and the Teen Angels",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Captain Ernie Mauser @ Police Academy (TV series)",
    "to_label": "Show",
    "to": "Police Academy (TV series)",
@@ -40677,16 +40637,6 @@
    "to": "Sylvanian Families (1987 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Sylvanian_Families_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Chester]] @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -41847,16 +41797,6 @@
    "to": "The Smurfs (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Dewey @ DuckTales (1987 TV series)",
-   "to_label": "Show",
-   "to": "DuckTales (1987 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/DuckTales_%281987_TV_series%29"
    }
   },
   {
@@ -43712,6 +43652,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Fonzie",
+   "to_label": "Show",
+   "to": "Mork & Mindy/Laverne & Shirley/Fonz Hour",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Mork_%26_Mindy/Laverne_%26_Shirley/Fonz_Hour"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Foofur @ Foofur",
    "to_label": "Show",
    "to": "Foofur",
@@ -45194,6 +45144,16 @@
    "from_label": "Character",
    "from": "He-Man",
    "to_label": "Show",
+   "to": "He-Man and the Masters of the Universe",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "He-Man",
+   "to_label": "Show",
    "to": "The New Adventures of He-Man",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
@@ -45617,6 +45577,16 @@
    "to": "Laff-A-Lympics",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Laff-A-Lympics"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Huey, Dewey, and Louie Duck",
+   "to_label": "Show",
+   "to": "DuckTales (1987 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/DuckTales_%281987_TV_series%29"
    }
   },
   {
@@ -46177,6 +46147,16 @@
    "to": "Dennis the Menace (1986 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Dennis_the_Menace_%281986_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Johan and Peewit",
+   "to_label": "Show",
+   "to": "The Smurfs (1981 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
    }
   },
   {
@@ -47022,6 +47002,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Land of the Lost (1974 TV series) characters and species",
+   "to_label": "Show",
+   "to": "Land of the Lost (1974 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Landor @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "to_label": "Show",
    "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
@@ -47497,16 +47487,6 @@
    "to": "The Flintstone Comedy Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Louie Duck]] @ DuckTales (1987 TV series)",
-   "to_label": "Show",
-   "to": "DuckTales (1987 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/DuckTales_%281987_TV_series%29"
    }
   },
   {
@@ -48312,7 +48292,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Megan{{efn|Although Megan's surname @ My Little Pony (TV series)",
+   "from": "Megan @ My Little Pony (TV series)",
    "to_label": "Show",
    "to": "My Little Pony (TV series)",
    "props": {
@@ -51062,16 +51042,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Peewit|Johan]] @ The Smurfs (1981 TV series)",
-   "to_label": "Show",
-   "to": "The Smurfs (1981 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Peggy Darrow @ Pandamonium (TV series)",
    "to_label": "Show",
    "to": "Pandamonium (TV series)",
@@ -51707,16 +51677,6 @@
    "to": "Popples (1986 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Popples_%281986_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Prince Adam]] @ He-Man and the Masters of the Universe",
-   "to_label": "Show",
-   "to": "He-Man and the Masters of the Universe",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe"
    }
   },
   {
@@ -53142,26 +53102,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Rocksteady|Bebop]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "to_label": "Show",
-   "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Rocksteady|Rocksteady]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "to_label": "Show",
-   "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Rocky Babblebrook @ Sylvanian Families (1987 TV series)",
    "to_label": "Show",
    "to": "Sylvanian Families (1987 TV series)",
@@ -54302,6 +54242,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Shredder (Teenage Mutant Ninja Turtles)",
+   "to_label": "Show",
+   "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Shy Violet @ Rainbow Brite (1984 TV series)",
    "to_label": "Show",
    "to": "Rainbow Brite (1984 TV series)",
@@ -55082,7 +55032,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Spider-Man]] @ Spider-Woman (TV series)",
+   "from": "Spider-Man",
    "to_label": "Show",
    "to": "Spider-Woman (TV series)",
    "props": {
@@ -55092,7 +55042,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Spider-Woman]] @ Spider-Woman (TV series)",
+   "from": "Spider-Woman (Jessica Drew)",
    "to_label": "Show",
    "to": "Spider-Woman (TV series)",
    "props": {
@@ -56247,16 +56197,6 @@
    "to": "RoboCop (1988 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/RoboCop_%281988_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "The Shredder]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "to_label": "Show",
-   "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
    }
   },
   {
@@ -57772,16 +57712,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Williams @ My Little Pony (TV series)",
-   "to_label": "Show",
-   "to": "My Little Pony (TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/My_Little_Pony_%28TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Willy @ Sport Billy",
    "to_label": "Show",
    "to": "Sport Billy",
@@ -57917,6 +57847,16 @@
    "to": "The Flintstone Comedy Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Winston Zeddemore",
+   "to_label": "Show",
+   "to": "The Real Ghostbusters",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
    }
   },
   {
@@ -58242,16 +58182,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Zeddmore.}} @ The Real Ghostbusters",
-   "to_label": "Show",
-   "to": "The Real Ghostbusters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Zet @ Thundarr the Barbarian",
    "to_label": "Show",
    "to": "Thundarr the Barbarian",
@@ -58482,16 +58412,6 @@
   {
    "type": "BASED_ON",
    "from_label": "Show",
-   "from": "Captain N: The Game Master",
-   "to_label": "Source",
-   "to": "Characters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
    "from": "Casper and the Angels",
    "to_label": "Source",
    "to": "Casper the Friendly Ghost",
@@ -58627,16 +58547,6 @@
    "to": "Dungeons & Dragons",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_%28TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Force Five",
-   "to_label": "Source",
-   "to": "",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Force_Five"
    }
   },
   {
@@ -58907,16 +58817,6 @@
    "to": "Richie Rich (character)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Richie_Rich_%281980_TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Robotech (TV series)",
-   "to_label": "Source",
-   "to": "Part 1",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
    }
   },
   {
@@ -59352,16 +59252,6 @@
   {
    "type": "BASED_ON",
    "from_label": "Show",
-   "from": "The Little Clowns of Happytown",
-   "to_label": "Source",
-   "to": "A concept",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Little_Clowns_of_Happytown"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
    "from": "The Little Rascals (animated TV series)",
    "to_label": "Source",
    "to": "Our Gang",
@@ -59407,16 +59297,6 @@
    "to": "Masters of the Universe",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The New Adventures of Jonny Quest",
-   "to_label": "Source",
-   "to": "Characters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Jonny_Quest"
    }
   },
   {
@@ -70342,16 +70222,6 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
-   "from": "A concept",
-   "to_label": "Maker",
-   "to": "Anthony Paul Productions",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Little_Clowns_of_Happytown"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
    "from": "ALF (TV series)",
    "to_label": "Maker",
    "to": "Paul Fusco",
@@ -70497,16 +70367,6 @@
    "to": "Seymour Reit",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Casper_and_the_Angels"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Characters",
-   "to_label": "Maker",
-   "to": "Nintendo",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
    }
   },
   {
@@ -70777,56 +70637,6 @@
    "to": "Michael Bond",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Paddington_Bear_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Part 1",
-   "to_label": "Maker",
-   "to": "Genesis Climber MOSPEADA",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Part 1",
-   "to_label": "Maker",
-   "to": "Part 2",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Part 1",
-   "to_label": "Maker",
-   "to": "Part 3",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Part 1",
-   "to_label": "Maker",
-   "to": "Studio Nue",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Part 1",
-   "to_label": "Maker",
-   "to": "Super Dimension Cavalry Southern Cross",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
    }
   },
   {
@@ -71125,26 +70935,6 @@
    "from": "Super Dimension Fortress Macross",
    "to_label": "Maker",
    "to": "Genesis Climber MOSPEADA",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Super Dimension Fortress Macross",
-   "to_label": "Maker",
-   "to": "Part 2",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Super Dimension Fortress Macross",
-   "to_label": "Maker",
-   "to": "Part 3",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Robotech_%28TV_series%29"
    }
@@ -77447,26 +77237,6 @@
    "to": "The Super Powers Team: Galactic Guardians",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_World%27s_Greatest_SuperFriends"
-   }
-  },
-  {
-   "type": "VOICED_IN",
-   "from_label": "Person",
-   "from": "",
-   "to_label": "Show",
-   "to": "The Charlie Brown and Snoopy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Charlie_Brown_and_Snoopy_Show"
-   }
-  },
-  {
-   "type": "VOICED_IN",
-   "from_label": "Person",
-   "from": "",
-   "to_label": "Show",
-   "to": "The Smurfs (1981 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
    }
   },
   {
@@ -86117,6 +85887,16 @@
    "to": "Laverne & Shirley (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Laverne_%26_Shirley_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Henry Winkler",
+   "to_label": "Show",
+   "to": "Mork & Mindy/Laverne & Shirley/Fonz Hour",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Mork_%26_Mindy/Laverne_%26_Shirley/Fonz_Hour"
    }
   },
   {
@@ -96392,6 +96172,16 @@
   {
    "type": "VOICED_IN",
    "from_label": "Person",
+   "from": "Spencer Milligan",
+   "to_label": "Show",
+   "to": "Land of the Lost (1974 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
    "from": "Stacy Keach Sr.",
    "to_label": "Show",
    "to": "Teen Wolf (1986 TV series)",
@@ -98104,6 +97894,16 @@
    "from_label": "Person",
    "from": "Walker Edmiston",
    "to_label": "Show",
+   "to": "Land of the Lost (1974 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Walker Edmiston",
+   "to_label": "Show",
    "to": "Pandamonium (TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Pandamonium_%28TV_series%29"
@@ -98720,7 +98520,7 @@
    "from_label": "Person",
    "from": "Alan Oppenheimer",
    "to_label": "Character",
-   "to": "Battle Cat]] @ He-Man and the Masters of the Universe",
+   "to": "Battle Cat",
    "props": {
     "shows": [
      "He-Man and the Masters of the Universe"
@@ -99656,7 +99456,7 @@
    "from_label": "Person",
    "from": "Arsenio Hall",
    "to_label": "Character",
-   "to": "Zeddmore.}} @ The Real Ghostbusters",
+   "to": "Winston Zeddemore",
    "props": {
     "shows": [
      "The Real Ghostbusters"
@@ -100202,6 +100002,19 @@
    "from_label": "Person",
    "from": "Barry Gordon",
    "to_label": "Character",
+   "to": "Bebop and Rocksteady",
+   "props": {
+    "shows": [
+     "Teenage Mutant Ninja Turtles (1987 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Barry Gordon",
+   "to_label": "Character",
    "to": "Clyde @ Meatballs & Spaghetti",
    "props": {
     "shows": [
@@ -100242,19 +100055,6 @@
    "from": "Barry Gordon",
    "to_label": "Character",
    "to": "Magma @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "shows": [
-     "Teenage Mutant Ninja Turtles (1987 TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Barry Gordon",
-   "to_label": "Character",
-   "to": "Rocksteady|Bebop]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "shows": [
      "Teenage Mutant Ninja Turtles (1987 TV series)"
@@ -100397,7 +100197,7 @@
    "from_label": "Person",
    "from": "Bettina Bush",
    "to_label": "Character",
-   "to": "Megan{{efn|Although Megan's surname @ My Little Pony (TV series)",
+   "to": "Megan @ My Little Pony (TV series)",
    "props": {
     "shows": [
      "My Little Pony (TV series)"
@@ -100416,19 +100216,6 @@
      "Rainbow Brite (1984 TV series)"
     ],
     "source": "https://en.wikipedia.org/wiki/Rainbow_Brite_%281984_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Bettina Bush",
-   "to_label": "Character",
-   "to": "Williams @ My Little Pony (TV series)",
-   "props": {
-    "shows": [
-     "My Little Pony (TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/My_Little_Pony_%28TV_series%29"
    }
   },
   {
@@ -101335,6 +101122,19 @@
    "from_label": "Person",
    "from": "Cam Clarke",
    "to_label": "Character",
+   "to": "Bebop and Rocksteady",
+   "props": {
+    "shows": [
+     "Teenage Mutant Ninja Turtles (1987 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Cam Clarke",
+   "to_label": "Character",
    "to": "Beebop Arborman @ The California Raisin Show",
    "props": {
     "shows": [
@@ -101401,19 +101201,6 @@
    "from": "Cam Clarke",
    "to_label": "Character",
    "to": "Overdrive @ Teenage Mutant Ninja Turtles (1987 TV series)",
-   "props": {
-    "shows": [
-     "Teenage Mutant Ninja Turtles (1987 TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Cam Clarke",
-   "to_label": "Character",
-   "to": "Rocksteady|Rocksteady]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "shows": [
      "Teenage Mutant Ninja Turtles (1987 TV series)"
@@ -109781,6 +109568,19 @@
   {
    "type": "VOICES",
    "from_label": "Person",
+   "from": "Henry Winkler",
+   "to_label": "Character",
+   "to": "Fonzie",
+   "props": {
+    "shows": [
+     "Mork & Mindy/Laverne & Shirley/Fonz Hour"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mork_%26_Mindy/Laverne_%26_Shirley/Fonz_Hour"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
    "from": "Herb Mitchell (actor)",
    "to_label": "Character",
    "to": "Harvey Stover @ McGee and Me!",
@@ -110290,7 +110090,7 @@
    "from_label": "Person",
    "from": "James Avery",
    "to_label": "Character",
-   "to": "The Shredder]] @ Teenage Mutant Ninja Turtles (1987 TV series)",
+   "to": "Shredder (Teenage Mutant Ninja Turtles)",
    "props": {
     "shows": [
      "Teenage Mutant Ninja Turtles (1987 TV series)"
@@ -111566,7 +111366,7 @@
    "from_label": "Person",
    "from": "Joan Van Ark",
    "to_label": "Character",
-   "to": "Spider-Woman]] @ Spider-Woman (TV series)",
+   "to": "Spider-Woman (Jessica Drew)",
    "props": {
     "shows": [
      "Spider-Woman (TV series)"
@@ -111878,6 +111678,19 @@
    "from_label": "Person",
    "from": "John Erwin",
    "to_label": "Character",
+   "to": "He-Man",
+   "props": {
+    "shows": [
+     "He-Man and the Masters of the Universe"
+    ],
+    "source": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "John Erwin",
+   "to_label": "Character",
    "to": "Icer",
    "props": {
     "shows": [
@@ -111905,19 +111718,6 @@
    "from": "John Erwin",
    "to_label": "Character",
    "to": "Plundor @ He-Man and the Masters of the Universe",
-   "props": {
-    "shows": [
-     "He-Man and the Masters of the Universe"
-    ],
-    "source": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "John Erwin",
-   "to_label": "Character",
-   "to": "Prince Adam]] @ He-Man and the Masters of the Universe",
    "props": {
     "shows": [
      "He-Man and the Masters of the Universe"
@@ -117223,12 +117023,13 @@
    "from_label": "Person",
    "from": "Mel Blanc",
    "to_label": "Character",
-   "to": "Chester]] @ The Flintstone Comedy Show",
+   "to": "Captain Caveman and the Teen Angels",
    "props": {
     "shows": [
-     "The Flintstone Comedy Show"
+     "The Flintstone Comedy Show",
+     "The Flintstone Kids"
     ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -117824,6 +117625,19 @@
    "from_label": "Person",
    "from": "Michael Bell (actor)",
    "to_label": "Character",
+   "to": "Johan and Peewit",
+   "props": {
+    "shows": [
+     "The Smurfs (1981 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Michael Bell (actor)",
+   "to_label": "Character",
    "to": "Junior Macintosh @ The Plastic Man Comedy/Adventure Show",
    "props": {
     "shows": [
@@ -117955,19 +117769,6 @@
    "from": "Michael Bell (actor)",
    "to_label": "Character",
    "to": "Painter Smurf @ The Smurfs (1981 TV series)",
-   "props": {
-    "shows": [
-     "The Smurfs (1981 TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Michael Bell (actor)",
-   "to_label": "Character",
-   "to": "Peewit|Johan]] @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -119959,19 +119760,7 @@
    "to": "ALF (character)",
    "props": {
     "shows": [
-     "ALF Tales"
-    ],
-    "source": "https://en.wikipedia.org/wiki/ALF_Tales"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Paul Fusco",
-   "to_label": "Character",
-   "to": "ALF]] @ ALF: The Animated Series",
-   "props": {
-    "shows": [
+     "ALF Tales",
      "ALF: The Animated Series"
     ],
     "source": "https://en.wikipedia.org/wiki/ALF%3A_The_Animated_Series"
@@ -120034,7 +119823,7 @@
    "from_label": "Person",
    "from": "Paul Soles",
    "to_label": "Character",
-   "to": "Spider-Man]] @ Spider-Woman (TV series)",
+   "to": "Spider-Man",
    "props": {
     "shows": [
      "Spider-Woman (TV series)"
@@ -122725,19 +122514,6 @@
    "from_label": "Person",
    "from": "Russi Taylor",
    "to_label": "Character",
-   "to": "Dewey @ DuckTales (1987 TV series)",
-   "props": {
-    "shows": [
-     "DuckTales (1987 TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/DuckTales_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Russi Taylor",
-   "to_label": "Character",
    "to": "Dottie Winslow @ Heathcliff (1980 TV series)",
    "props": {
     "shows": [
@@ -122764,7 +122540,7 @@
    "from_label": "Person",
    "from": "Russi Taylor",
    "to_label": "Character",
-   "to": "Louie Duck]] @ DuckTales (1987 TV series)",
+   "to": "Huey, Dewey, and Louie Duck",
    "props": {
     "shows": [
      "DuckTales (1987 TV series)"
@@ -123706,6 +123482,19 @@
      "The Get Along Gang"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Get_Along_Gang"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Spencer Milligan",
+   "to_label": "Character",
+   "to": "Land of the Lost (1974 TV series) characters and species",
+   "props": {
+    "shows": [
+     "Land of the Lost (1974 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
    }
   },
   {
@@ -125734,6 +125523,19 @@
      "Pandamonium (TV series)"
     ],
     "source": "https://en.wikipedia.org/wiki/Pandamonium_%28TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Walker Edmiston",
+   "to_label": "Character",
+   "to": "Land of the Lost (1974 TV series) characters and species",
+   "props": {
+    "shows": [
+     "Land of the Lost (1974 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
    }
   },
   {

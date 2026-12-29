@@ -58,3 +58,29 @@ graph.json, never a hash.
 
 This adds the repo's `E2E command:`, the trigger the #1 and #2 entries
 named: tests that need a real Relate store, plus one live Wikipedia read.
+
+## 2026-12-28 · graph.json rebuilt from the revisions it already records (#5)
+
+The parser fix for #5 changes which keys a build writes, so `data/graph.json`
+had to be rebuilt. A plain `build` with an empty cache reads each page's
+current revision, and two weeks of Wikipedia edits would have mixed with the
+fix in the diff. The rebuild instead fetched every show page and schedule
+page at the `revid` the 2026-12-15 graph.json records, kept its 248 shows,
+and ran the same `show_record`, `by_network` and `build_graph` steps in the
+order `build` meets the shows. With the old parser that rebuild wrote a file
+byte for byte equal to the committed graph.json, so every change in the
+committed diff comes from the fix. The one-off script that did it is not
+committed; the rebuild sent 54 API requests at one per second.
+
+The fix holds links and footnote templates aside before a cast line is split
+on commas, slashes and "and", skips links to a section of the same page
+(`[[#Voice cast|See below]]`, which made the empty `Person` and `Source`
+keys), and drops based_on words that describe a source instead of naming
+one (`Characters`, `A concept`, `Part 1`). Counts moved to 2,044 characters,
+107 sources, 92 makers and 8,827 relationships.
+
+Reading the `{{based_on|...}}` and `{{basedon|...}}` spellings as templates
+was tried and left out: it moves creators such as Jim Davis from `Source` to
+`Maker`, but a value holding two templates (Defenders of the Earth, The Bugs
+Bunny Show) then loses its second source, and the flat works and makers lists
+would pair each maker with every work. The README's Known gaps lists it.

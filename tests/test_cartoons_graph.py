@@ -136,6 +136,53 @@ class ArticleTest(unittest.TestCase):
         text = "== Cast ==\n* [[Frank Welker]] as Additional voices, Announcer #2, Alien #1, Narrator\n"
         self.assertEqual(cg.cast(text, set()), [])
 
+    def test_cast_splits_characters_only_outside_links_and_templates(self):
+        text = (
+            "== Cast ==\n"
+            "* [[Russi Taylor]] as [[Huey, Dewey, and Louie Duck]] and Webby Vanderquack\n"
+            "* [[John Erwin]] as [[He-Man|He-Man / Prince Adam]], [[Beast Man]], Plundor\n"
+            "* [[Bettina Bush]] as Megan{{efn|Although Megan's surname, Williams, appears in "
+            "the guide, it has never been used.}}\n"
+            "* '''[[ALF (character)|Gordon (Gordo) Shumway / ALF]]''' (voiced by "
+            "[[Paul Fusco]]) – The protagonist.\n"
+        )
+        self.assertEqual(
+            cg.cast(text, set()),
+            [
+                ("Russi Taylor", "Huey, Dewey, and Louie Duck", "Huey, Dewey, and Louie Duck"),
+                ("Russi Taylor", "Webby Vanderquack", None),
+                ("John Erwin", "He-Man / Prince Adam", "He-Man"),
+                ("John Erwin", "Beast Man", "Beast Man"),
+                ("John Erwin", "Plundor", None),
+                ("Bettina Bush", "Megan", None),
+                ("Paul Fusco", "Gordon Shumway / ALF", "ALF (character)"),
+            ],
+        )
+
+    def test_names_skip_links_to_a_section_of_the_same_page(self):
+        self.assertEqual(cg.names("[[#Voice cast|See below]]"), [])
+        self.assertEqual(cg.names("See [[#Voice cast and characters|Voices]]"), [])
+        self.assertEqual(cg.names("([[#Force Five series|see below]])"), [])
+        self.assertEqual(cg.names("[[Peter Cullen]]<br>[[#Cast|others]]"), ["Peter Cullen"])
+
+    def test_based_on_drops_infobox_prose(self):
+        self.assertEqual(cg.based_on("''Characters'' by [[Nintendo]]"), ([], ["Nintendo"]))
+        self.assertEqual(
+            cg.based_on("A concept by Anthony Paul Productions"),
+            ([], ["Anthony Paul Productions"]),
+        )
+        self.assertEqual(cg.based_on("{{based on|Characters|[[Doug Wildey]]}}"), ([], ["Doug Wildey"]))
+        works, makers = cg.based_on(
+            "{{ubl|'''Part 1'''|''[[Super Dimension Fortress Macross]]''|(by [[Studio Nue]])"
+            "|'''Part 2'''|''[[Super Dimension Cavalry Southern Cross]]''}}"
+        )
+        self.assertEqual(works, ["Super Dimension Fortress Macross"])
+        self.assertNotIn("Part 2", makers)
+        self.assertEqual(
+            cg.based_on("{{based on|''The Puppy Who Wanted a Boy''|[[Jane Thayer]]}}"),
+            (["The Puppy Who Wanted a Boy"], ["Jane Thayer"]),
+        )
+
 
 class FilterTest(unittest.TestCase):
     def test_is_animated_uses_categories_or_genre(self):

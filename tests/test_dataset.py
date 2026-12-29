@@ -22,6 +22,12 @@ class GraphJsonTest(unittest.TestCase):
         keys = [(n["label"], n["key"]) for n in GRAPH["nodes"]]
         self.assertEqual(len(keys), len(set(keys)))
 
+    def test_no_key_is_empty_or_carries_wiki_markup(self):
+        for n in GRAPH["nodes"]:
+            with self.subTest(label=n["label"], key=n["key"]):
+                self.assertTrue(n["key"].strip())
+                self.assertNotRegex(n["key"], r"\[\[|\]\]|\{\{|\}\}")
+
     def test_every_relationship_joins_two_nodes_in_the_file(self):
         keys = {(n["label"], n["key"]) for n in GRAPH["nodes"]}
         for r in GRAPH["rels"]:

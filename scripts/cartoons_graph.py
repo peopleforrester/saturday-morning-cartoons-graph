@@ -193,9 +193,14 @@ def names(value: str, prefer_label: bool = False) -> list[str]:
         target = m.group(1)
         if target.lower().startswith(("file:", "image:", "category:")):
             return ""
-        links.append(
-            plain(m.group(2)) if prefer_label and m.group(2) else clean_target(target)
-        )
+        # A link to a section of the same page ("see below") names nothing, but its item
+        # stays a link item so the words around it are not read as a name.
+        if target.startswith("#"):
+            links.append("")
+        elif prefer_label and m.group(2):
+            links.append(plain(m.group(2)))
+        else:
+            links.append(clean_target(target))
         return f"\x00{len(links) - 1}\x00"
 
     held = LINK.sub(hold, value)
@@ -204,7 +209,7 @@ def names(value: str, prefer_label: bool = False) -> list[str]:
     for item in re.split(r"\n|<br\s*/?>|\*|,|;|\|", held):
         marks = re.findall(r"\x00(\d+)\x00", item)
         if marks:
-            found.extend(links[int(i)] for i in marks)
+            found.extend(links[int(i)] for i in marks if links[int(i)])
             continue
         text = re.sub(r"\(.*?\)", "", item).replace("''", "").strip(" .:'\"")
         if (
@@ -244,18 +249,39 @@ GENERIC_ROLE = re.compile(
 )
 
 
+def drop_templates(text: str) -> str:
+    """The text with every top-level template, nested ones included, cut out."""
+    out, i = [], 0
+    while (start := text.find("{{", i)) != -1:
+        out.append(text[i:start])
+        i = template_end(text, start)
+    return "".join(out) + text[i:]
+
+
 def _characters(fragment: str) -> list[tuple[str, str | None]]:
-    fragment = re.split(r"\s+(?:–|—)\s+|:\s|\s-\s", fragment, maxsplit=1)[0]
+    # Links are held aside while the fragment is cut and split, so a comma, slash or
+    # "and" inside a link (`[[He-Man|He-Man / Prince Adam]]`) never splits it; templates
+    # such as footnotes are dropped first for the same reason.
+    links: list[str] = []
+
+    def hold(m: re.Match) -> str:
+        links.append(m.group(0))
+        return f"\x00{len(links) - 1}\x00"
+
+    held = LINK.sub(hold, drop_templates(fragment))
+    held = re.split(r"\s+(?:–|—)\s+|:\s|\s-\s", held, maxsplit=1)[0]
     out = []
-    for piece in re.split(r",|/|\band\b|;", fragment):
+    for piece in re.split(r",|/|\band\b|;", held):
+        piece = re.sub(r"\x00(\d+)\x00", lambda m: links[int(m.group(1))], piece)
         link = LINK.search(piece)
         name = plain(piece)
-        name = re.sub(r"\(.*?\)", "", name).strip(" .")
+        name = " ".join(re.sub(r"\(.*?\)", "", name).split()).strip(" .")
         if (
             not name
             or not name[:1].isupper()
             or len(name.split()) > 5
             or GENERIC_ROLE.search(name)
+            or re.search(r"\[\[|\]\]|\{\{|\}\}", name)
         ):
             continue
         out.append((name, clean_target(link.group(1)) if link else None))
@@ -324,6 +350,11 @@ def is_animated(categories: list[str], box: dict[str, str]) -> bool:
     return bool(re.search(r"animat|cartoon", box.get("genre", ""), re.IGNORECASE))
 
 
+# Infobox words that describe a source instead of naming one: "''Characters'' by
+# [[Nintendo]]", "A concept by ...", Robotech's "'''Part 1'''" list headings.
+SOURCE_PROSE = re.compile(r"(?:an? )?(?:characters?|concept|part \d+)", re.IGNORECASE)
+
+
 def based_on(value: str) -> tuple[list[str], list[str]]:
     """(source works, their makers) from an infobox based_on value."""
     value = REF.sub("", value or "")
@@ -332,11 +363,15 @@ def based_on(value: str) -> tuple[list[str], list[str]]:
         args = split_top(value[m.start() + 2 : template_end(value, m.start()) - 2])[1:]
         works = names(args[0]) if args else []
         makers = [n for a in args[1:] if "=" not in a for n in names(a)]
-        return works, makers
-    if re.search(r"\bby\b", value):
+    elif re.search(r"\bby\b", value):
         work, maker = re.split(r"\bby\b", value, maxsplit=1)
-        return names(work), names(maker)
-    return names(value), []
+        works, makers = names(work), names(maker)
+    else:
+        works, makers = names(value), []
+    return (
+        [w for w in works if not SOURCE_PROSE.fullmatch(w)],
+        [mk for mk in makers if not SOURCE_PROSE.fullmatch(mk)],
+    )
 
 
 def network_name(raw: str) -> str | None:
