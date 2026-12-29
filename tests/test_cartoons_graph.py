@@ -166,21 +166,80 @@ class ArticleTest(unittest.TestCase):
         self.assertEqual(cg.names("[[Peter Cullen]]<br>[[#Cast|others]]"), ["Peter Cullen"])
 
     def test_based_on_drops_infobox_prose(self):
-        self.assertEqual(cg.based_on("''Characters'' by [[Nintendo]]"), ([], ["Nintendo"]))
-        self.assertEqual(
-            cg.based_on("A concept by Anthony Paul Productions"),
-            ([], ["Anthony Paul Productions"]),
-        )
-        self.assertEqual(cg.based_on("{{based on|Characters|[[Doug Wildey]]}}"), ([], ["Doug Wildey"]))
-        works, makers = cg.based_on(
+        # A maker whose work is only described ("Characters") pairs with nothing.
+        self.assertEqual(cg.based_on("''Characters'' by [[Nintendo]]"), [])
+        self.assertEqual(cg.based_on("A concept by Anthony Paul Productions"), [])
+        self.assertEqual(cg.based_on("{{based on|Characters|[[Doug Wildey]]}}"), [])
+        pairs = cg.based_on(
             "{{ubl|'''Part 1'''|''[[Super Dimension Fortress Macross]]''|(by [[Studio Nue]])"
             "|'''Part 2'''|''[[Super Dimension Cavalry Southern Cross]]''}}"
         )
-        self.assertEqual(works, ["Super Dimension Fortress Macross"])
-        self.assertNotIn("Part 2", makers)
+        self.assertEqual([w for w, _ in pairs], ["Super Dimension Fortress Macross"])
+        self.assertNotIn("Part 2", pairs[0][1])
         self.assertEqual(
             cg.based_on("{{based on|''The Puppy Who Wanted a Boy''|[[Jane Thayer]]}}"),
-            (["The Puppy Who Wanted a Boy"], ["Jane Thayer"]),
+            [("The Puppy Who Wanted a Boy", ["Jane Thayer"])],
+        )
+
+    def test_based_on_reads_the_based_on_and_basedon_spellings(self):
+        self.assertEqual(
+            cg.based_on("{{based_on|''[[The Muppet Show]]''|Jim Henson}}"),
+            [("The Muppet Show", ["Jim Henson"])],
+        )
+        self.assertEqual(
+            cg.based_on("{{based_on|''[[Garfield]]'' and ''[[U.S. Acres]]''|Jim Davis}}"),
+            [("Garfield", ["Jim Davis"]), ("U.S. Acres", ["Jim Davis"])],
+        )
+        self.assertEqual(cg.based_on("{{basedon|Characters|[[Doug Wildey]]}}"), [])
+        self.assertEqual(
+            cg.based_on("{{Basedon|''[[Jonny Quest (TV series)|Jonny Quest]]''|[[Doug Wildey]]}}"),
+            [("Jonny Quest (TV series)", ["Doug Wildey"])],
+        )
+
+    def test_based_on_pairs_each_template_with_its_own_makers(self):
+        self.assertEqual(
+            cg.based_on(
+                "{{based_on|''[[Mandrake the Magician]]''<br>''[[Phantom (character)|The Phantom]]''"
+                "|[[Lee Falk]]}}<br>{{based_on|''[[Flash Gordon]]''|[[Alex Raymond]]}}"
+            ),
+            [
+                ("Mandrake the Magician", ["Lee Falk"]),
+                ("Phantom (character)", ["Lee Falk"]),
+                ("Flash Gordon", ["Alex Raymond"]),
+            ],
+        )
+        self.assertEqual(
+            cg.based_on(
+                "{{Plainlist|\n"
+                "* {{based_on|''[[Looney Tunes]]'' and ''[[Merrie Melodies]]''"
+                "|[[Warner Bros. Cartoons|Warner Bros.]]}}\n"
+                "* {{based_on|''[[Bugs Bunny]]''|[[Tex Avery]]<br />[[Chuck Jones]]}}\n}}"
+            ),
+            [
+                ("Looney Tunes", ["Warner Bros. Cartoons"]),
+                ("Merrie Melodies", ["Warner Bros. Cartoons"]),
+                ("Bugs Bunny", ["Tex Avery", "Chuck Jones"]),
+            ],
+        )
+        self.assertEqual(
+            cg.based_on(
+                "{{based on|[[The Flintstones]]||[[William Hanna]]|[[Joseph Barbera]]}}"
+                "{{based on|[[Thing (Marvel Comics)|Thing]]||[[Stan Lee]]|[[Jack Kirby]]}}"
+            ),
+            [
+                ("The Flintstones", ["William Hanna", "Joseph Barbera"]),
+                ("Thing (Marvel Comics)", ["Stan Lee", "Jack Kirby"]),
+            ],
+        )
+
+    def test_based_on_reads_by_inside_a_template_argument(self):
+        self.assertEqual(
+            cg.based_on("{{Based on|''[[Popeye (comic strip)|Popeye]]'', <small>by [[E. C. Segar]]</small>}}"),
+            [("Popeye (comic strip)", ["E. C. Segar"])],
+        )
+        self.assertEqual(
+            cg.based_on("[[Justice League]] <br> by [[Gardner Fox]]"),
+            [("Justice League", ["Gardner Fox"])],
         )
 
 
@@ -241,6 +300,25 @@ class BuildGraphTest(unittest.TestCase):
         self.assertIn(("AIRED_ON", "The Transformers (TV series)", "Syndication"), rels)
         # Hasbro is the toy line's maker, not a source work, so it is not a Source node.
         self.assertNotIn(("Source", "Hasbro"), keys)
+
+    def test_each_source_is_made_by_its_own_makers_only(self):
+        article = (
+            "{{Infobox television\n"
+            "| based_on = {{based_on|''[[Mandrake the Magician]]''<br>''[[Phantom (character)|The Phantom]]''"
+            "|[[Lee Falk]]}}<br>{{based_on|''[[Flash Gordon]]''|[[Alex Raymond]]}}\n"
+            "}}\n"
+        )
+        show = cg.show_record("Defenders of the Earth", article, [], revid=1)
+        graph = cg.build_graph([show], airings=[])
+        keys = {(n["label"], n["key"]) for n in graph["nodes"]}
+        rels = {(r["type"], r["from"], r["to"]) for r in graph["rels"]}
+        self.assertIn(("BASED_ON", "Defenders of the Earth", "Flash Gordon"), rels)
+        self.assertIn(("MADE_BY", "Flash Gordon", "Alex Raymond"), rels)
+        self.assertNotIn(("MADE_BY", "Flash Gordon", "Lee Falk"), rels)
+        self.assertIn(("MADE_BY", "Phantom (character)", "Lee Falk"), rels)
+        self.assertNotIn(("MADE_BY", "Phantom (character)", "Alex Raymond"), rels)
+        self.assertNotIn(("Source", "Alex Raymond"), keys)
+        self.assertNotIn(("Source", "Lee Falk"), keys)
 
     def test_show_carries_its_page_and_revision(self):
         graph = transformers_graph()

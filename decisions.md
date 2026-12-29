@@ -84,3 +84,28 @@ was tried and left out: it moves creators such as Jim Davis from `Source` to
 `Maker`, but a value holding two templates (Defenders of the Earth, The Bugs
 Bunny Show) then loses its second source, and the flat works and makers lists
 would pair each maker with every work. The README's Known gaps lists it.
+
+## 2026-12-28 · based_on pairs each template's works with its own makers (#18)
+
+`based_on` now reads the `{{based on|...}}`, `{{based_on|...}}` and
+`{{basedon|...}}` spellings, reads every template in a value, and returns
+(work, makers) pairs, so each template credits its own makers only.
+Defenders of the Earth gives Mandrake the Magician and The Phantom to Lee Falk
+and Flash Gordon to Alex Raymond. A "by" inside a template's first argument
+(Popeye and Son's `''Popeye'', <small>by E. C. Segar</small>`) splits the
+same way as the untemplated "''Work'' by Maker" form, since it made E. C.
+Segar a Source as well.
+
+The rebuild followed the #5 method: every show and schedule page at the
+`revid` the committed graph.json records, the shows met in the order `build`
+meets them (sorted by the earliest title it requests: a schedule link or a
+category member). With the old parser that rebuild wrote a file byte for byte
+equal to the committed graph.json, so the committed diff comes from the fix
+alone. It changes only `Source` and `Maker` nodes and `BASED_ON` and
+`MADE_BY` relationships: 18 creators and studios move from `Source` to
+`Maker`, and the second and third templates of Fred and Barney Meet the
+Thing, Fred and Barney Meet the Shmoo, The Tom and Jerry Comedy Show and
+Voltron add Thing, Droopy, MGM's cartoon characters and Armored Fleet
+Dairugger XV. Counts moved to 93 sources, 107 makers and 8,837
+relationships. The one-off rebuild script is not committed; it sent 59 API
+requests at one per second.

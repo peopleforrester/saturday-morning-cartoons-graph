@@ -355,23 +355,40 @@ def is_animated(categories: list[str], box: dict[str, str]) -> bool:
 SOURCE_PROSE = re.compile(r"(?:an? )?(?:characters?|concept|part \d+)", re.IGNORECASE)
 
 
-def based_on(value: str) -> tuple[list[str], list[str]]:
-    """(source works, their makers) from an infobox based_on value."""
+# The Based on template and its redirects: {{based on|...}}, {{based_on|...}}, {{basedon|...}}.
+BASED_ON_TEMPLATE = re.compile(r"\{\{\s*based[ _]?on\s*\|", re.IGNORECASE)
+
+
+def _works_by(text: str) -> tuple[list[str], list[str]]:
+    """(works, makers) from "''Work'' by Maker" text, or (works, []) with no "by"."""
+    if re.search(r"\bby\b", text):
+        work, maker = re.split(r"\bby\b", text, maxsplit=1)
+        return names(work), names(maker)
+    return names(text), []
+
+
+def based_on(value: str) -> list[tuple[str, list[str]]]:
+    """(source work, its makers) pairs from an infobox based_on value.
+
+    Each Based on template pairs its own works with its own makers, so a value holding
+    two templates never credits one template's maker with the other's work.
+    """
     value = REF.sub("", value or "")
-    m = re.search(r"\{\{\s*based on\s*\|", value, re.IGNORECASE)
-    if m:
-        args = split_top(value[m.start() + 2 : template_end(value, m.start()) - 2])[1:]
-        works = names(args[0]) if args else []
-        makers = [n for a in args[1:] if "=" not in a for n in names(a)]
-    elif re.search(r"\bby\b", value):
-        work, maker = re.split(r"\bby\b", value, maxsplit=1)
-        works, makers = names(work), names(maker)
-    else:
-        works, makers = names(value), []
-    return (
-        [w for w in works if not SOURCE_PROSE.fullmatch(w)],
-        [mk for mk in makers if not SOURCE_PROSE.fullmatch(mk)],
-    )
+    groups: list[tuple[list[str], list[str]]] = []
+    i = 0
+    while m := BASED_ON_TEMPLATE.search(value, i):
+        i = template_end(value, m.start())
+        args = split_top(value[m.start() + 2 : i - 2])[1:]
+        works, makers = _works_by(args[0]) if args else ([], [])
+        makers += [n for a in args[1:] if "=" not in a for n in names(a)]
+        groups.append((works, makers))
+    if not groups:
+        groups.append(_works_by(value))
+    pairs: list[tuple[str, list[str]]] = []
+    for works, makers in groups:
+        makers = list(dict.fromkeys(mk for mk in makers if not SOURCE_PROSE.fullmatch(mk)))
+        pairs += [(w, makers) for w in works if not SOURCE_PROSE.fullmatch(w)]
+    return pairs
 
 
 def network_name(raw: str) -> str | None:
@@ -420,7 +437,6 @@ def show_record(
     box = infobox(wikitext)
     voices = names(box.get("voices", ""))
     roles = cast(wikitext, set(voices))
-    works, makers = based_on(box.get("based_on", ""))
 
     def field(*keys: str, label: bool = False) -> list[str]:
         out: list[str] = []
@@ -462,8 +478,7 @@ def show_record(
         "creators": field("creator", "created_by"),
         "developers": field("developer", "developed_by"),
         "composers": field("composer", "theme_music_composer", "music"),
-        "sources": works,
-        "source_makers": makers,
+        "sources": based_on(box.get("based_on", "")),
         "networks": networks,
         "related": field("related"),
         "syndicated": "Syndication" in networks
@@ -551,10 +566,10 @@ def build_graph(shows: list[dict], airings: list[tuple[str, str, str, bool]]) ->
                     ("Studio", node("Studio", st, name=strip_disambiguator(st))),
                     **src,
                 )
-        for work in s["sources"]:
+        for work, makers in s["sources"]:
             w = ("Source", node("Source", work, name=strip_disambiguator(work)))
             rel("BASED_ON", show, w, **src)
-            for maker in s["source_makers"]:
+            for maker in makers:
                 rel(
                     "MADE_BY",
                     w,

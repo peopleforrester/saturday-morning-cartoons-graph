@@ -1,7 +1,7 @@
 # saturday-morning-cartoons-graph
 1980s US Saturday morning cartoons: shows, studios, networks, air years and the voice actors who link them. A Relate showcase.
 
-The graph has 248 shows, 1,280 people, 2,044 characters, 229 studios and 8,827 relationships,
+The graph has 248 shows, 1,280 people, 2,044 characters, 229 studios and 8,837 relationships,
 built from English Wikipedia and shipped as a single-file [Relate](https://relatedb.ai/) store,
 [`data/cartoons.rl`](data/cartoons.rl), that opens with no server.
 
@@ -43,8 +43,8 @@ Every node has a unique `key` (the Wikipedia page title, or a constructed key be
 | `Person` | 1,280 | voice actors, creators, developers and composers |
 | `Character` | 2,044 | keyed by its own page when the cast list links one, else `<name> @ <show key>`, so two unrelated characters with one name never merge |
 | `Studio` | 229 | production companies and distributors |
-| `Source` | 107 | the work a show is based on: a toy line, comic or book |
-| `Maker` | 92 | who made the source work: Hasbro, Mattel, Charles M. Schulz |
+| `Source` | 93 | the work a show is based on: a toy line, comic or book |
+| `Maker` | 107 | who made the source work: Hasbro, Mattel, Charles M. Schulz |
 | `Genre` | 57 | infobox genres, with "animated" dropped since every show is |
 | `Network` | 22 | broadcasters, with first-run syndication as `Syndication` |
 | `Season` | 10 | `1980–81` to `1989–90`, with `start_year` |
@@ -58,8 +58,8 @@ Every node has a unique `key` (the Wikipedia page title, or a constructed key be
 | `(:Person)-[:DEVELOPED]->(:Show)` | 142 | `source` |
 | `(:Person)-[:COMPOSED_FOR]->(:Show)` | 359 | `source` |
 | `(:Show)-[:PRODUCED_BY]->(:Studio)` | 540 | `source` (the builder also writes `DISTRIBUTED_BY`; this build has none) |
-| `(:Show)-[:BASED_ON]->(:Source)` | 118 | `source` |
-| `(:Source)-[:MADE_BY]->(:Maker)` | 101 | `source` |
+| `(:Show)-[:BASED_ON]->(:Source)` | 106 | `source` |
+| `(:Source)-[:MADE_BY]->(:Maker)` | 123 | `source` |
 | `(:Show)-[:HAS_GENRE]->(:Genre)` | 385 | `source` |
 | `(:Show)-[:AIRED_ON]->(:Network)` | 281 | `source` from the infobox; `seasons` and `saturday_morning` from the schedules |
 | `(:Show)-[:AIRED_IN]->(:Season)` | 335 | `network`, `saturday_morning` |
@@ -74,8 +74,6 @@ revision ids are in `graph.json` under `provenance.schedules`.
 or prose has voice actors from its infobox and no characters. A cast link to a section of a
 list page, such as `[[List of Archie Comics characters#Miss Geraldine Grundy|Miss Grundy]]`,
 keys the character by the list page, so two characters linked into one list share a node.
-Some `Source` nodes are the source's creator, such as `Jim Davis`, where the infobox spells the
-template `based_on` or `basedon` or holds two of them.
 
 ## The Relate store
 

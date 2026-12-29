@@ -42,6 +42,21 @@ class GraphJsonTest(unittest.TestCase):
                 self.assertTrue(props["url"].startswith("https://en.wikipedia.org/wiki/"))
                 self.assertIsInstance(props["revid"], int)
 
+    def test_no_source_is_a_maker_of_a_source(self):
+        labels = collections.defaultdict(set)
+        for n in GRAPH["nodes"]:
+            labels[n["label"]].add(n["key"])
+        self.assertEqual(labels["Source"] & labels["Maker"], set())
+        for creator in ("Jim Davis", "Jim Henson", "Doug Wildey", "Chuck Jones", "Tex Avery",
+                        "Alex Raymond"):
+            self.assertNotIn(creator, labels["Source"])
+
+    def test_defenders_of_the_earth_pairs_flash_gordon_with_alex_raymond(self):
+        rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
+        self.assertIn(("BASED_ON", "Defenders of the Earth", "Flash Gordon"), rels)
+        self.assertIn(("MADE_BY", "Flash Gordon", "Alex Raymond"), rels)
+        self.assertNotIn(("MADE_BY", "Flash Gordon", "Lee Falk"), rels)
+
     def test_provenance_names_each_schedule_revision_and_the_license(self):
         schedules = GRAPH["provenance"]["schedules"]
         self.assertEqual(list(schedules), cg.SEASONS)

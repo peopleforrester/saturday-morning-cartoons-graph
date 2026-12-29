@@ -14709,6 +14709,13 @@
   },
   {
    "label": "Maker",
+   "key": "A. A. Milne",
+   "props": {
+    "name": "A. A. Milne"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "Al Capp",
    "props": {
     "name": "Al Capp"
@@ -14779,6 +14786,13 @@
   },
   {
    "label": "Maker",
+   "key": "Bob Givens",
+   "props": {
+    "name": "Bob Givens"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "Bob Montana",
    "props": {
     "name": "Bob Montana"
@@ -14821,6 +14835,20 @@
   },
   {
    "label": "Maker",
+   "key": "Chuck Jones",
+   "props": {
+    "name": "Chuck Jones"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Dan Aykroyd",
+   "props": {
+    "name": "Dan Aykroyd"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "David H. DePatie",
    "props": {
     "name": "David H. DePatie"
@@ -14856,6 +14884,13 @@
   },
   {
    "label": "Maker",
+   "key": "E. H. Shepard",
+   "props": {
+    "name": "E. H. Shepard"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "Edgar Rice Burroughs",
    "props": {
     "name": "Edgar Rice Burroughs"
@@ -14880,6 +14915,13 @@
    "key": "Gardner Fox",
    "props": {
     "name": "Gardner Fox"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Garry Marshall",
+   "props": {
+    "name": "Garry Marshall"
    }
   },
   {
@@ -14940,9 +14982,23 @@
   },
   {
    "label": "Maker",
+   "key": "Hank Ketcham",
+   "props": {
+    "name": "Hank Ketcham"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "Hanna-Barbera Productions",
    "props": {
     "name": "Hanna-Barbera Productions"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Harold Ramis",
+   "props": {
+    "name": "Harold Ramis"
    }
   },
   {
@@ -14992,6 +15048,20 @@
    "key": "Jerry Siegel",
    "props": {
     "name": "Jerry Siegel"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Jim Davis",
+   "props": {
+    "name": "Jim Davis"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Jim Henson",
+   "props": {
+    "name": "Jim Henson"
    }
   },
   {
@@ -15062,6 +15132,13 @@
    "key": "Larry Wilson (screenwriter)",
    "props": {
     "name": "Larry Wilson"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Lee Falk",
+   "props": {
+    "name": "Lee Falk"
    }
   },
   {
@@ -15213,6 +15290,13 @@
   },
   {
    "label": "Maker",
+   "key": "Robert McKimson",
+   "props": {
+    "name": "Robert McKimson"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "Ross Bagdasarian Sr.",
    "props": {
     "name": "Ross Bagdasarian Sr."
@@ -15290,9 +15374,23 @@
   },
   {
    "label": "Maker",
+   "key": "Tex Avery",
+   "props": {
+    "name": "Tex Avery"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "The Pink Panther (film series)",
    "props": {
     "name": "The Pink Panther"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Toei Animation",
+   "props": {
+    "name": "Toei Animation"
    }
   },
   {
@@ -15328,6 +15426,13 @@
    "key": "Vic Bloom",
    "props": {
     "name": "Vic Bloom"
+   }
+  },
+  {
+   "label": "Maker",
+   "key": "Warner Bros. Cartoons",
+   "props": {
+    "name": "Warner Bros. Cartoons"
    }
   },
   {
@@ -27889,23 +27994,9 @@
   },
   {
    "label": "Source",
-   "key": "A. A. Milne",
-   "props": {
-    "name": "A. A. Milne"
-   }
-  },
-  {
-   "label": "Source",
    "key": "ALF (TV series)",
    "props": {
     "name": "ALF"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Alex Raymond",
-   "props": {
-    "name": "Alex Raymond"
    }
   },
   {
@@ -27920,6 +28011,13 @@
    "key": "Archie Comics",
    "props": {
     "name": "Archie Comics"
+   }
+  },
+  {
+   "label": "Source",
+   "key": "Armored Fleet Dairugger XV",
+   "props": {
+    "name": "Armored Fleet Dairugger XV"
    }
   },
   {
@@ -27959,13 +28057,6 @@
   },
   {
    "label": "Source",
-   "key": "Bob Givens",
-   "props": {
-    "name": "Bob Givens"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Bugs Bunny",
    "props": {
     "name": "Bugs Bunny"
@@ -28001,23 +28092,9 @@
   },
   {
    "label": "Source",
-   "key": "Chuck Jones",
-   "props": {
-    "name": "Chuck Jones"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Curious George",
    "props": {
     "name": "Curious George"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Dan Aykroyd",
-   "props": {
-    "name": "Dan Aykroyd"
    }
   },
   {
@@ -28029,13 +28106,6 @@
   },
   {
    "label": "Source",
-   "key": "Doug Wildey",
-   "props": {
-    "name": "Doug Wildey"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Dragon's Lair",
    "props": {
     "name": "Dragon's Lair"
@@ -28043,23 +28113,16 @@
   },
   {
    "label": "Source",
+   "key": "Droopy",
+   "props": {
+    "name": "Droopy"
+   }
+  },
+  {
+   "label": "Source",
    "key": "Dungeons & Dragons",
    "props": {
     "name": "Dungeons & Dragons"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "E. C. Segar",
-   "props": {
-    "name": "E. C. Segar"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "E. H. Shepard",
-   "props": {
-    "name": "E. H. Shepard"
    }
   },
   {
@@ -28092,23 +28155,9 @@
   },
   {
    "label": "Source",
-   "key": "Gardner Fox",
-   "props": {
-    "name": "Gardner Fox"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Garfield",
    "props": {
     "name": "Garfield"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Garry Marshall",
-   "props": {
-    "name": "Garry Marshall"
    }
   },
   {
@@ -28134,23 +28183,9 @@
   },
   {
    "label": "Source",
-   "key": "Hank Ketcham",
-   "props": {
-    "name": "Hank Ketcham"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Happy Days",
    "props": {
     "name": "Happy Days"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Harold Ramis",
-   "props": {
-    "name": "Harold Ramis"
    }
   },
   {
@@ -28169,30 +28204,9 @@
   },
   {
    "label": "Source",
-   "key": "Jim Davis",
-   "props": {
-    "name": "Jim Davis"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Jim Henson",
-   "props": {
-    "name": "Jim Henson"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Justice League",
    "props": {
     "name": "Justice League"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Lee Falk",
-   "props": {
-    "name": "Lee Falk"
    }
   },
   {
@@ -28249,6 +28263,13 @@
    "key": "Merrie Melodies",
    "props": {
     "name": "Merrie Melodies"
+   }
+  },
+  {
+   "label": "Source",
+   "key": "Metro-Goldwyn-Mayer cartoon studio",
+   "props": {
+    "name": "Metro-Goldwyn-Mayer cartoon studio"
    }
   },
   {
@@ -28368,13 +28389,6 @@
    "key": "Richie Rich (character)",
    "props": {
     "name": "Richie Rich"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Robert McKimson",
-   "props": {
-    "name": "Robert McKimson"
    }
   },
   {
@@ -28505,13 +28519,6 @@
   },
   {
    "label": "Source",
-   "key": "Tex Avery",
-   "props": {
-    "name": "Tex Avery"
-   }
-  },
-  {
-   "label": "Source",
    "key": "The California Raisins",
    "props": {
     "name": "The California Raisins"
@@ -28589,6 +28596,13 @@
   },
   {
    "label": "Source",
+   "key": "Thing (Marvel Comics)",
+   "props": {
+    "name": "Thing"
+   }
+  },
+  {
+   "label": "Source",
    "key": "Tom and Jerry",
    "props": {
     "name": "Tom and Jerry"
@@ -28613,13 +28627,6 @@
    "key": "Uncle Scrooge",
    "props": {
     "name": "Uncle Scrooge"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "Warner Bros. Cartoons",
-   "props": {
-    "name": "Warner Bros. Cartoons"
    }
   },
   {
@@ -58454,27 +58461,7 @@
    "from_label": "Show",
    "from": "Defenders of the Earth",
    "to_label": "Source",
-   "to": "Alex Raymond",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Defenders of the Earth",
-   "to_label": "Source",
    "to": "Flash Gordon",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Defenders of the Earth",
-   "to_label": "Source",
-   "to": "Lee Falk",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
    }
@@ -58505,16 +58492,6 @@
    "from": "Dennis the Menace (1986 TV series)",
    "to_label": "Source",
    "to": "Dennis the Menace (U.S. comics)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Dennis_the_Menace_%281986_TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Dennis the Menace (1986 TV series)",
-   "to_label": "Source",
-   "to": "Hank Ketcham",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Dennis_the_Menace_%281986_TV_series%29"
    }
@@ -58554,7 +58531,27 @@
    "from_label": "Show",
    "from": "Fred and Barney Meet the Shmoo",
    "to_label": "Source",
+   "to": "Shmoo",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Shmoo"
+   }
+  },
+  {
+   "type": "BASED_ON",
+   "from_label": "Show",
+   "from": "Fred and Barney Meet the Shmoo",
+   "to_label": "Source",
    "to": "The Flintstones",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Shmoo"
+   }
+  },
+  {
+   "type": "BASED_ON",
+   "from_label": "Show",
+   "from": "Fred and Barney Meet the Shmoo",
+   "to_label": "Source",
+   "to": "Thing (Marvel Comics)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Shmoo"
    }
@@ -58565,6 +58562,16 @@
    "from": "Fred and Barney Meet the Thing",
    "to_label": "Source",
    "to": "The Flintstones",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Thing"
+   }
+  },
+  {
+   "type": "BASED_ON",
+   "from_label": "Show",
+   "from": "Fred and Barney Meet the Thing",
+   "to_label": "Source",
+   "to": "Thing (Marvel Comics)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Thing"
    }
@@ -58595,16 +58602,6 @@
    "from": "Garfield and Friends",
    "to_label": "Source",
    "to": "Garfield",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Garfield_and_Friends"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Garfield and Friends",
-   "to_label": "Source",
-   "to": "Jim Davis",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Garfield_and_Friends"
    }
@@ -58694,16 +58691,6 @@
    "from_label": "Show",
    "from": "Muppet Babies (1984 TV series)",
    "to_label": "Source",
-   "to": "Jim Henson",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Muppet_Babies_%281984_TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Muppet Babies (1984 TV series)",
-   "to_label": "Source",
    "to": "The Muppet Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Muppet_Babies_%281984_TV_series%29"
@@ -58767,16 +58754,6 @@
    "to": "Police Academy (franchise)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Police_Academy_%28TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Popeye and Son",
-   "to_label": "Source",
-   "to": "E. C. Segar",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Popeye_and_Son"
    }
   },
   {
@@ -58924,16 +58901,6 @@
    "from_label": "Show",
    "from": "Super Friends",
    "to_label": "Source",
-   "to": "Gardner Fox",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Super_Friends"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Super Friends",
-   "to_label": "Source",
    "to": "Justice League",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Super_Friends"
@@ -59054,27 +59021,7 @@
    "from_label": "Show",
    "from": "The Bugs Bunny Show",
    "to_label": "Source",
-   "to": "Bob Givens",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Bugs Bunny Show",
-   "to_label": "Source",
    "to": "Bugs Bunny",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Bugs Bunny Show",
-   "to_label": "Source",
-   "to": "Chuck Jones",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
    }
@@ -59095,36 +59042,6 @@
    "from": "The Bugs Bunny Show",
    "to_label": "Source",
    "to": "Merrie Melodies",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Bugs Bunny Show",
-   "to_label": "Source",
-   "to": "Robert McKimson",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Bugs Bunny Show",
-   "to_label": "Source",
-   "to": "Tex Avery",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Bugs Bunny Show",
-   "to_label": "Source",
-   "to": "Warner Bros. Cartoons",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
    }
@@ -59177,16 +59094,6 @@
    "to": "The Dukes of Hazzard",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Dukes_%28TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Fonz and the Happy Days Gang",
-   "to_label": "Source",
-   "to": "Garry Marshall",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Fonz_and_the_Happy_Days_Gang"
    }
   },
   {
@@ -59302,36 +59209,6 @@
   {
    "type": "BASED_ON",
    "from_label": "Show",
-   "from": "The New Adventures of Jonny Quest",
-   "to_label": "Source",
-   "to": "Doug Wildey",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Jonny_Quest"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The New Adventures of Winnie the Pooh",
-   "to_label": "Source",
-   "to": "A. A. Milne",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Winnie_the_Pooh"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The New Adventures of Winnie the Pooh",
-   "to_label": "Source",
-   "to": "E. H. Shepard",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Winnie_the_Pooh"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
    "from": "The New Adventures of Winnie the Pooh",
    "to_label": "Source",
    "to": "Winnie-the-Pooh (book)",
@@ -59384,27 +59261,7 @@
    "from_label": "Show",
    "from": "The Real Ghostbusters",
    "to_label": "Source",
-   "to": "Dan Aykroyd",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Real Ghostbusters",
-   "to_label": "Source",
    "to": "Ghostbusters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Real Ghostbusters",
-   "to_label": "Source",
-   "to": "Harold Ramis",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
    }
@@ -59464,6 +59321,26 @@
    "from_label": "Show",
    "from": "The Tom and Jerry Comedy Show",
    "to_label": "Source",
+   "to": "Droopy",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show"
+   }
+  },
+  {
+   "type": "BASED_ON",
+   "from_label": "Show",
+   "from": "The Tom and Jerry Comedy Show",
+   "to_label": "Source",
+   "to": "Metro-Goldwyn-Mayer cartoon studio",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show"
+   }
+  },
+  {
+   "type": "BASED_ON",
+   "from_label": "Show",
+   "from": "The Tom and Jerry Comedy Show",
+   "to_label": "Source",
    "to": "Tom and Jerry",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show"
@@ -59487,6 +59364,16 @@
    "to": "Justice League",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_World%27s_Greatest_SuperFriends"
+   }
+  },
+  {
+   "type": "BASED_ON",
+   "from_label": "Show",
+   "from": "Voltron (TV series)",
+   "to_label": "Source",
+   "to": "Armored Fleet Dairugger XV",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Voltron_%28TV_series%29"
    }
   },
   {
@@ -70282,6 +70169,16 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Armored Fleet Dairugger XV",
+   "to_label": "Maker",
+   "to": "Toei Animation",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Voltron_%28TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Beany and Cecil",
    "to_label": "Maker",
    "to": "Bob Clampett",
@@ -70327,6 +70224,46 @@
    "to": "Studio Pierrot",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Saber_Rider_and_the_Star_Sheriffs"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Bugs Bunny",
+   "to_label": "Maker",
+   "to": "Bob Givens",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Bugs Bunny",
+   "to_label": "Maker",
+   "to": "Chuck Jones",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Bugs Bunny",
+   "to_label": "Maker",
+   "to": "Robert McKimson",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Bugs Bunny",
+   "to_label": "Maker",
+   "to": "Tex Avery",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
    }
   },
   {
@@ -70402,6 +70339,16 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Dennis the Menace (U.S. comics)",
+   "to_label": "Maker",
+   "to": "Hank Ketcham",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Dennis_the_Menace_%281986_TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Dragon's Lair",
    "to_label": "Maker",
    "to": "Don Bluth",
@@ -70417,6 +70364,16 @@
    "to": "Rick Dyer (video game designer)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Dragon%27s_Lair_%28TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Droopy",
+   "to_label": "Maker",
+   "to": "Tex Avery",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show"
    }
   },
   {
@@ -70472,6 +70429,36 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Garfield",
+   "to_label": "Maker",
+   "to": "Jim Davis",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Garfield_and_Friends"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Ghostbusters",
+   "to_label": "Maker",
+   "to": "Dan Aykroyd",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Ghostbusters",
+   "to_label": "Maker",
+   "to": "Harold Ramis",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "GoBots",
    "to_label": "Maker",
    "to": "Bandai",
@@ -70497,6 +70484,16 @@
    "to": "Toho",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Godzilla_%281978_TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Happy Days",
+   "to_label": "Maker",
+   "to": "Garry Marshall",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Fonz_and_the_Happy_Days_Gang"
    }
   },
   {
@@ -70582,6 +70579,16 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Looney Tunes",
+   "to_label": "Maker",
+   "to": "Warner Bros. Cartoons",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Lucky Luke",
    "to_label": "Maker",
    "to": "Morris",
@@ -70592,11 +70599,31 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Mandrake the Magician",
+   "to_label": "Maker",
+   "to": "Lee Falk",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Masters of the Universe",
    "to_label": "Maker",
    "to": "Mattel",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Merrie Melodies",
+   "to_label": "Maker",
+   "to": "Warner Bros. Cartoons",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Show"
    }
   },
   {
@@ -70647,6 +70674,16 @@
    "to": "Charles M. Schulz",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Charlie_Brown_and_Snoopy_Show"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Phantom (character)",
+   "to_label": "Maker",
+   "to": "Lee Falk",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
    }
   },
   {
@@ -70737,6 +70774,16 @@
    "to": "E. C. Segar",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_All_New_Popeye_Hour"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Popeye (comic strip)",
+   "to_label": "Maker",
+   "to": "E. C. Segar",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Popeye_and_Son"
    }
   },
   {
@@ -71142,6 +71189,16 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "The Muppet Show",
+   "to_label": "Maker",
+   "to": "Jim Henson",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Muppet_Babies_%281984_TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "The Puppy Who Wanted a Boy",
    "to_label": "Maker",
    "to": "Jane Thayer",
@@ -71157,6 +71214,26 @@
    "to": "Pierre \"Peyo\" Culliford",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Thing (Marvel Comics)",
+   "to_label": "Maker",
+   "to": "Jack Kirby",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Thing"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Thing (Marvel Comics)",
+   "to_label": "Maker",
+   "to": "Stan Lee",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Fred_and_Barney_Meet_the_Thing"
    }
   },
   {
@@ -71202,11 +71279,41 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "U.S. Acres",
+   "to_label": "Maker",
+   "to": "Jim Davis",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Garfield_and_Friends"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Uncle Scrooge",
    "to_label": "Maker",
    "to": "Carl Barks",
    "props": {
     "source": "https://en.wikipedia.org/wiki/DuckTales_%281987_TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Winnie-the-Pooh (book)",
+   "to_label": "Maker",
+   "to": "A. A. Milne",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Winnie_the_Pooh"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Winnie-the-Pooh (book)",
+   "to_label": "Maker",
+   "to": "E. H. Shepard",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Winnie_the_Pooh"
    }
   },
   {
