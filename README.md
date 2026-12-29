@@ -31,6 +31,19 @@ cache. Delete that folder to read the current revisions. It prints progress per 
 fails with a message, never a partial file, when a schedule page is missing or no show
 survives the filters.
 
+```bash
+python3 scripts/cartoons_graph.py rebuild  # rewrites data/graph.json from the revisions it records
+```
+
+The rebuild reads the schedule and show revision ids that `data/graph.json` records, fetches
+those exact revisions and runs the build's steps on them in the build's order, so a parser
+change lands with a diff that holds only that change. With an unchanged parser it writes the
+committed file byte for byte; an end-to-end test checks this. It keeps each show under its
+recorded key, so a page renamed since the build (Vytor: The Starfire Champion was) maps back
+by page id. It cannot add a show the recorded build left out, and it reads each page's
+current categories and redirects, since the API serves neither for a past revision. It sends
+about 20 requests (19 on 2026-12-28) and prints progress per batch.
+
 ## Graph model
 
 Every node has a unique `key` (the Wikipedia page title, or a constructed key below) and a

@@ -109,3 +109,22 @@ Voltron add Thing, Droopy, MGM's cartoon characters and Armored Fleet
 Dairugger XV. Counts moved to 93 sources, 107 makers and 8,837
 relationships. The one-off rebuild script is not committed; it sent 59 API
 requests at one per second.
+
+## 2026-12-28 · A rebuild command replays the recorded revisions (#20)
+
+`rebuild` does in the builder what the one-off scripts for #5 and #18 did: it
+fetches every schedule and show page at the `revid` graph.json records and
+runs `build`'s own steps on them. `build` now ends in `assemble`, which both
+commands call, so the two cannot drift apart. A show is requested under its
+recorded key and under every schedule link that reaches its page id, and the
+requested titles are met in sorted order, as `Wiki.pages` returns them to
+`build`. Page ids survive renames, so Vytor: The Starfire Champion keeps its
+recorded key and its airings.
+
+The API serves a past revision's text but not its categories or the redirects
+of its day, so the rebuild reads those as they are now. Categories only set
+`syndicated` and the filters, and both matched: the rebuild on 2026-12-28 wrote
+a graph.json byte for byte equal to the committed one in 19 requests. An E2E
+test repeats that check, so a category or redirect edit that changes a
+rebuild shows up there. A rebuild keeps at most the recorded shows; a parser
+change that would admit a show the recorded build left out needs a `build`.

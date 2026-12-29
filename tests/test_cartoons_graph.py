@@ -331,6 +331,48 @@ class BuildGraphTest(unittest.TestCase):
         self.assertEqual(voiced["props"]["source"], show["props"]["url"])
 
 
+class RebuildTest(unittest.TestCase):
+    # A recorded show whose page was renamed after the build: its revision now reports the new
+    # title, and a schedule links it through a redirect that resolves to the same page id.
+    REVISIONS = {
+        11: {"title": "The Littles", "pageid": 1, "revid": 11, "wikitext": ARTICLE,
+             "categories": []},
+        22: {"title": "Mighty Orbots (TV series)", "pageid": 2, "revid": 22, "wikitext": ARTICLE,
+             "categories": []},
+    }
+
+    def test_recorded_pages_map_revisions_back_to_their_recorded_keys(self):
+        pages = cg.recorded_pages(
+            {"The Littles": 11, "Mighty Orbots": 22},
+            self.REVISIONS,
+            {"Mighty Orbots": 2, "Orbots": 2, "General Hospital": 9},
+        )
+        # Every requested title in sorted order, as Wiki.pages returns them to build.
+        self.assertEqual(list(pages), ["Mighty Orbots", "Orbots", "The Littles"])
+        self.assertEqual(pages["Orbots"]["title"], "Mighty Orbots")
+        self.assertEqual(pages["Mighty Orbots"]["revid"], 22)
+        self.assertEqual(pages["The Littles"]["title"], "The Littles")
+        self.assertNotIn("General Hospital", pages)
+
+    def test_assemble_credits_airings_to_the_recorded_key(self):
+        titles = {"1984–85": "1984–85 schedule"}
+        schedules = {"1984–85 schedule": {"wikitext": SCHEDULE, "revid": 5}}
+        candidates = cg.schedule_listings(titles, schedules)
+        pages = cg.recorded_pages(
+            {"The Littles": 11, "Mighty Orbots": 22},
+            self.REVISIONS,
+            {"The Littles": 1, "Mighty Orbots": 2},
+        )
+        graph = cg.assemble(pages, candidates, titles, schedules)
+        shows = {n["key"] for n in graph["nodes"] if n["label"] == "Show"}
+        self.assertEqual(shows, {"The Littles", "Mighty Orbots"})
+        aired = {(r["from"], r["to"]) for r in graph["rels"] if r["type"] == "AIRED_IN"}
+        self.assertEqual(aired, {("The Littles", "1984–85"), ("Mighty Orbots", "1984–85")})
+        self.assertEqual(
+            graph["provenance"]["schedules"], {"1984–85": {"title": "1984–85 schedule", "revid": 5}}
+        )
+
+
 class ExportStatementsTest(unittest.TestCase):
     def setUp(self):
         self.graph = transformers_graph()
@@ -402,6 +444,17 @@ class MainTest(unittest.TestCase):
                 cg, "REPO", pathlib.Path(tmp)
             ), contextlib.redirect_stderr(err):
                 code = cg.main(["export"])
+        self.assertEqual(code, 1)
+        self.assertEqual(err.getvalue(), "error: graph.json is missing; run build first\n")
+
+    def test_rebuild_without_graph_json_fails_with_a_clear_message(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            missing = pathlib.Path(tmp) / "graph.json"
+            err = io.StringIO()
+            with mock.patch.object(cg, "OUT", missing), mock.patch.object(
+                cg, "REPO", pathlib.Path(tmp)
+            ), contextlib.redirect_stderr(err):
+                code = cg.main(["rebuild"])
         self.assertEqual(code, 1)
         self.assertEqual(err.getvalue(), "error: graph.json is missing; run build first\n")
 

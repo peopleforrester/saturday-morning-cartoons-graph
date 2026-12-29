@@ -12,6 +12,8 @@ from and that page's revision id.
 
 Usage:
     python3 scripts/cartoons_graph.py build                # writes data/graph.json
+    python3 scripts/cartoons_graph.py rebuild              # rewrites data/graph.json from the
+                                                           # page revisions it records
     uv run --no-project --with relate-db==1.6.0 python3 scripts/cartoons_graph.py export
                                                            # writes data/cartoons.rl from graph.json
 """
@@ -703,6 +705,80 @@ class Wiki:
             progress(label, min(i + 50, len(titles)), len(titles), started)
         return out
 
+    def revisions(self, revids: list[int], label: str) -> dict[int, dict]:
+        """revid -> {title, pageid, revid, wikitext, categories} for those exact revisions.
+
+        The title is the page's current one, and the categories are the page's current
+        ones: the API does not serve a past revision's categories.
+        """
+        out: dict[int, dict] = {}
+        revids = sorted(set(revids))
+        started = time.monotonic()
+        for i in range(0, len(revids), 50):
+            batch = revids[i : i + 50]
+            params = {
+                "action": "query",
+                "prop": "revisions|categories",
+                "rvprop": "content|ids",
+                "rvslots": "main",
+                "cllimit": "max",
+                "clshow": "!hidden",
+                "revids": "|".join(map(str, batch)),
+            }
+            categories: dict[int, list[str]] = {}
+            cont: dict = {}
+            while True:
+                data = self.get({**params, **cont})
+                q = data.get("query", {})
+                bad = q.get("badrevids", {})
+                if bad:
+                    raise CartoonsError(f"Wikipedia has no revisions {sorted(map(int, bad))}")
+                for p in q.get("pages", []):
+                    cats = categories.setdefault(p["pageid"], [])
+                    cats += [c["title"] for c in p.get("categories", [])]
+                    for rev in p.get("revisions", []):
+                        out[rev["revid"]] = {
+                            "title": p["title"],
+                            "pageid": p["pageid"],
+                            "revid": rev["revid"],
+                            "wikitext": rev["slots"]["main"]["content"],
+                            "categories": cats,
+                        }
+                if "continue" not in data:
+                    break
+                cont = data["continue"]
+            progress(label, min(i + 50, len(revids)), len(revids), started)
+        missing = [r for r in revids if r not in out]
+        if missing:
+            raise CartoonsError(f"Wikipedia returned no content for revisions {missing}")
+        return out
+
+    def page_ids(self, titles: list[str], label: str) -> dict[str, int]:
+        """requested title -> the page id it reaches after redirects; missing pages are left out."""
+        out: dict[str, int] = {}
+        titles = sorted(set(titles))
+        started = time.monotonic()
+        for i in range(0, len(titles), 50):
+            batch = titles[i : i + 50]
+            data = self.get(
+                {"action": "query", "redirects": "1", "titles": "|".join(batch)}
+            )
+            q = data.get("query", {})
+            alias = {m["from"]: m["to"] for k in ("normalized", "redirects") for m in q.get(k, [])}
+            ids = {
+                p["title"]: p["pageid"]
+                for p in q.get("pages", [])
+                if not (p.get("missing") or p.get("invalid"))
+            }
+            for t in batch:
+                final = t
+                for _ in range(3):
+                    final = alias.get(final, final)
+                if final in ids:
+                    out[t] = ids[final]
+            progress(label, min(i + 50, len(titles)), len(titles), started)
+        return out
+
     def category(self, title: str, depth: int = 0) -> list[str]:
         """Page titles in a category, descending `depth` levels of subcategories."""
         members, cont = [], {}
@@ -731,14 +807,10 @@ class Wiki:
 # --- pipeline ---------------------------------------------------------------------------------
 
 
-def build(wiki: Wiki) -> dict:
-    schedule_titles = {
-        s: f"{s} United States network television schedule (daytime)" for s in SEASONS
-    }
-    schedules = wiki.pages(list(schedule_titles.values()), "schedules")
-    missing = [s for s, t in schedule_titles.items() if t not in schedules]
-    if missing:
-        raise CartoonsError(f"schedule pages missing for seasons {missing}")
+def schedule_listings(
+    schedule_titles: dict[str, str], schedules: dict[str, dict]
+) -> list[tuple[str, str, str, bool]]:
+    """(linked title, network, season, on Saturday morning) for each show a schedule lists."""
     candidates: list[tuple[str, str, str, bool]] = []
     for season, title in schedule_titles.items():
         text = schedules[title]["wikitext"]
@@ -747,6 +819,18 @@ def build(wiki: Wiki) -> dict:
             candidates += [
                 (t, NETWORK_ALIASES.get(net, net), season, t in saturday) for t in shows
             ]
+    return candidates
+
+
+def build(wiki: Wiki) -> dict:
+    schedule_titles = {
+        s: f"{s} United States network television schedule (daytime)" for s in SEASONS
+    }
+    schedules = wiki.pages(list(schedule_titles.values()), "schedules")
+    missing = [s for s, t in schedule_titles.items() if t not in schedules]
+    if missing:
+        raise CartoonsError(f"schedule pages missing for seasons {missing}")
+    candidates = schedule_listings(schedule_titles, schedules)
     category = sorted(
         set(wiki.category(ANIMATED_CATEGORY, depth=2))
         | set(wiki.category(SYNDICATED_CATEGORY))
@@ -757,6 +841,16 @@ def build(wiki: Wiki) -> dict:
         file=sys.stderr,
     )
     pages = wiki.pages([c[0] for c in candidates] + category, "shows")
+    return assemble(pages, candidates, schedule_titles, schedules)
+
+
+def assemble(
+    pages: dict[str, dict],
+    candidates: list[tuple[str, str, str, bool]],
+    schedule_titles: dict[str, str],
+    schedules: dict[str, dict],
+) -> dict:
+    """The graph from requested title -> page, in the sorted order Wiki.pages returns them."""
     scheduled = {c[0] for c in candidates}
     shows, airings, kept = [], [], set()
     for requested, page in pages.items():
@@ -788,6 +882,72 @@ def build(wiki: Wiki) -> dict:
         "license": "Facts derived from English Wikipedia, CC BY-SA 4.0",
     }
     return graph
+
+
+def recorded_pages(
+    show_revids: dict[str, int],
+    revisions: dict[int, dict],
+    listing_ids: dict[str, int],
+) -> dict[str, dict]:
+    """Requested title -> page, as build met them, from the revisions a graph records.
+
+    Each page takes its recorded key as its title, so a page renamed since the build keeps
+    its key. A page is requested under its key (as a category member is) and under every
+    schedule link whose page id is its own; build met them in sorted order.
+    """
+    by_pageid = {revisions[r]["pageid"]: key for key, r in show_revids.items()}
+    requested = {key: key for key in show_revids}
+    for title, pageid in listing_ids.items():
+        if pageid in by_pageid:
+            requested[title] = by_pageid[pageid]
+    return {
+        title: {**revisions[show_revids[key]], "title": key}
+        for title, key in sorted(requested.items())
+    }
+
+
+def rebuild(wiki: Wiki, recorded: dict) -> dict:
+    """The graph built again from the schedule and show revisions a graph.json records."""
+    schedule_titles = {s: v["title"] for s, v in recorded["provenance"]["schedules"].items()}
+    schedule_revids = {
+        v["title"]: v["revid"] for v in recorded["provenance"]["schedules"].values()
+    }
+    show_revids = {
+        n["key"]: n["props"]["revid"] for n in recorded["nodes"] if n["label"] == "Show"
+    }
+    revisions = wiki.revisions(
+        list(schedule_revids.values()) + list(show_revids.values()), "revisions"
+    )
+    schedules = {t: revisions[r] for t, r in schedule_revids.items()}
+    candidates = schedule_listings(schedule_titles, schedules)
+    # A link naming a recorded key reached that page at build time; any other link is
+    # resolved to its page id, which survives a rename.
+    listings = {c[0] for c in candidates}
+    listing_ids = {
+        t: revisions[show_revids[t]]["pageid"] for t in listings if t in show_revids
+    }
+    listing_ids |= wiki.page_ids([t for t in listings if t not in show_revids], "listings")
+    print(
+        f"[rebuild] {len(candidates)} schedule listings, {len(show_revids)} recorded shows",
+        file=sys.stderr,
+    )
+    graph = assemble(
+        recorded_pages(show_revids, revisions, listing_ids),
+        candidates,
+        schedule_titles,
+        schedules,
+    )
+    kept = sum(n["label"] == "Show" for n in graph["nodes"])
+    if kept != len(show_revids):
+        print(
+            f"[rebuild] the filters kept {kept} of the {len(show_revids)} recorded shows",
+            file=sys.stderr,
+        )
+    return graph
+
+
+def graph_text(graph: dict) -> str:
+    return json.dumps(graph, indent=1, ensure_ascii=False) + "\n"
 
 
 LABELS = [
@@ -885,22 +1045,26 @@ def export(graph: dict, store: Path) -> tuple[int, int]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("command", choices=["build", "export"])
+    parser.add_argument("command", choices=["build", "rebuild", "export"])
     args = parser.parse_args(argv)
     try:
-        if args.command == "build":
-            graph = build(Wiki())
+        if args.command != "build" and not OUT.exists():
+            raise CartoonsError(f"{OUT.relative_to(REPO)} is missing; run build first")
+        if args.command in ("build", "rebuild"):
+            if args.command == "build":
+                graph = build(Wiki(CACHE))
+            else:
+                graph = rebuild(Wiki(CACHE), json.loads(OUT.read_text(encoding="utf-8")))
             OUT.parent.mkdir(parents=True, exist_ok=True)
-            OUT.write_text(json.dumps(graph, indent=1, ensure_ascii=False) + "\n")
+            OUT.write_text(graph_text(graph), encoding="utf-8")
             counts: dict[str, int] = {}
             for n in graph["nodes"]:
                 counts[n["label"]] = counts.get(n["label"], 0) + 1
             print(
-                f"[build] wrote {OUT.relative_to(REPO)}: {counts}, {len(graph['rels'])} relationships"
+                f"[{args.command}] wrote {OUT.relative_to(REPO)}: {counts}, "
+                f"{len(graph['rels'])} relationships"
             )
         else:
-            if not OUT.exists():
-                raise CartoonsError(f"{OUT.relative_to(REPO)} is missing; run build first")
             nodes, rels = export(json.loads(OUT.read_text()), STORE)
             print(
                 f"[export] wrote {STORE.relative_to(REPO)}: {nodes} nodes, {rels} relationships"

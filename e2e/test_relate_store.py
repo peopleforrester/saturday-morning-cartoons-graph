@@ -11,6 +11,7 @@ import re
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 os.environ["DO_NOT_TRACK"] = "1"
 
@@ -112,6 +113,26 @@ class LiveWikipediaTest(unittest.TestCase):
         for net in ("ABC", "CBS", "NBC"):
             self.assertTrue(nets.get(net), f"no shows listed under {net}")
         self.assertTrue(cg.section_links(text, "Saturday"))
+
+    def test_rebuild_from_recorded_revisions_reproduces_graph_json(self):
+        # The committed graph.json is always the current parser's output for the revisions it
+        # records, so rebuilding it from them must give the same bytes.
+        committed = cg.OUT.read_bytes()
+        with tempfile.TemporaryDirectory() as tmp:
+            out = pathlib.Path(tmp) / "graph.json"
+            out.write_bytes(committed)
+            err, stdout = io.StringIO(), io.StringIO()
+            with mock.patch.object(cg, "OUT", out), mock.patch.object(
+                cg, "REPO", pathlib.Path(tmp)
+            ), mock.patch.object(cg, "CACHE", pathlib.Path(tmp) / "wikipedia"), \
+                    contextlib.redirect_stderr(err), contextlib.redirect_stdout(stdout):
+                code = cg.main(["rebuild"])
+            rebuilt = out.read_bytes()
+        self.assertEqual(code, 0, err.getvalue())
+        pages = len(GRAPH["provenance"]["schedules"]) + sum(n["label"] == "Show" for n in GRAPH["nodes"])
+        self.assertIn(f"[revisions] {pages}/{pages} (100%)", err.getvalue())
+        self.assertRegex(stdout.getvalue(), r"^\[rebuild\] wrote graph\.json: .*, \d+ relationships\n$")
+        self.assertEqual(rebuilt, committed)
 
 
 if __name__ == "__main__":
