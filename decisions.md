@@ -135,8 +135,8 @@ change that would admit a show the recorded build left out needs a `build`.
 Character by the page with the anchor dropped, so Miss Grundy and Mr. Weatherbee shared one
 node, as did Rick Marshall and Enik in Land of the Lost and Lothar with Mandrake the Magician
 in Defenders of the Earth. The issue offered two keys: the page with its anchor, or the
-name within the show. The anchor was ruled out because many anchors name a section, not a
-character: Land of the Lost links both Sa and Ta to `#Ta and Sa`, the Ewoks page links Teebo
+name within the show. The anchor was ruled out because many anchors name a whole section that
+can hold several characters: Land of the Lost links both Sa and Ta to `#Ta and Sa`, the Ewoks page links Teebo
 to the letter section `#T`, and Defenders of the Earth links Lothar to `#Supporting`. A
 section link now counts as no link, and the character takes the `<name> @ <show key>` key
 that unlinked characters already use.
