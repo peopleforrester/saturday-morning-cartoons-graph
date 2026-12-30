@@ -179,3 +179,31 @@ The rebuild ran the `rebuild` command. With the #19 parser it wrote a graph.json
 byte equal to the committed one, so the diff comes from this fix alone. It changes only
 `Source` and `Maker` nodes and `BASED_ON` and `MADE_BY` relationships: sources moved from 93
 to 90, makers from 107 to 103 and relationships from 8,841 to 8,834.
+
+## 2026-12-30 · A page one show links under unrelated names keys each of them within the show (#22)
+
+Bebop and Rocksteady, Chip and Dale, the five Pac-Man ghosts and five Frankenstones each
+linked one page that holds the whole group, so each group shared one Character node. A show's
+link to a page alone cannot tell a group from one character under two names, so the rule
+reads the names as well. When one show links a page under two or more names, the page keys
+them only if one name is the page's own name (an alter ego, such as He-Man and Prince Adam),
+or every name shares a word that the page's name also holds. Otherwise each name takes the
+`<name> @ <show key>` key, as a section link does since #19.
+
+Muppet Babies links `Baby Kermit` and `Adult Kermit` to `Kermit the Frog` in one cast line,
+so a rule that split every page two names of one show link to would have split Kermit too.
+Both names share "Kermit" with the page, so Kermit keeps one node across Muppet Babies and
+Little Muppet Monsters. The Frankenstones' members share the surname `Frankenstone`, which
+the page holds only in the plural, so they separate. Judging the page title (a plural, or two
+names joined by "and" or "'n'") was left out: no test reliably finds a plural, and a single
+character page ending in "s" would then split.
+
+A group page linked by one member only in a show still keys that member, since one name
+gives the rule nothing to compare; the README's Known gaps says so.
+
+The rebuild ran the `rebuild` command. With the #21 parser it wrote a graph.json byte for
+byte equal to the committed one, so the diff comes from this fix alone. It changes only the
+four group Character nodes, which become 14 characters keyed within their shows, and their
+`VOICES` and `APPEARS_IN` relationships: characters moved from 2,048 to 2,058 and
+relationships from 8,834 to 8,845 (10 `APPEARS_IN` and one `VOICES`, since Chuck McCann now
+voices Blinky and Pinky as two characters).

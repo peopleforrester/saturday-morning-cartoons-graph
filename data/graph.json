@@ -401,6 +401,13 @@
   },
   {
    "label": "Character",
+   "key": "Atrocia Frankenstone @ The Flintstone Comedy Show",
+   "props": {
+    "name": "Atrocia Frankenstone"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Attila",
    "props": {
     "name": "Attila the Hun"
@@ -863,7 +870,7 @@
   },
   {
    "label": "Character",
-   "key": "Bebop and Rocksteady",
+   "key": "Bebop @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "name": "Bebop"
    }
@@ -1167,6 +1174,13 @@
    "key": "Blanche @ The Glo Friends",
    "props": {
     "name": "Blanche"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Blinky @ Pac-Man (TV series)",
+   "props": {
+    "name": "Blinky"
    }
   },
   {
@@ -2200,9 +2214,9 @@
   },
   {
    "label": "Character",
-   "key": "Chip 'n' Dale",
+   "key": "Chip @ Chip 'n Dale: Rescue Rangers (TV series)",
    "props": {
-    "name": "Dale"
+    "name": "Chip"
    }
   },
   {
@@ -2369,6 +2383,13 @@
   {
    "label": "Character",
    "key": "Clyde @ Meatballs & Spaghetti",
+   "props": {
+    "name": "Clyde"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Clyde @ Pac-Man (TV series)",
    "props": {
     "name": "Clyde"
    }
@@ -2707,6 +2728,13 @@
    "key": "Daisy Mayhem @ Laff-A-Lympics",
    "props": {
     "name": "Daisy Mayhem"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Dale @ Chip 'n Dale: Rescue Rangers (TV series)",
+   "props": {
+    "name": "Dale"
    }
   },
   {
@@ -4286,6 +4314,13 @@
   },
   {
    "label": "Character",
+   "key": "Frank Frankenstone @ The Flintstone Comedy Show",
+   "props": {
+    "name": "Frank Frankenstone"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Frank Little @ The Littles (TV series)",
    "props": {
     "name": "Frank Little"
@@ -4317,6 +4352,13 @@
    "key": "Fray Gaspar @ The New Adventures of Zorro (1981 TV series)",
    "props": {
     "name": "Fray Gaspar"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Freaky Frankenstone @ The Flintstone Comedy Show",
+   "props": {
+    "name": "Freaky Frankenstone"
    }
   },
   {
@@ -4569,13 +4611,6 @@
    "key": "Gepple @ The New Adventures of He-Man",
    "props": {
     "name": "Gepple"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Ghosts (Pac-Man)",
-   "props": {
-    "name": "Sue"
    }
   },
   {
@@ -5336,6 +5371,13 @@
   },
   {
    "label": "Character",
+   "key": "Hidea Frankenstone @ The Flintstone Comedy Show",
+   "props": {
+    "name": "Hidea Frankenstone"
+   }
+  },
+  {
+   "label": "Character",
    "key": "High Five @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "name": "High Five"
@@ -5661,6 +5703,13 @@
    "key": "Infernus @ Thundarr the Barbarian",
    "props": {
     "name": "Infernus"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Inky @ Pac-Man (TV series)",
+   "props": {
+    "name": "Inky"
    }
   },
   {
@@ -9550,6 +9599,13 @@
   },
   {
    "label": "Character",
+   "key": "Pinky @ Pac-Man (TV series)",
+   "props": {
+    "name": "Pinky"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Pinky @ Pink Panther and Sons",
    "props": {
     "name": "Pinky"
@@ -10747,9 +10803,23 @@
   },
   {
    "label": "Character",
+   "key": "Rockjaw @ The Flintstone Comedy Show",
+   "props": {
+    "name": "Rockjaw"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Rocko @ Pink Panther and Sons",
    "props": {
     "name": "Rocko"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Rocksteady @ Teenage Mutant Ninja Turtles (1987 TV series)",
+   "props": {
+    "name": "Rocksteady"
    }
   },
   {
@@ -12378,6 +12448,13 @@
   },
   {
    "label": "Character",
+   "key": "Sue @ Pac-Man (TV series)",
+   "props": {
+    "name": "Sue"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Sugar Ray Lizard @ Chip 'n Dale: Rescue Rangers (TV series)",
    "props": {
     "name": "Sugar Ray Lizard"
@@ -12780,13 +12857,6 @@
    "key": "The Cow @ Mighty Mouse: The New Adventures",
    "props": {
     "name": "The Cow"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "The Frankenstones",
-   "props": {
-    "name": "Rockjaw"
    }
   },
   {
@@ -38068,6 +38138,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Atrocia Frankenstone @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Attila",
    "to_label": "Show",
    "to": "The Super Globetrotters",
@@ -38788,7 +38868,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Bebop and Rocksteady",
+   "from": "Bebop @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "to_label": "Show",
    "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
@@ -39253,6 +39333,16 @@
    "to": "The Glo Friends",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Glo_Friends"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Blinky @ Pac-Man (TV series)",
+   "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -40738,7 +40828,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Chip 'n' Dale",
+   "from": "Chip @ Chip 'n Dale: Rescue Rangers (TV series)",
    "to_label": "Show",
    "to": "Chip 'n Dale: Rescue Rangers (TV series)",
    "props": {
@@ -40983,6 +41073,16 @@
    "to": "Meatballs & Spaghetti",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Meatballs_%26_Spaghetti"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Clyde @ Pac-Man (TV series)",
+   "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -41463,6 +41563,16 @@
    "to": "Laff-A-Lympics",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Laff-A-Lympics"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Dale @ Chip 'n Dale: Rescue Rangers (TV series)",
+   "to_label": "Show",
+   "to": "Chip 'n Dale: Rescue Rangers (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Chip_%27n_Dale%3A_Rescue_Rangers_%28TV_series%29"
    }
   },
   {
@@ -43768,6 +43878,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Frank Frankenstone @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Frank Little @ The Littles (TV series)",
    "to_label": "Show",
    "to": "The Littles (TV series)",
@@ -43813,6 +43933,16 @@
    "to": "The New Adventures of Zorro (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Zorro_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Freaky Frankenstone @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -44233,16 +44363,6 @@
    "to": "The New Adventures of He-Man",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_New_Adventures_of_He-Man"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Ghosts (Pac-Man)",
-   "to_label": "Show",
-   "to": "Pac-Man (TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -45338,6 +45458,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Hidea Frankenstone @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "High Five @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "to_label": "Show",
    "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
@@ -45803,6 +45933,16 @@
    "to": "Thundarr the Barbarian",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Inky @ Pac-Man (TV series)",
+   "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -51388,6 +51528,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Pinky @ Pac-Man (TV series)",
+   "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Pinky @ Pink Panther and Sons",
    "to_label": "Show",
    "to": "Pink Panther and Sons",
@@ -53098,11 +53248,31 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Rockjaw @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Rocko @ Pink Panther and Sons",
    "to_label": "Show",
    "to": "Pink Panther and Sons",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Pink_Panther_and_Sons"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Rocksteady @ Teenage Mutant Ninja Turtles (1987 TV series)",
+   "to_label": "Show",
+   "to": "Teenage Mutant Ninja Turtles (1987 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
    }
   },
   {
@@ -55508,6 +55678,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Sue @ Pac-Man (TV series)",
+   "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Sugar Ray Lizard @ Chip 'n Dale: Rescue Rangers (TV series)",
    "to_label": "Show",
    "to": "Chip 'n Dale: Rescue Rangers (TV series)",
@@ -56083,16 +56263,6 @@
    "to": "Mighty Mouse: The New Adventures",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Mighty_Mouse%3A_The_New_Adventures"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "The Frankenstones",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -100058,7 +100228,7 @@
    "from_label": "Person",
    "from": "Barry Gordon",
    "to_label": "Character",
-   "to": "Bebop and Rocksteady",
+   "to": "Bebop @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "shows": [
      "Teenage Mutant Ninja Turtles (1987 TV series)"
@@ -100097,7 +100267,7 @@
    "from_label": "Person",
    "from": "Barry Gordon",
    "to_label": "Character",
-   "to": "Ghosts (Pac-Man)",
+   "to": "Inky @ Pac-Man (TV series)",
    "props": {
     "shows": [
      "Pac-Man (TV series)"
@@ -101178,19 +101348,6 @@
    "from_label": "Person",
    "from": "Cam Clarke",
    "to_label": "Character",
-   "to": "Bebop and Rocksteady",
-   "props": {
-    "shows": [
-     "Teenage Mutant Ninja Turtles (1987 TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Cam Clarke",
-   "to_label": "Character",
    "to": "Beebop Arborman @ The California Raisin Show",
    "props": {
     "shows": [
@@ -101257,6 +101414,19 @@
    "from": "Cam Clarke",
    "to_label": "Character",
    "to": "Overdrive @ Teenage Mutant Ninja Turtles (1987 TV series)",
+   "props": {
+    "shows": [
+     "Teenage Mutant Ninja Turtles (1987 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Cam Clarke",
+   "to_label": "Character",
+   "to": "Rocksteady @ Teenage Mutant Ninja Turtles (1987 TV series)",
    "props": {
     "shows": [
      "Teenage Mutant Ninja Turtles (1987 TV series)"
@@ -101492,7 +101662,7 @@
    "from_label": "Person",
    "from": "Charles Nelson Reilly",
    "to_label": "Character",
-   "to": "The Frankenstones",
+   "to": "Frank Frankenstone @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -102051,6 +102221,19 @@
    "from_label": "Person",
    "from": "Chuck McCann",
    "to_label": "Character",
+   "to": "Blinky @ Pac-Man (TV series)",
+   "props": {
+    "shows": [
+     "Pac-Man (TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Chuck McCann",
+   "to_label": "Character",
    "to": "Bouncer Beagle @ DuckTales (1987 TV series)",
    "props": {
     "shows": [
@@ -102090,19 +102273,6 @@
    "from_label": "Person",
    "from": "Chuck McCann",
    "to_label": "Character",
-   "to": "Ghosts (Pac-Man)",
-   "props": {
-    "shows": [
-     "Pac-Man (TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Chuck McCann",
-   "to_label": "Character",
    "to": "Korb @ Thundarr the Barbarian",
    "props": {
     "shows": [
@@ -102122,6 +102292,19 @@
      "Drak Pack"
     ],
     "source": "https://en.wikipedia.org/wiki/Drak_Pack"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Chuck McCann",
+   "to_label": "Character",
+   "to": "Pinky @ Pac-Man (TV series)",
+   "props": {
+    "shows": [
+     "Pac-Man (TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -102324,7 +102507,7 @@
    "from_label": "Person",
    "from": "Corey Burton",
    "to_label": "Character",
-   "to": "Chip 'n' Dale",
+   "to": "Dale @ Chip 'n Dale: Rescue Rangers (TV series)",
    "props": {
     "shows": [
      "Chip 'n Dale: Rescue Rangers (TV series)"
@@ -107073,6 +107256,19 @@
    "from_label": "Person",
    "from": "Frank Welker",
    "to_label": "Character",
+   "to": "Rockjaw @ The Flintstone Comedy Show",
+   "props": {
+    "shows": [
+     "The Flintstone Comedy Show"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Frank Welker",
+   "to_label": "Character",
    "to": "Rocko @ Pink Panther and Sons",
    "props": {
     "shows": [
@@ -107426,19 +107622,6 @@
    "from": "Frank Welker",
    "to_label": "Character",
    "to": "T.V. Screenstone @ The Flintstone Comedy Show",
-   "props": {
-    "shows": [
-     "The Flintstone Comedy Show"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Frank Welker",
-   "to_label": "Character",
-   "to": "The Frankenstones",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -118760,12 +118943,12 @@
    "from_label": "Person",
    "from": "Neil Ross",
    "to_label": "Character",
-   "to": "Duane @ Kissyfur",
+   "to": "Clyde @ Pac-Man (TV series)",
    "props": {
     "shows": [
-     "Kissyfur"
+     "Pac-Man (TV series)"
     ],
-    "source": "https://en.wikipedia.org/wiki/Kissyfur"
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -118773,12 +118956,12 @@
    "from_label": "Person",
    "from": "Neil Ross",
    "to_label": "Character",
-   "to": "Ghosts (Pac-Man)",
+   "to": "Duane @ Kissyfur",
    "props": {
     "shows": [
-     "Pac-Man (TV series)"
+     "Kissyfur"
     ],
-    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+    "source": "https://en.wikipedia.org/wiki/Kissyfur"
    }
   },
   {
@@ -119866,7 +120049,7 @@
    "from_label": "Person",
    "from": "Paul Reubens",
    "to_label": "Character",
-   "to": "The Frankenstones",
+   "to": "Freaky Frankenstone @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -122726,12 +122909,12 @@
    "from_label": "Person",
    "from": "Ruta Lee",
    "to_label": "Character",
-   "to": "Morgan le Fay",
+   "to": "Hidea Frankenstone @ The Flintstone Comedy Show",
    "props": {
     "shows": [
-     "The Smurfs (1981 TV series)"
+     "The Flintstone Comedy Show"
     ],
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -122739,12 +122922,12 @@
    "from_label": "Person",
    "from": "Ruta Lee",
    "to_label": "Character",
-   "to": "The Frankenstones",
+   "to": "Morgan le Fay",
    "props": {
     "shows": [
-     "The Flintstone Comedy Show"
+     "The Smurfs (1981 TV series)"
     ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
    }
   },
   {
@@ -124091,19 +124274,6 @@
    "from_label": "Person",
    "from": "Susan Silo",
    "to_label": "Character",
-   "to": "Ghosts (Pac-Man)",
-   "props": {
-    "shows": [
-     "Pac-Man (TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Susan Silo",
-   "to_label": "Character",
    "to": "Mrs. Amelia Escrow @ Foofur",
    "props": {
     "shows": [
@@ -124175,6 +124345,19 @@
      "Kidd Video"
     ],
     "source": "https://en.wikipedia.org/wiki/Kidd_Video"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Susan Silo",
+   "to_label": "Character",
+   "to": "Sue @ Pac-Man (TV series)",
+   "props": {
+    "shows": [
+     "Pac-Man (TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
   },
   {
@@ -125105,7 +125288,7 @@
    "from_label": "Person",
    "from": "Tress MacNeille",
    "to_label": "Character",
-   "to": "Chip 'n' Dale",
+   "to": "Chip @ Chip 'n Dale: Rescue Rangers (TV series)",
    "props": {
     "shows": [
      "Chip 'n Dale: Rescue Rangers (TV series)"
@@ -126054,7 +126237,7 @@
    "from_label": "Person",
    "from": "Zelda Rubinstein",
    "to_label": "Character",
-   "to": "The Frankenstones",
+   "to": "Atrocia Frankenstone @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"

@@ -36,6 +36,17 @@ class GraphJsonTest(unittest.TestCase):
                 with self.subTest(key=n["key"]):
                     self.assertNotRegex(n["key"], r"#|^List of | characters( and species)?$")
 
+    def test_no_character_is_keyed_by_a_group_page_its_members_were_linked_to(self):
+        characters = {n["key"] for n in GRAPH["nodes"] if n["label"] == "Character"}
+        for group in ("Bebop and Rocksteady", "Chip 'n' Dale", "Ghosts (Pac-Man)",
+                      "The Frankenstones"):
+            self.assertNotIn(group, characters)
+        self.assertIn("Bebop @ Teenage Mutant Ninja Turtles (1987 TV series)", characters)
+        self.assertIn("Inky @ Pac-Man (TV series)", characters)
+        # Baby Kermit and Adult Kermit are one character, so the page still keys it.
+        rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
+        self.assertIn(("APPEARS_IN", "Kermit the Frog", "Muppet Babies (1984 TV series)"), rels)
+
     def test_every_relationship_joins_two_nodes_in_the_file(self):
         keys = {(n["label"], n["key"]) for n in GRAPH["nodes"]}
         for r in GRAPH["rels"]:

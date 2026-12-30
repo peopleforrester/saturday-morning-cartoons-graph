@@ -518,6 +518,20 @@ def show_record(
 # --- graph derivation -------------------------------------------------------------------------
 
 
+def one_character(page: str, names: set[str]) -> bool:
+    """True when the names one show links to `page` are a single character's.
+
+    Baby Kermit and Adult Kermit share "Kermit" with each other and with Kermit the Frog, and
+    an alter ego (He-Man, Prince Adam) is named after the page. Bebop and Rocksteady share no
+    word, and Hidea and Frank Frankenstone share a surname The Frankenstones holds only in the
+    plural, so those are the members of a group page.
+    """
+    if len(names) < 2 or strip_disambiguator(page) in names:
+        return True
+    shared = set.intersection(*(set(n.lower().split()) for n in names))
+    return bool(shared & set(strip_disambiguator(page).lower().split()))
+
+
 def build_graph(shows: list[dict], airings: list[tuple[str, str, str, bool]]) -> dict:
     nodes: dict[tuple[str, str], dict] = {}
     rels: dict[tuple, dict] = {}
@@ -572,7 +586,15 @@ def build_graph(shows: list[dict], airings: list[tuple[str, str, str, bool]]) ->
         src = {"source": s["url"]}
         for actor in s["voices"] + [a for a, _, _ in s["cast"]]:
             rel("VOICED_IN", person(actor), show, **src)
+        linked: dict[str, set[str]] = {}
+        for _, name, target in s["cast"]:
+            if target:
+                linked.setdefault(target, set()).add(name)
         for actor, name, target in s["cast"]:
+            # A page two of the show's characters link under unrelated names holds a group
+            # (Bebop and Rocksteady), so each member is keyed by its name within the show.
+            if target and not one_character(target, linked[target]):
+                target = None
             key = target or f"{name} @ {s['key']}"
             char = ("Character", node("Character", key, name=name))
             rel("VOICES", person(actor), char, shows=[s["key"]], **src)

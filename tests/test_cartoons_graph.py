@@ -402,6 +402,72 @@ class BuildGraphTest(unittest.TestCase):
         self.assertIn(("VOICES", "Linda Sorenson", "Miss Grundy @ The New Archies"), rels)
         self.assertIn(("VOICES", "Marvin Goldhar", "Mr. Weatherbee @ The New Archies"), rels)
 
+    def test_characters_linked_into_one_group_page_keep_their_own_nodes(self):
+        article = (
+            "== Characters ==\n"
+            "** '''[[Bebop and Rocksteady|Rocksteady]]''' (voiced by [[Cam Clarke]]) – One of "
+            "Shredder's incompetent, oafish henchmen.\n"
+            "** '''[[Bebop and Rocksteady|Bebop]]''' (voiced by [[Barry Gordon]] in most "
+            "episodes) – An African-American male with a mohawk.\n"
+        )
+        show = cg.show_record("Teenage Mutant Ninja Turtles (1987 TV series)", article, [])
+        graph = cg.build_graph([show], [])
+        chars = {n["key"]: n["props"]["name"] for n in graph["nodes"] if n["label"] == "Character"}
+        self.assertEqual(
+            chars,
+            {
+                "Rocksteady @ Teenage Mutant Ninja Turtles (1987 TV series)": "Rocksteady",
+                "Bebop @ Teenage Mutant Ninja Turtles (1987 TV series)": "Bebop",
+            },
+        )
+        rels = {(r["type"], r["from"], r["to"]) for r in graph["rels"]}
+        self.assertIn(
+            ("VOICES", "Cam Clarke", "Rocksteady @ Teenage Mutant Ninja Turtles (1987 TV series)"),
+            rels,
+        )
+        self.assertIn(
+            ("VOICES", "Barry Gordon", "Bebop @ Teenage Mutant Ninja Turtles (1987 TV series)"),
+            rels,
+        )
+
+    def test_one_character_linked_under_two_names_keeps_one_node(self):
+        # Baby Kermit and Adult Kermit share "Kermit" with each other and the page, and the
+        # other show's Kermit the Frog links the same page, so all three are one character.
+        babies = (
+            "== Cast ==\n"
+            "* [[Frank Welker]] as [[Kermit the Frog|Baby Kermit]], [[Kermit the Frog|Adult "
+            "Kermit]], [[Beaker (Muppet)|Baby Beaker]]\n"
+        )
+        monsters = "== Cast ==\n*[[Jim Henson]] as [[Kermit the Frog]] and [[Dr. Teeth]]\n"
+        graph = cg.build_graph(
+            [
+                cg.show_record("Muppet Babies (1984 TV series)", babies, []),
+                cg.show_record("Little Muppet Monsters", monsters, []),
+            ],
+            [],
+        )
+        chars = {n["key"] for n in graph["nodes"] if n["label"] == "Character"}
+        self.assertEqual(chars, {"Kermit the Frog", "Beaker (Muppet)", "Dr. Teeth"})
+        rels = {(r["type"], r["from"], r["to"]) for r in graph["rels"]}
+        self.assertIn(("APPEARS_IN", "Kermit the Frog", "Muppet Babies (1984 TV series)"), rels)
+        self.assertIn(("APPEARS_IN", "Kermit the Frog", "Little Muppet Monsters"), rels)
+
+    def test_one_character_reads_shared_words_and_the_page_name(self):
+        self.assertTrue(cg.one_character("Kermit the Frog", {"Baby Kermit", "Adult Kermit"}))
+        self.assertTrue(cg.one_character("Baby Pac-Man", {"Pac-Baby"}))
+        # An alter ego: one of the names is the page's own name.
+        self.assertTrue(cg.one_character("He-Man", {"He-Man", "Prince Adam"}))
+        self.assertFalse(cg.one_character("Chip 'n' Dale", {"Chip", "Dale"}))
+        self.assertFalse(
+            cg.one_character("Ghosts (Pac-Man)", {"Inky", "Blinky", "Pinky", "Clyde", "Sue"})
+        )
+        # A family surname the page holds only in the plural names the group's members.
+        self.assertFalse(
+            cg.one_character(
+                "The Frankenstones", {"Hidea Frankenstone", "Frank Frankenstone"}
+            )
+        )
+
     def test_show_carries_its_page_and_revision(self):
         graph = transformers_graph()
         show = next(n for n in graph["nodes"] if n["label"] == "Show")
