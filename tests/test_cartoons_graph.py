@@ -218,6 +218,23 @@ class ArticleTest(unittest.TestCase):
         self.assertEqual(cg.names("Jim Henson<br>and others"), ["Jim Henson"])
         self.assertNotIn("Partners", cg.names("Lafferty, Harwood, and Partners<br>Milktrain"))
 
+    def test_names_keep_a_comma_run_ending_in_and_as_one_name_on_a_list_line(self):
+        self.assertEqual(
+            cg.names("Lafferty, Harwood, and Partners<br>Milktrain Productions"),
+            ["Lafferty, Harwood, and Partners", "Milktrain Productions"],
+        )
+        self.assertEqual(
+            cg.names("* Lafferty, Harwood, and Partners\n* Milktrain"),
+            ["Lafferty, Harwood, and Partners", "Milktrain"],
+        )
+        # One line is a list of its own, and linked names are separate names.
+        self.assertEqual(cg.names("Ann Lee, Bo Ray, and Cy Moe"), ["Ann Lee", "Bo Ray"])
+        self.assertEqual(
+            cg.names("[[Ann Lee]], [[Bo Ray]], and [[Cy Moe]]<br>Dee"),
+            ["Ann Lee", "Bo Ray", "Cy Moe", "Dee"],
+        )
+        self.assertEqual(cg.names("Ann Lee, Bo Ray<br>Dee"), ["Ann Lee", "Bo Ray", "Dee"])
+
     def test_based_on_drops_infobox_prose(self):
         # A maker whose work is only described ("Characters") pairs with nothing.
         self.assertEqual(cg.based_on("''Characters'' by [[Nintendo]]"), [])

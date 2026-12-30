@@ -254,3 +254,30 @@ nothing else:
 Studios, distributors, voices, creators, composers, genres, networks and related shows are
 unchanged. Makers moved from 103 to 104, people from 1,281 to 1,282 and relationships from
 8,855 to 8,857.
+
+## 2026-12-30 · A comma run ending in ", and" on a list line names one company (#26)
+
+`names` split every infobox value on commas, so Curious George (1982 TV series)'s company
+field, `Lafferty, Harwood, and Partners<br>Milktrain Productions<br>...`, made the Studios
+`Lafferty` and `Harwood` and dropped `and Partners`. A comma split alone cannot tell a list of
+names from one name that holds commas. The rule: when a value lists its items on separate
+lines (`<br>`, bullets or line breaks), a line of unlinked text whose last comma part starts
+with `and` or `&` is one name, kept as the page writes it. A value on one line,
+such as `Ann Lee, Bo Ray, and Cy Moe`, still splits on its commas, and so does a run of links,
+since each link names its own page.
+
+`names` reads every infobox field, so the check covered all of them. The base code's
+`rebuild` wrote a graph.json byte for byte equal to the committed one, so the diff comes from
+this fix alone. Old and new `names` were then compared on all 5,432 infobox values of the 248
+recorded revisions, with and without link labels, and `based_on` on every source field. Two
+values moved:
+
+- Curious George (1982 TV series)'s `company`: the Studios `Lafferty` and `Harwood` and their
+  two `PRODUCED_BY` relationships are replaced by one Studio, `Lafferty, Harwood, and
+  Partners`, and one `PRODUCED_BY`.
+- Thundarr the Barbarian's `caption` now reads as one item. The graph never reads `caption`,
+  so no node or relationship moves.
+
+Voices, creators, developers, composers, distributors, genres, networks, sources and makers are
+unchanged. Studios moved from 229 to 228, `PRODUCED_BY` from 540 to 539 and relationships
+from 8,857 to 8,856.

@@ -211,7 +211,19 @@ def names(value: str, prefer_label: bool = False) -> list[str]:
     # The last line of a list can carry its joining word ("Toei Animation<br>and Tokyo Dōga").
     # After a comma it stays, since "Lafferty, Harwood, and Partners" is one company's name.
     held = re.sub(r"(^|\n|<br\s*/?>|\*)\s*(?:and|&)\s+", r"\1", held)
-    for item in re.split(r"\n|<br\s*/?>|\*|,|;|\|", held):
+    lines = re.split(r"\n|<br\s*/?>|\*", held)
+    listed = sum(bool(line.strip()) for line in lines) > 1
+    items: list[str] = []
+    for line in lines:
+        # In a list of lines, an unlinked comma run ending in ", and" names one company
+        # ("Lafferty, Harwood, and Partners"); on its own, a line like that lists names.
+        if listed and re.fullmatch(
+            r"[^\x00,;|]+(?:,[^\x00,;|]+)*,\s*(?:and|&)\s[^\x00,;|]+", line
+        ):
+            items.append(line)
+        else:
+            items += re.split(r",|;|\|", line)
+    for item in items:
         marks = re.findall(r"\x00(\d+)\x00", item)
         if marks:
             found.extend(links[int(i)] for i in marks if links[int(i)])

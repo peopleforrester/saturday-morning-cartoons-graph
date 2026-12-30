@@ -97,6 +97,16 @@ class GraphJsonTest(unittest.TestCase):
         rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
         self.assertIn(("DEVELOPED", "Allan Foshko", "Land of the Lost (1974 TV series)"), rels)
 
+    def test_curious_george_credits_lafferty_harwood_and_partners_as_one_studio(self):
+        made = {
+            r["to"]
+            for r in GRAPH["rels"]
+            if r["type"] == "PRODUCED_BY" and r["from"] == "Curious George (1982 TV series)"
+        }
+        self.assertIn("Lafferty, Harwood, and Partners", made)
+        studios = {n["key"] for n in GRAPH["nodes"] if n["label"] == "Studio"}
+        self.assertFalse(studios & {"Lafferty", "Harwood"})
+
     def test_no_film_series_is_a_maker(self):
         for n in GRAPH["nodes"]:
             if n["label"] == "Maker":

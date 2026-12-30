@@ -1,7 +1,7 @@
 # saturday-morning-cartoons-graph
 1980s US Saturday morning cartoons: shows, studios, networks, air years and the voice actors who link them. A Relate showcase.
 
-The graph has 248 shows, 1,282 people, 2,059 characters, 229 studios and 8,857 relationships,
+The graph has 248 shows, 1,282 people, 2,059 characters, 228 studios and 8,856 relationships,
 built from English Wikipedia and shipped as a single-file [Relate](https://relatedb.ai/) store,
 [`data/cartoons.rl`](data/cartoons.rl), that opens with no server.
 
@@ -55,7 +55,7 @@ Every node has a unique `key` (the Wikipedia page title, or a constructed key be
 | `Show` | 248 | `url` and `revid` (the page and revision read), `first_year`, `last_year`, `episodes`, `seasons`, `syndicated` |
 | `Person` | 1,282 | voice actors, creators, developers and composers |
 | `Character` | 2,059 | keyed by its own page when the cast list links one, else `<name> @ <show key>`, so two unrelated characters with one name never merge; a link to a section of a page, such as a list of characters, counts as no link, and so does a page one show links under unrelated names, such as Bebop and Rocksteady |
-| `Studio` | 229 | production companies and distributors |
+| `Studio` | 228 | production companies and distributors |
 | `Source` | 90 | the work a show is based on: a toy line, comic or book |
 | `Maker` | 104 | who made the source work: Hasbro, Mattel, Charles M. Schulz |
 | `Genre` | 57 | infobox genres, with "animated" dropped since every show is |
@@ -70,7 +70,7 @@ Every node has a unique `key` (the Wikipedia page title, or a constructed key be
 | `(:Person)-[:CREATED]->(:Show)` | 185 | `source` |
 | `(:Person)-[:DEVELOPED]->(:Show)` | 143 | `source` |
 | `(:Person)-[:COMPOSED_FOR]->(:Show)` | 359 | `source` |
-| `(:Show)-[:PRODUCED_BY]->(:Studio)` | 540 | `source` (the builder also writes `DISTRIBUTED_BY`; this build has none) |
+| `(:Show)-[:PRODUCED_BY]->(:Studio)` | 539 | `source` (the builder also writes `DISTRIBUTED_BY`; this build has none) |
 | `(:Show)-[:BASED_ON]->(:Source)` | 102 | `source` |
 | `(:Source)-[:MADE_BY]->(:Maker)` | 121 | `source` |
 | `(:Show)-[:HAS_GENRE]->(:Genre)` | 385 | `source` |

@@ -29338,13 +29338,6 @@
   },
   {
    "label": "Studio",
-   "key": "Harwood",
-   "props": {
-    "name": "Harwood"
-   }
-  },
-  {
-   "label": "Studio",
    "key": "Hasbro",
    "props": {
     "name": "Hasbro"
@@ -29464,9 +29457,9 @@
   },
   {
    "label": "Studio",
-   "key": "Lafferty",
+   "key": "Lafferty, Harwood, and Partners",
    "props": {
-    "name": "Lafferty"
+    "name": "Lafferty, Harwood, and Partners"
    }
   },
   {
@@ -72168,17 +72161,7 @@
    "from_label": "Show",
    "from": "Curious George (1982 TV series)",
    "to_label": "Studio",
-   "to": "Harwood",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Curious_George_%281982_TV_series%29"
-   }
-  },
-  {
-   "type": "PRODUCED_BY",
-   "from_label": "Show",
-   "from": "Curious George (1982 TV series)",
-   "to_label": "Studio",
-   "to": "Lafferty",
+   "to": "Lafferty, Harwood, and Partners",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Curious_George_%281982_TV_series%29"
    }
