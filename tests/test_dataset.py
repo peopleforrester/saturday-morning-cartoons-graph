@@ -87,10 +87,15 @@ class GraphJsonTest(unittest.TestCase):
                 with self.subTest(key=n["key"]):
                     self.assertNotRegex(n["key"], r"^List of |[Ss]tudio")
 
-    def test_voltron_credits_beast_king_golion_to_toei_animation(self):
+    def test_voltron_credits_beast_king_golion_to_toei_animation_and_tokyo_doga(self):
         rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
         self.assertIn(("BASED_ON", "Voltron (TV series)", "Beast King GoLion"), rels)
         self.assertIn(("MADE_BY", "Beast King GoLion", "Toei Animation"), rels)
+        self.assertIn(("MADE_BY", "Beast King GoLion", "Tokyo Dōga"), rels)
+
+    def test_land_of_the_lost_credits_allan_foshko_as_a_developer(self):
+        rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
+        self.assertIn(("DEVELOPED", "Allan Foshko", "Land of the Lost (1974 TV series)"), rels)
 
     def test_no_film_series_is_a_maker(self):
         for n in GRAPH["nodes"]:

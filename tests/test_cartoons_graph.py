@@ -209,6 +209,15 @@ class ArticleTest(unittest.TestCase):
         self.assertEqual(cg.names("([[#Force Five series|see below]])"), [])
         self.assertEqual(cg.names("[[Peter Cullen]]<br>[[#Cast|others]]"), ["Peter Cullen"])
 
+    def test_names_keep_a_plain_item_that_starts_with_and(self):
+        self.assertEqual(
+            cg.names("Toei Animation<br>and Tokyo Dōga"), ["Toei Animation", "Tokyo Dōga"]
+        )
+        self.assertEqual(cg.names("[[Hasbro]]<br>& Takara"), ["Hasbro", "Takara"])
+        self.assertEqual(cg.names("[[Hasbro]]<br>and<br>Takara"), ["Hasbro", "Takara"])
+        self.assertEqual(cg.names("Jim Henson<br>and others"), ["Jim Henson"])
+        self.assertNotIn("Partners", cg.names("Lafferty, Harwood, and Partners<br>Milktrain"))
+
     def test_based_on_drops_infobox_prose(self):
         # A maker whose work is only described ("Characters") pairs with nothing.
         self.assertEqual(cg.based_on("''Characters'' by [[Nintendo]]"), [])
@@ -311,7 +320,7 @@ class ArticleTest(unittest.TestCase):
                 "{{based on|''[[Beast King GoLion|Beast King Go-Lion]]''"
                 "|Toei Animation<br>and Tokyo Dōga{{efn|name=Un|Uncredited}}}}"
             ),
-            [("Beast King GoLion", ["Toei Animation"])],
+            [("Beast King GoLion", ["Toei Animation", "Tokyo Dōga"])],
         )
         self.assertEqual(cg.based_on("{{based on|[[Shmoo]]|author=[[Al Capp]]}}"), [("Shmoo", [])])
 

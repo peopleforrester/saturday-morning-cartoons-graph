@@ -230,3 +230,27 @@ name now holds balanced parentheses. Names such as `Adult Fozzie (looped dialogu
 the old cut left with more than five words, such as Kevin Keene in Captain N: The Game Master,
 now parse. Characters moved from 2,058 to 2,059, people from 1,280 to 1,281 (Richard Erdman)
 and relationships from 8,845 to 8,855.
+
+## 2026-12-30 · A list line that starts with "and" keeps its name (#24)
+
+`names` drops a plain item that starts with a lowercase word, so the last line of a list that
+carries its joining word, as in Voltron's `Toei Animation<br>and Tokyo Dōga`, lost its name.
+`names` now removes a leading `and` or `&` from an item that starts a line, follows a `<br>`
+or follows a bullet. It leaves the word after a comma: Curious George's company field reads
+`Lafferty, Harwood, and Partners`, one company's name, and stripping there made `Partners` a
+Studio. An "and" alone on a line, as in `[[Friz Freleng]]<br />and<br />[[Blake Edwards]]`,
+was already skipped and still is, and `and others` still names no one.
+
+`names` reads every infobox field, so the rebuild was checked across all of them. The
+rebuild ran the `rebuild` command. With the #23 parser it wrote a graph.json byte for byte
+equal to the committed one, so the diff comes from this fix alone. It moved two fields and
+nothing else:
+
+- Beast King GoLion's makers (Voltron's `based_on`) gain Tokyo Dōga, a `Maker` node and a
+  `MADE_BY` relationship.
+- Land of the Lost (1974)'s developers, `Sid & Marty Krofft <br> and Allan Foshko`, gain
+  Allan Foshko, a `Person` node and a `DEVELOPED` relationship.
+
+Studios, distributors, voices, creators, composers, genres, networks and related shows are
+unchanged. Makers moved from 103 to 104, people from 1,281 to 1,282 and relationships from
+8,855 to 8,857.

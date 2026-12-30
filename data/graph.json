@@ -15479,6 +15479,13 @@
   },
   {
    "label": "Maker",
+   "key": "Tokyo Dōga",
+   "props": {
+    "name": "Tokyo Dōga"
+   }
+  },
+  {
+   "label": "Maker",
    "key": "Tom Patchett",
    "props": {
     "name": "Tom Patchett"
@@ -15867,6 +15874,13 @@
    "key": "Alfred Harvey",
    "props": {
     "name": "Alfred Harvey"
+   }
+  },
+  {
+   "label": "Person",
+   "key": "Allan Foshko",
+   "props": {
+    "name": "Allan Foshko"
    }
   },
   {
@@ -65032,6 +65046,16 @@
   {
    "type": "DEVELOPED",
    "from_label": "Person",
+   "from": "Allan Foshko",
+   "to_label": "Show",
+   "to": "Land of the Lost (1974 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Land_of_the_Lost_%281974_TV_series%29"
+   }
+  },
+  {
+   "type": "DEVELOPED",
+   "from_label": "Person",
    "from": "Andy Heyward",
    "to_label": "Show",
    "to": "The Super Globetrotters",
@@ -70365,6 +70389,16 @@
    "from": "Beast King GoLion",
    "to_label": "Maker",
    "to": "Toei Animation",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Voltron_%28TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
+   "from": "Beast King GoLion",
+   "to_label": "Maker",
+   "to": "Tokyo Dōga",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Voltron_%28TV_series%29"
    }

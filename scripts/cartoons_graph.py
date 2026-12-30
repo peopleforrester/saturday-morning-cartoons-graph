@@ -208,6 +208,9 @@ def names(value: str, prefer_label: bool = False) -> list[str]:
     held = LINK.sub(hold, value)
     held = re.sub(r"\{\{\s*[\w ]+\|", "\n", held)
     held = held.replace("}}", "\n").replace("{{", "\n")
+    # The last line of a list can carry its joining word ("Toei Animation<br>and Tokyo Dōga").
+    # After a comma it stays, since "Lafferty, Harwood, and Partners" is one company's name.
+    held = re.sub(r"(^|\n|<br\s*/?>|\*)\s*(?:and|&)\s+", r"\1", held)
     for item in re.split(r"\n|<br\s*/?>|\*|,|;|\|", held):
         marks = re.findall(r"\x00(\d+)\x00", item)
         if marks:
