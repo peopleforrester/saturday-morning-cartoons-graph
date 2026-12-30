@@ -59,6 +59,23 @@ class GraphJsonTest(unittest.TestCase):
                         "Alex Raymond"):
             self.assertNotIn(creator, labels["Source"])
 
+    def test_no_source_is_a_list_page_or_a_studio(self):
+        for n in GRAPH["nodes"]:
+            if n["label"] == "Source":
+                with self.subTest(key=n["key"]):
+                    self.assertNotRegex(n["key"], r"^List of |[Ss]tudio")
+
+    def test_voltron_credits_beast_king_golion_to_toei_animation(self):
+        rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
+        self.assertIn(("BASED_ON", "Voltron (TV series)", "Beast King GoLion"), rels)
+        self.assertIn(("MADE_BY", "Beast King GoLion", "Toei Animation"), rels)
+
+    def test_no_film_series_is_a_maker(self):
+        for n in GRAPH["nodes"]:
+            if n["label"] == "Maker":
+                with self.subTest(key=n["key"]):
+                    self.assertNotRegex(n["key"], r"\(film series\)$")
+
     def test_defenders_of_the_earth_pairs_flash_gordon_with_alex_raymond(self):
         rels = {(r["type"], r["from"], r["to"]) for r in GRAPH["rels"]}
         self.assertIn(("BASED_ON", "Defenders of the Earth", "Flash Gordon"), rels)

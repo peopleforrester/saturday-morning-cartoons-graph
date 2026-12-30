@@ -357,19 +357,40 @@ def is_animated(categories: list[str], box: dict[str, str]) -> bool:
 
 
 # Infobox words that describe a source instead of naming one: "''Characters'' by
-# [[Nintendo]]", "A concept by ...", Robotech's "'''Part 1'''" list headings.
-SOURCE_PROSE = re.compile(r"(?:an? )?(?:characters?|concept|part \d+)", re.IGNORECASE)
+# [[Nintendo]]", "A concept by ...", Robotech's "'''Part 1'''" list headings, and
+# "MGM Cartoon Studio characters".
+SOURCE_PROSE = re.compile(
+    r"(?:an? |.+ )?characters?|(?:an? )?(?:concept|part \d+)", re.IGNORECASE
+)
 
 
 # The Based on template and its redirects: {{based on|...}}, {{based_on|...}}, {{basedon|...}}.
 BASED_ON_TEMPLATE = re.compile(r"\{\{\s*based[ _]?on\s*\|", re.IGNORECASE)
+
+# A link after a possessive names that maker's work, not another maker:
+# "[[Blake Edwards]]'<br>[[The Pink Panther (film series)|films]]". The apostrophe follows a
+# word or a link and stands alone, so a closing '' of italics never matches.
+POSSESSIVE_LINK = re.compile(r"(?<=[\w\]])'s?(?!')(?:\s|<br\s*/?>)*\[\[[^\]]*\]\]")
+
+
+def _source_link(m: re.Match) -> str:
+    """A link to a list page, or one labeled as characters, read as its label.
+
+    The page behind `[[List of Pac-Man video games|Pac-Man]]` is a list and the one behind
+    `[[Metro-Goldwyn-Mayer cartoon studio|MGM Cartoon Studio characters]]` a studio; the
+    label names the work, or shows it is only described.
+    """
+    target, label = m.group(1), m.group(2)
+    if label and (target.startswith("List of ") or SOURCE_PROSE.fullmatch(plain(label))):
+        return label
+    return m.group(0)
 
 
 def _works_by(text: str) -> tuple[list[str], list[str]]:
     """(works, makers) from "''Work'' by Maker" text, or (works, []) with no "by"."""
     if re.search(r"\bby\b", text):
         work, maker = re.split(r"\bby\b", text, maxsplit=1)
-        return names(work), names(maker)
+        return names(work), names(POSSESSIVE_LINK.sub("'", maker))
     return names(text), []
 
 
@@ -379,14 +400,16 @@ def based_on(value: str) -> list[tuple[str, list[str]]]:
     Each Based on template pairs its own works with its own makers, so a value holding
     two templates never credits one template's maker with the other's work.
     """
-    value = REF.sub("", value or "")
+    value = LINK.sub(_source_link, REF.sub("", value or ""))
     groups: list[tuple[list[str], list[str]]] = []
     i = 0
     while m := BASED_ON_TEMPLATE.search(value, i):
         i = template_end(value, m.start())
         args = split_top(value[m.start() + 2 : i - 2])[1:]
         works, makers = _works_by(args[0]) if args else ([], [])
-        makers += [n for a in args[1:] if "=" not in a for n in names(a)]
+        # A named argument (`author=...`) is skipped; an "=" inside a nested template, such
+        # as a footnote's `{{efn|name=Un|...}}`, leaves its argument a maker.
+        makers += [n for a in args[1:] if "=" not in drop_templates(a) for n in names(a)]
         groups.append((works, makers))
     if not groups:
         groups.append(_works_by(value))

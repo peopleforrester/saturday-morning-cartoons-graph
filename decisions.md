@@ -155,3 +155,27 @@ A link to a whole page that holds a group (`Bebop and Rocksteady`, `Chip 'n' Dal
 `Ghosts (Pac-Man)`, `The Frankenstones`) still merges its members. No rule from the link
 alone separates those from one character under two names (`Baby Kermit` and `Kermit the
 Frog` both link `Kermit the Frog`), so the README's Known gaps lists it.
+
+## 2026-12-30 · based_on reads list-page labels, footnoted makers and possessives (#21)
+
+Three `based_on` shapes still put a page in the wrong label. A link to a `List of` page, or
+one whose label says it is characters, now reads as its label: `[[List of Pac-Man video
+games|Pac-Man]]` gives the Source `Pac-Man`, while `[[List of Scooby-Doo characters|Characters]]`
+and `[[Metro-Goldwyn-Mayer cartoon studio|MGM Cartoon Studio characters]]` only describe a
+source and are dropped, as `''Characters'' by [[Nintendo]]` already was. The rule keys off
+`List of` and the label because the studio and list pages share no other mark in the link.
+Deriving `Scooby-Doo` or `Teenage Mutant Ninja Turtles` from the list title was left out: it
+guesses a page the infobox never names. So those shows have no Source, and Hanna-Barbera
+Productions, Kevin Eastman and Peter Laird leave `Maker`; the README's Known gaps says so.
+
+A Based on argument is skipped as a named one only when its `=` sits outside nested
+templates, so Voltron's `Toei Animation<br>and Tokyo Dōga{{efn|name=Un|Uncredited}}` credits
+Beast King GoLion to Toei Animation. Tokyo Dōga still drops out, since `names` reads an
+item starting with a lowercase "and" as prose. In the "by" form, a link after a possessive
+apostrophe names that maker's work, so `[[Blake Edwards]]'<br>[[The Pink Panther (film
+series)|films]]` keeps Blake Edwards and drops the film series.
+
+The rebuild ran the `rebuild` command. With the #19 parser it wrote a graph.json byte for
+byte equal to the committed one, so the diff comes from this fix alone. It changes only
+`Source` and `Maker` nodes and `BASED_ON` and `MADE_BY` relationships: sources moved from 93
+to 90, makers from 107 to 103 and relationships from 8,841 to 8,834.

@@ -260,6 +260,49 @@ class ArticleTest(unittest.TestCase):
             [("Justice League", ["Gardner Fox"])],
         )
 
+    def test_based_on_reads_the_label_of_a_list_page_or_a_characters_link(self):
+        self.assertEqual(
+            cg.based_on("{{based on|''[[List of Pac-Man video games|Pac-Man]]''|[[Toru Iwatani]]}}"),
+            [("Pac-Man", ["Toru Iwatani"])],
+        )
+        self.assertEqual(
+            cg.based_on(
+                "{{Based on|[[List of Scooby-Doo characters|Characters]]|[[Hanna-Barbera Productions]]}}"
+            ),
+            [],
+        )
+        self.assertEqual(
+            cg.based_on(
+                "{{based on|''[[Droopy]]''|[[Tex Avery]]}}"
+                "{{based on|[[Metro-Goldwyn-Mayer cartoon studio|MGM Cartoon Studio characters]]}}"
+            ),
+            [("Droopy", ["Tex Avery"])],
+        )
+
+    def test_based_on_keeps_a_maker_whose_footnote_holds_an_equals_sign(self):
+        self.assertEqual(
+            cg.based_on(
+                "{{based on|''[[Beast King GoLion|Beast King Go-Lion]]''"
+                "|Toei Animation<br>and Tokyo Dōga{{efn|name=Un|Uncredited}}}}"
+            ),
+            [("Beast King GoLion", ["Toei Animation"])],
+        )
+        self.assertEqual(cg.based_on("{{based on|[[Shmoo]]|author=[[Al Capp]]}}"), [("Shmoo", [])])
+
+    def test_based_on_skips_a_work_named_after_a_possessive_maker(self):
+        self.assertEqual(
+            cg.based_on(
+                "''[[Pink Panther (character)|The Pink Panther]]'' created by [[David H. DePatie]]"
+                "<br>[[Friz Freleng]]<br />and<br />[[Blake Edwards]]'<br>"
+                "[[The Pink Panther (film series)|films]]"
+            ),
+            [("Pink Panther (character)", ["David H. DePatie", "Friz Freleng", "Blake Edwards"])],
+        )
+        self.assertEqual(
+            cg.based_on("''[[Masters of the Universe]]''<br />by [[Mattel]]''<br>[[Hasbro]]"),
+            [("Masters of the Universe", ["Mattel", "Hasbro"])],
+        )
+
 
 class FilterTest(unittest.TestCase):
     def test_is_animated_uses_categories_or_genre(self):

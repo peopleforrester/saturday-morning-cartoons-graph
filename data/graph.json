@@ -15017,13 +15017,6 @@
   },
   {
    "label": "Maker",
-   "key": "Hanna-Barbera Productions",
-   "props": {
-    "name": "Hanna-Barbera Productions"
-   }
-  },
-  {
-   "label": "Maker",
    "key": "Harold Ramis",
    "props": {
     "name": "Harold Ramis"
@@ -15146,13 +15139,6 @@
    "key": "Ken Spears",
    "props": {
     "name": "Ken Spears"
-   }
-  },
-  {
-   "label": "Maker",
-   "key": "Kevin Eastman",
-   "props": {
-    "name": "Kevin Eastman"
    }
   },
   {
@@ -15290,13 +15276,6 @@
   },
   {
    "label": "Maker",
-   "key": "Peter Laird",
-   "props": {
-    "name": "Peter Laird"
-   }
-  },
-  {
-   "label": "Maker",
    "key": "Pierre \"Peyo\" Culliford",
    "props": {
     "name": "Pierre \"Peyo\" Culliford"
@@ -15405,13 +15384,6 @@
    "key": "Tex Avery",
    "props": {
     "name": "Tex Avery"
-   }
-  },
-  {
-   "label": "Maker",
-   "key": "The Pink Panther (film series)",
-   "props": {
-    "name": "The Pink Panther"
    }
   },
   {
@@ -28239,27 +28211,6 @@
   },
   {
    "label": "Source",
-   "key": "List of Pac-Man video games",
-   "props": {
-    "name": "List of Pac-Man video games"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "List of Scooby-Doo characters",
-   "props": {
-    "name": "List of Scooby-Doo characters"
-   }
-  },
-  {
-   "label": "Source",
-   "key": "List of Teenage Mutant Ninja Turtles characters",
-   "props": {
-    "name": "List of Teenage Mutant Ninja Turtles characters"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Looney Tunes",
    "props": {
     "name": "Looney Tunes"
@@ -28295,13 +28246,6 @@
   },
   {
    "label": "Source",
-   "key": "Metro-Goldwyn-Mayer cartoon studio",
-   "props": {
-    "name": "Metro-Goldwyn-Mayer cartoon studio"
-   }
-  },
-  {
-   "label": "Source",
    "key": "Monchhichi",
    "props": {
     "name": "Monchhichi"
@@ -28319,6 +28263,13 @@
    "key": "Our Gang",
    "props": {
     "name": "Our Gang"
+   }
+  },
+  {
+   "label": "Source",
+   "key": "Pac-Man",
+   "props": {
+    "name": "Pac-Man"
    }
   },
   {
@@ -58407,16 +58358,6 @@
   {
    "type": "BASED_ON",
    "from_label": "Show",
-   "from": "A Pup Named Scooby-Doo",
-   "to_label": "Source",
-   "to": "List of Scooby-Doo characters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/A_Pup_Named_Scooby-Doo"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
    "from": "ALF: The Animated Series",
    "to_label": "Source",
    "to": "ALF (TV series)",
@@ -58779,7 +58720,7 @@
    "from_label": "Show",
    "from": "Pac-Man (TV series)",
    "to_label": "Source",
-   "to": "List of Pac-Man video games",
+   "to": "Pac-Man",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
    }
@@ -59032,26 +58973,6 @@
    "to": "Teen Wolf",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Teen_Wolf_%281986_TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "Teenage Mutant Ninja Turtles (1987 TV series)",
-   "to_label": "Source",
-   "to": "List of Teenage Mutant Ninja Turtles characters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The 13 Ghosts of Scooby-Doo",
-   "to_label": "Source",
-   "to": "List of Scooby-Doo characters",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_13_Ghosts_of_Scooby-Doo"
    }
   },
   {
@@ -59390,16 +59311,6 @@
    "from": "The Tom and Jerry Comedy Show",
    "to_label": "Source",
    "to": "Droopy",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show"
-   }
-  },
-  {
-   "type": "BASED_ON",
-   "from_label": "Show",
-   "from": "The Tom and Jerry Comedy Show",
-   "to_label": "Source",
-   "to": "Metro-Goldwyn-Mayer cartoon studio",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Tom_and_Jerry_Comedy_Show"
    }
@@ -70257,6 +70168,16 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Beast King GoLion",
+   "to_label": "Maker",
+   "to": "Toei Animation",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Voltron_%28TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Beetlejuice",
    "to_label": "Maker",
    "to": "Larry Wilson (screenwriter)",
@@ -70607,46 +70528,6 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
-   "from": "List of Pac-Man video games",
-   "to_label": "Maker",
-   "to": "Toru Iwatani",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "List of Scooby-Doo characters",
-   "to_label": "Maker",
-   "to": "Hanna-Barbera Productions",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_13_Ghosts_of_Scooby-Doo"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "List of Teenage Mutant Ninja Turtles characters",
-   "to_label": "Maker",
-   "to": "Kevin Eastman",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "List of Teenage Mutant Ninja Turtles characters",
-   "to_label": "Maker",
-   "to": "Peter Laird",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
    "from": "Looney Tunes",
    "to_label": "Maker",
    "to": "Warner Bros. Cartoons",
@@ -70727,6 +70608,16 @@
   {
    "type": "MADE_BY",
    "from_label": "Source",
+   "from": "Pac-Man",
+   "to_label": "Maker",
+   "to": "Toru Iwatani",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "MADE_BY",
+   "from_label": "Source",
    "from": "Paddington Bear",
    "to_label": "Maker",
    "to": "Michael Bond",
@@ -70780,16 +70671,6 @@
    "from": "Pink Panther (character)",
    "to_label": "Maker",
    "to": "Friz Freleng",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/Pink_Panther_and_Sons"
-   }
-  },
-  {
-   "type": "MADE_BY",
-   "from_label": "Source",
-   "from": "Pink Panther (character)",
-   "to_label": "Maker",
-   "to": "The Pink Panther (film series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Pink_Panther_and_Sons"
    }
