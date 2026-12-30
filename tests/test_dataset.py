@@ -36,6 +36,17 @@ class GraphJsonTest(unittest.TestCase):
                 with self.subTest(key=n["key"]):
                     self.assertNotRegex(n["key"], r"#|^List of | characters( and species)?$")
 
+    def test_no_character_key_or_name_holds_an_unclosed_parenthesis(self):
+        for n in GRAPH["nodes"]:
+            if n["label"] == "Character":
+                for text in (n["key"], n["props"]["name"]):
+                    with self.subTest(text=text):
+                        depth = 0
+                        for ch in text:
+                            depth += {"(": 1, ")": -1}.get(ch, 0)
+                            self.assertGreaterEqual(depth, 0)
+                        self.assertEqual(depth, 0)
+
     def test_no_character_is_keyed_by_a_group_page_its_members_were_linked_to(self):
         characters = {n["key"] for n in GRAPH["nodes"] if n["label"] == "Character"}
         for group in ("Bebop and Rocksteady", "Chip 'n' Dale", "Ghosts (Pac-Man)",

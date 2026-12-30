@@ -177,6 +177,32 @@ class ArticleTest(unittest.TestCase):
             ],
         )
 
+    def test_cast_drops_a_parenthetical_before_splitting_characters(self):
+        # A comma, "and", semicolon or colon inside parentheses never splits a character,
+        # so no name keeps half of a parenthetical.
+        text = (
+            "== Cast ==\n"
+            "* [[Wesley Eure]] as [[Land of the Lost characters#The Marshalls|Rick Marshall]] "
+            "(seasons 1 and 2)\n"
+            "* [[Mel Blanc]] as Dino, Cavemouse (\"Dino and Cavemouse\" segments), "
+            "Barney Rubble\n"
+            "* [[Greg Berg]] as [[Fozzie Bear|Adult Fozzie]] (looped dialogue, 1984); "
+            "Oon (alternate: Ohn)\n"
+            "* Tye (in \"Harvest of Doom\", voiced by [[Bob Ridgely]])\n"
+        )
+        self.assertEqual(
+            cg.cast(text, set()),
+            [
+                ("Wesley Eure", "Rick Marshall", None),
+                ("Mel Blanc", "Dino", None),
+                ("Mel Blanc", "Cavemouse", None),
+                ("Mel Blanc", "Barney Rubble", None),
+                ("Greg Berg", "Adult Fozzie", "Fozzie Bear"),
+                ("Greg Berg", "Oon", None),
+                ("Bob Ridgely", "Tye", None),
+            ],
+        )
+
     def test_names_skip_links_to_a_section_of_the_same_page(self):
         self.assertEqual(cg.names("[[#Voice cast|See below]]"), [])
         self.assertEqual(cg.names("See [[#Voice cast and characters|Voices]]"), [])

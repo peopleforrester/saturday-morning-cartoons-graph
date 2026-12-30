@@ -207,3 +207,26 @@ four group Character nodes, which become 14 characters keyed within their shows,
 `VOICES` and `APPEARS_IN` relationships: characters moved from 2,048 to 2,058 and
 relationships from 8,834 to 8,845 (10 `APPEARS_IN` and one `VOICES`, since Chuck McCann now
 voices Blinky and Pinky as two characters).
+
+## 2026-12-30 · The cast parser drops a parenthetical before it splits characters (#23)
+
+The cast parser split a character fragment on commas, slashes, semicolons and "and", and cut
+it at a colon or a spaced dash, before it removed parentheses. A note such as
+`Rick Marshall (seasons 1 and 2)` or `Cavemouse ("Dino and Cavemouse" segments)` was cut in
+half, so a name kept an open parenthesis (`Rick Marshall (seasons 1`) and the rest became a
+character of its own (`Cavemouse" segments")`). Since #19 such a name became a key, as in
+`Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)`.
+
+The parser now removes every parenthetical outside a link, innermost first, before the cut
+and the split. It also drops a parenthesis left open at the end of the fragment, which the
+voiced-by form leaves when the credit sits inside the parentheses, as in
+`Tye (in "Harvest of Doom", voiced by [[Bob Ridgely]])`. Parentheses inside a link's label
+are still removed from each name after the split.
+
+The rebuild ran the `rebuild` command. With the #22 parser it wrote a graph.json byte for byte
+equal to the committed one, so the diff comes from this fix alone. Every Character key and
+name now holds balanced parentheses. Names such as `Adult Fozzie (looped dialogue` and
+`Mario (both live-action` lose their leftover, fragments such as `Dino")` go, and credits
+the old cut left with more than five words, such as Kevin Keene in Captain N: The Game Master,
+now parse. Characters moved from 2,058 to 2,059, people from 1,280 to 1,281 (Richard Erdman)
+and relationships from 8,845 to 8,855.

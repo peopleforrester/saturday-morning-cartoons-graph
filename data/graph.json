@@ -44,9 +44,9 @@
   },
   {
    "label": "Character",
-   "key": "Adella (in \"Stop @ The Smurfs (1981 TV series)",
+   "key": "Adella @ The Smurfs (1981 TV series)",
    "props": {
-    "name": "Adella (in \"Stop"
+    "name": "Adella"
    }
   },
   {
@@ -257,6 +257,13 @@
    "key": "Animal (Muppet)",
    "props": {
     "name": "Animal"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Animal Control Officer @ The Flintstone Comedy Show",
+   "props": {
+    "name": "Animal Control Officer"
    }
   },
   {
@@ -1206,6 +1213,13 @@
   },
   {
    "label": "Character",
+   "key": "Blue Eyes @ The Smurfs (1981 TV series)",
+   "props": {
+    "name": "Blue Eyes"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Blue Falcon @ Laff-A-Lympics",
    "props": {
     "name": "Blue Falcon"
@@ -1447,6 +1461,13 @@
    "key": "Brad \"Giff\" Gifford @ McGee and Me!",
    "props": {
     "name": "Brad \"Giff\" Gifford"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Brad McBricker @ The Flintstone Kids",
+   "props": {
+    "name": "Brad McBricker"
    }
   },
   {
@@ -1866,7 +1887,7 @@
    "label": "Character",
    "key": "Captain Caveman and the Teen Angels",
    "props": {
-    "name": "Captain Caveman (\"Captain Caveman"
+    "name": "Captain Caveman"
    }
   },
   {
@@ -2004,16 +2025,9 @@
   },
   {
    "label": "Character",
-   "key": "Cavemouse (\"Dino @ The Flintstone Comedy Show",
+   "key": "Cavemouse @ The Flintstone Comedy Show",
    "props": {
-    "name": "Cavemouse (\"Dino"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Cavemouse\" segments\") @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Cavemouse\" segments\")"
+    "name": "Cavemouse"
    }
   },
   {
@@ -2060,14 +2074,14 @@
   },
   {
    "label": "Character",
-   "key": "Charlie (in \"Barney @ The Flintstone Comedy Show",
+   "key": "Charlie @ Muppet Babies (1984 TV series)",
    "props": {
-    "name": "Charlie (in \"Barney"
+    "name": "Charlie"
    }
   },
   {
    "label": "Character",
-   "key": "Charlie @ Muppet Babies (1984 TV series)",
+   "key": "Charlie @ The Flintstone Comedy Show",
    "props": {
     "name": "Charlie"
    }
@@ -2396,6 +2410,13 @@
   },
   {
    "label": "Character",
+   "key": "Clyde @ The Plastic Man Comedy/Adventure Show",
+   "props": {
+    "name": "Clyde"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Coby Toda @ Star Wars: Droids",
    "props": {
     "name": "Coby Toda"
@@ -2455,13 +2476,6 @@
    "key": "Computerhead @ The Plastic Man Comedy/Adventure Show",
    "props": {
     "name": "Computerhead"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Conrad spelled backwards) @ The Tarzan/Lone Ranger Adventure Hour",
-   "props": {
-    "name": "Conrad spelled backwards)"
    }
   },
   {
@@ -2914,6 +2928,13 @@
   },
   {
    "label": "Character",
+   "key": "Denisa @ The Smurfs (1981 TV series)",
+   "props": {
+    "name": "Denisa"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Dennis Mitchell @ Dennis the Menace (1986 TV series)",
    "props": {
     "name": "Dennis Mitchell"
@@ -3005,6 +3026,13 @@
   },
   {
    "label": "Character",
+   "key": "Dinky @ Pac-Man (TV series)",
+   "props": {
+    "name": "Dinky"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Dinky @ The All New Popeye Hour",
    "props": {
     "name": "Dinky"
@@ -3029,13 +3057,6 @@
    "key": "Dino (The Flintstones)",
    "props": {
     "name": "Dino"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Dino\") @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Dino\")"
    }
   },
   {
@@ -3085,6 +3106,13 @@
    "key": "Dismal Boggs @ The Smurfs (1981 TV series)",
    "props": {
     "name": "Dismal Boggs"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Ditto Master @ The Flintstone Kids",
+   "props": {
+    "name": "Ditto Master"
    }
   },
   {
@@ -3299,9 +3327,9 @@
   },
   {
    "label": "Character",
-   "key": "Dr. Cronkrock (in \"Be Patient @ The Flintstone Comedy Show",
+   "key": "Dr. Cronkrock @ The Flintstone Comedy Show",
    "props": {
-    "name": "Dr. Cronkrock (in \"Be Patient"
+    "name": "Dr. Cronkrock"
    }
   },
   {
@@ -3344,6 +3372,13 @@
    "key": "Dr. Hunter @ The Littles (TV series)",
    "props": {
     "name": "Dr. Hunter"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Dr. Icemare @ The Flintstone Kids",
+   "props": {
+    "name": "Dr. Icemare"
    }
   },
   {
@@ -3467,9 +3502,9 @@
   },
   {
    "label": "Character",
-   "key": "Dragonasaurus (in \"The Incredible Hunk\" @ The Flintstone Comedy Show",
+   "key": "Dragonasaurus @ The Flintstone Comedy Show",
    "props": {
-    "name": "Dragonasaurus (in \"The Incredible Hunk\""
+    "name": "Dragonasaurus"
    }
   },
   {
@@ -3586,9 +3621,9 @@
   },
   {
    "label": "Character",
-   "key": "Dusty Rubble (in \"Dusty Disappears\" @ The Flintstone Kids",
+   "key": "Dusty Rubble @ The Flintstone Kids",
    "props": {
-    "name": "Dusty Rubble (in \"Dusty Disappears\""
+    "name": "Dusty Rubble"
    }
   },
   {
@@ -4237,9 +4272,9 @@
   },
   {
    "label": "Character",
-   "key": "Fluffy (in \"Dreamchip's Cur Wash\" @ The Flintstone Kids",
+   "key": "Fluffy @ The Flintstone Kids",
    "props": {
-    "name": "Fluffy (in \"Dreamchip's Cur Wash\""
+    "name": "Fluffy"
    }
   },
   {
@@ -4302,7 +4337,7 @@
    "label": "Character",
    "key": "Fozzie Bear",
    "props": {
-    "name": "Adult Fozzie (looped dialogue"
+    "name": "Adult Fozzie"
    }
   },
   {
@@ -4380,13 +4415,6 @@
    "key": "Fred Jones (Scooby-Doo)",
    "props": {
     "name": "Fred Jones"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Fred\") @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Fred\")"
    }
   },
   {
@@ -4527,6 +4555,13 @@
    "key": "Geek @ The Little Clowns of Happytown",
    "props": {
     "name": "Geek"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Gemini @ Thundarr the Barbarian",
+   "props": {
+    "name": "Gemini"
    }
   },
   {
@@ -4741,13 +4776,6 @@
   },
   {
    "label": "Character",
-   "key": "Go Smurfs\") @ The Smurfs (1981 TV series)",
-   "props": {
-    "name": "Go Smurfs\")"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Gobo Fraggle @ Fraggle Rock: The Animated Series",
    "props": {
     "name": "Gobo Fraggle"
@@ -4779,13 +4807,6 @@
    "key": "Goldie O'Gilt",
    "props": {
     "name": "Glittering Goldie"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Gone Tomorrow\") @ The Flintstone Kids",
-   "props": {
-    "name": "Gone Tomorrow\")"
    }
   },
   {
@@ -4853,9 +4874,9 @@
   },
   {
    "label": "Character",
-   "key": "Gourdy (in \"Farmer's Genii\" @ The Smurfs (1981 TV series)",
+   "key": "Gourdy @ The Smurfs (1981 TV series)",
    "props": {
-    "name": "Gourdy (in \"Farmer's Genii\""
+    "name": "Gourdy"
    }
   },
   {
@@ -4975,6 +4996,13 @@
    "key": "Grandpa Smurf @ The Smurfs (1981 TV series)",
    "props": {
     "name": "Grandpa Smurf"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Grandpa Stoney Flintstone @ The Flintstone Kids",
+   "props": {
+    "name": "Grandpa Stoney Flintstone"
    }
   },
   {
@@ -5616,13 +5644,6 @@
   },
   {
    "label": "Character",
-   "key": "I Can Do Betty\") @ The Flintstone Kids",
-   "props": {
-    "name": "I Can Do Betty\")"
-   }
-  },
-  {
-   "label": "Character",
    "key": "IG-88 @ Star Wars: Droids",
    "props": {
     "name": "IG-88"
@@ -5996,14 +6017,7 @@
    "label": "Character",
    "key": "John Muir",
    "props": {
-    "name": "John Muir (in The Smithsonian"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Jokey Smurf (in \"The Smurfette\" @ The Smurfs (1981 TV series)",
-   "props": {
-    "name": "Jokey Smurf (in \"The Smurfette\""
+    "name": "John Muir"
    }
   },
   {
@@ -6185,7 +6199,7 @@
    "label": "Character",
    "key": "Kermit the Frog",
    "props": {
-    "name": "Adult Kermit (looped dialogue"
+    "name": "Adult Kermit"
    }
   },
   {
@@ -6193,6 +6207,13 @@
    "key": "Keswick @ The Smurfs (1981 TV series)",
    "props": {
     "name": "Keswick"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Kevin Keene @ Captain N: The Game Master",
+   "props": {
+    "name": "Kevin Keene"
    }
   },
   {
@@ -6948,7 +6969,7 @@
    "label": "Character",
    "key": "Luigi (character)",
    "props": {
-    "name": "Luigi (both live-action"
+    "name": "Luigi"
    }
   },
   {
@@ -7023,9 +7044,9 @@
   },
   {
    "label": "Character",
-   "key": "Madame Hildegarde (in \"Stop @ The Smurfs (1981 TV series)",
+   "key": "Madame Hildegarde @ The Smurfs (1981 TV series)",
    "props": {
-    "name": "Madame Hildegarde (in \"Stop"
+    "name": "Madame Hildegarde"
    }
   },
   {
@@ -7107,9 +7128,9 @@
   },
   {
    "label": "Character",
-   "key": "Malakov (in \"Dancing Bear\" @ The Smurfs (1981 TV series)",
+   "key": "Malakov @ The Smurfs (1981 TV series)",
    "props": {
-    "name": "Malakov (in \"Dancing Bear\""
+    "name": "Malakov"
    }
   },
   {
@@ -7249,7 +7270,7 @@
    "label": "Character",
    "key": "Mario",
    "props": {
-    "name": "Mario (both live-action"
+    "name": "Mario"
    }
   },
   {
@@ -7926,9 +7947,9 @@
   },
   {
    "label": "Character",
-   "key": "Morlock (in \"The Prince @ The Smurfs (1981 TV series)",
+   "key": "Morlock @ The Smurfs (1981 TV series)",
    "props": {
-    "name": "Morlock (in \"The Prince"
+    "name": "Morlock"
    }
   },
   {
@@ -8038,9 +8059,9 @@
   },
   {
    "label": "Character",
-   "key": "Mr. Billy Bad (\"Captain Caveman @ The Flintstone Kids",
+   "key": "Mr. Billy Bad @ The Flintstone Kids",
    "props": {
-    "name": "Mr. Billy Bad (\"Captain Caveman"
+    "name": "Mr. Billy Bad"
    }
   },
   {
@@ -8913,6 +8934,13 @@
   },
   {
    "label": "Character",
+   "key": "O.K. Simpstone @ The Flintstone Comedy Show",
+   "props": {
+    "name": "O.K. Simpstone"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Octagon @ Thundarr the Barbarian",
    "props": {
     "name": "Octagon"
@@ -9032,9 +9060,9 @@
   },
   {
    "label": "Character",
-   "key": "Oon (alternate @ Jayce and the Wheeled Warriors",
+   "key": "Oon @ Jayce and the Wheeled Warriors",
    "props": {
-    "name": "Oon (alternate"
+    "name": "Oon"
    }
   },
   {
@@ -9326,6 +9354,13 @@
   },
   {
    "label": "Character",
+   "key": "Pearl Slaghoople @ The Flintstone Kids",
+   "props": {
+    "name": "Pearl Slaghoople"
+   }
+  },
+  {
+   "label": "Character",
    "key": "Pebbles Flintstone",
    "props": {
     "name": "Pebbles Flintstone"
@@ -9424,9 +9459,9 @@
   },
   {
    "label": "Character",
-   "key": "Perfect Man (in \"Hero Today @ The Flintstone Kids",
+   "key": "Perfect Man @ The Flintstone Kids",
    "props": {
-    "name": "Perfect Man (in \"Hero Today"
+    "name": "Perfect Man"
    }
   },
   {
@@ -9697,9 +9732,9 @@
   },
   {
    "label": "Character",
-   "key": "Police Commissioner (\"Captain Caveman @ The Flintstone Kids",
+   "key": "Police Commissioner @ The Flintstone Kids",
    "props": {
-    "name": "Police Commissioner (\"Captain Caveman"
+    "name": "Police Commissioner"
    }
   },
   {
@@ -9998,9 +10033,9 @@
   },
   {
    "label": "Character",
-   "key": "Professor Norman Dweeb (seasons 4 @ The Real Ghostbusters",
+   "key": "Professor Norman Dweeb @ The Real Ghostbusters",
    "props": {
-    "name": "Professor Norman Dweeb (seasons 4"
+    "name": "Professor Norman Dweeb"
    }
   },
   {
@@ -10040,13 +10075,6 @@
   },
   {
    "label": "Character",
-   "key": "Pterodactyl (in \"R.V. Fever\" @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Pterodactyl (in \"R.V. Fever\""
-   }
-  },
-  {
-   "label": "Character",
    "key": "Pterodactyl @ The Flintstone Comedy Show",
    "props": {
     "name": "Pterodactyl"
@@ -10071,13 +10099,6 @@
    "key": "Puggsy @ The Plastic Man Comedy/Adventure Show",
    "props": {
     "name": "Puggsy"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Punishment\" @ The Flintstone Kids",
-   "props": {
-    "name": "Punishment\""
    }
   },
   {
@@ -10467,13 +10488,6 @@
   },
   {
    "label": "Character",
-   "key": "Red (in \"Barney @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Red (in \"Barney"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Red @ Dink, the Little Dinosaur",
    "props": {
     "name": "Red"
@@ -10482,6 +10496,13 @@
   {
    "label": "Character",
    "key": "Red @ The California Raisin Show",
+   "props": {
+    "name": "Red"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Red @ The Flintstone Comedy Show",
    "props": {
     "name": "Red"
    }
@@ -10635,9 +10656,9 @@
   },
   {
    "label": "Character",
-   "key": "Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)",
+   "key": "Rick Marshall @ Land of the Lost (1974 TV series)",
    "props": {
-    "name": "Rick Marshall (seasons 1"
+    "name": "Rick Marshall"
    }
   },
   {
@@ -11986,20 +12007,6 @@
   },
   {
    "label": "Character",
-   "key": "Son\" segment) @ The Flintstone Kids",
-   "props": {
-    "name": "Son\" segment)"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Son\" segments) @ The Flintstone Kids",
-   "props": {
-    "name": "Son\" segments)"
-   }
-  },
-  {
-   "label": "Character",
    "key": "Sonja @ Heathcliff (1980 TV series)",
    "props": {
     "name": "Sonja"
@@ -12133,13 +12140,6 @@
   },
   {
    "label": "Character",
-   "key": "Spike (in \"Yard Wars\" @ The Flintstone Kids",
-   "props": {
-    "name": "Spike (in \"Yard Wars\""
-   }
-  },
-  {
-   "label": "Character",
    "key": "Spike @ Fred and Barney Meet the Shmoo",
    "props": {
     "name": "Spike"
@@ -12169,6 +12169,13 @@
   {
    "label": "Character",
    "key": "Spike @ Potato Head Kids",
+   "props": {
+    "name": "Spike"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Spike @ The Flintstone Kids",
    "props": {
     "name": "Spike"
    }
@@ -12896,6 +12903,13 @@
   },
   {
    "label": "Character",
+   "key": "The Lone Ranger @ The Tarzan/Lone Ranger Adventure Hour",
+   "props": {
+    "name": "The Lone Ranger"
+   }
+  },
+  {
+   "label": "Character",
    "key": "The Master Blaster @ Kidd Video",
    "props": {
     "name": "The Master Blaster"
@@ -12990,13 +13004,6 @@
    "key": "Theodore Seville @ Alvin and the Chipmunks (1983 TV series)",
    "props": {
     "name": "Theodore Seville"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "There's a Creep\") @ The Plastic Man Comedy/Adventure Show",
-   "props": {
-    "name": "There's a Creep\")"
    }
   },
   {
@@ -13309,9 +13316,9 @@
   },
   {
    "label": "Character",
-   "key": "Trash Man (in \"Grime @ The Flintstone Kids",
+   "key": "Trash Man @ The Flintstone Kids",
    "props": {
-    "name": "Trash Man (in \"Grime"
+    "name": "Trash Man"
    }
   },
   {
@@ -13463,9 +13470,9 @@
   },
   {
    "label": "Character",
-   "key": "Tye (in \"Harvest of Doom\" @ Thundarr the Barbarian",
+   "key": "Tye @ Thundarr the Barbarian",
    "props": {
-    "name": "Tye (in \"Harvest of Doom\""
+    "name": "Tye"
    }
   },
   {
@@ -13827,16 +13834,9 @@
   },
   {
    "label": "Character",
-   "key": "Weathergirl (in \"Stormfront @ The Flintstone Comedy Show",
+   "key": "Weathergirl @ The Flintstone Comedy Show",
    "props": {
-    "name": "Weathergirl (in \"Stormfront"
-   }
-  },
-  {
-   "label": "Character",
-   "key": "Weathergirl\") @ The Flintstone Comedy Show",
-   "props": {
-    "name": "Weathergirl\")"
+    "name": "Weathergirl"
    }
   },
   {
@@ -13869,9 +13869,9 @@
   },
   {
    "label": "Character",
-   "key": "Weed (in \"The Weed\" @ The Plastic Man Comedy/Adventure Show",
+   "key": "Weed @ The Plastic Man Comedy/Adventure Show",
    "props": {
-    "name": "Weed (in \"The Weed\""
+    "name": "Weed"
    }
   },
   {
@@ -14264,6 +14264,13 @@
    "key": "Yosh Shmenge @ Camp Candy",
    "props": {
     "name": "Yosh Shmenge"
+   }
+  },
+  {
+   "label": "Character",
+   "key": "Yuckster @ The Flintstone Kids",
+   "props": {
+    "name": "Yuckster"
    }
   },
   {
@@ -22608,6 +22615,13 @@
    "key": "Richard Donat",
    "props": {
     "name": "Richard Donat"
+   }
+  },
+  {
+   "label": "Person",
+   "key": "Richard Erdman",
+   "props": {
+    "name": "Richard Erdman"
    }
   },
   {
@@ -37628,7 +37642,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Adella (in \"Stop @ The Smurfs (1981 TV series)",
+   "from": "Adella @ The Smurfs (1981 TV series)",
    "to_label": "Show",
    "to": "The Smurfs (1981 TV series)",
    "props": {
@@ -37933,6 +37947,16 @@
    "to": "Little Muppet Monsters",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Little_Muppet_Monsters"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Animal Control Officer @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -39378,6 +39402,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Blue Eyes @ The Smurfs (1981 TV series)",
+   "to_label": "Show",
+   "to": "The Smurfs (1981 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Blue Falcon @ Laff-A-Lympics",
    "to_label": "Show",
    "to": "Laff-A-Lympics",
@@ -39723,6 +39757,16 @@
    "to": "McGee and Me!",
    "props": {
     "source": "https://en.wikipedia.org/wiki/McGee_and_Me%21"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Brad McBricker @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -40528,17 +40572,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Cavemouse (\"Dino @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Cavemouse\" segments\") @ The Flintstone Comedy Show",
+   "from": "Cavemouse @ The Flintstone Comedy Show",
    "to_label": "Show",
    "to": "The Flintstone Comedy Show",
    "props": {
@@ -40608,21 +40642,21 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Charlie (in \"Barney @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Charlie @ Muppet Babies (1984 TV series)",
    "to_label": "Show",
    "to": "Muppet Babies (1984 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Muppet_Babies_%281984_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Charlie @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -41088,6 +41122,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Clyde @ The Plastic Man Comedy/Adventure Show",
+   "to_label": "Show",
+   "to": "The Plastic Man Comedy/Adventure Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Coby Toda @ Star Wars: Droids",
    "to_label": "Show",
    "to": "Star Wars: Droids",
@@ -41173,16 +41217,6 @@
    "to": "The Plastic Man Comedy/Adventure Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Conrad spelled backwards) @ The Tarzan/Lone Ranger Adventure Hour",
-   "to_label": "Show",
-   "to": "The Tarzan/Lone Ranger Adventure Hour",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Tarzan/Lone_Ranger_Adventure_Hour"
    }
   },
   {
@@ -41838,6 +41872,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Denisa @ The Smurfs (1981 TV series)",
+   "to_label": "Show",
+   "to": "The Smurfs (1981 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Dennis Mitchell @ Dennis the Menace (1986 TV series)",
    "to_label": "Show",
    "to": "Dennis the Menace (1986 TV series)",
@@ -41968,6 +42012,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Dinky @ Pac-Man (TV series)",
+   "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Dinky @ The All New Popeye Hour",
    "to_label": "Show",
    "to": "The All New Popeye Hour",
@@ -42038,16 +42092,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Dino\") @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Dino's Mother @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
@@ -42113,6 +42157,16 @@
    "to": "The Smurfs (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Ditto Master @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -42418,7 +42472,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Dr. Cronkrock (in \"Be Patient @ The Flintstone Comedy Show",
+   "from": "Dr. Cronkrock @ The Flintstone Comedy Show",
    "to_label": "Show",
    "to": "The Flintstone Comedy Show",
    "props": {
@@ -42483,6 +42537,16 @@
    "to": "The Littles (TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Littles_%28TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Dr. Icemare @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -42658,7 +42722,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Dragonasaurus (in \"The Incredible Hunk\" @ The Flintstone Comedy Show",
+   "from": "Dragonasaurus @ The Flintstone Comedy Show",
    "to_label": "Show",
    "to": "The Flintstone Comedy Show",
    "props": {
@@ -42828,7 +42892,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Dusty Rubble (in \"Dusty Disappears\" @ The Flintstone Kids",
+   "from": "Dusty Rubble @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
    "props": {
@@ -43758,7 +43822,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Fluffy (in \"Dreamchip's Cur Wash\" @ The Flintstone Kids",
+   "from": "Fluffy @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
    "props": {
@@ -44028,16 +44092,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Fred\") @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Freda Fusterman @ ALF: The Animated Series",
    "to_label": "Show",
    "to": "ALF: The Animated Series",
@@ -44233,6 +44287,16 @@
    "to": "The Little Clowns of Happytown",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Little_Clowns_of_Happytown"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Gemini @ Thundarr the Barbarian",
+   "to_label": "Show",
+   "to": "Thundarr the Barbarian",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian"
    }
   },
   {
@@ -44548,16 +44612,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Go Smurfs\") @ The Smurfs (1981 TV series)",
-   "to_label": "Show",
-   "to": "The Smurfs (1981 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Gobo Fraggle @ Fraggle Rock: The Animated Series",
    "to_label": "Show",
    "to": "Fraggle Rock: The Animated Series",
@@ -44603,16 +44657,6 @@
    "to": "DuckTales (1987 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/DuckTales_%281987_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Gone Tomorrow\") @ The Flintstone Kids",
-   "to_label": "Show",
-   "to": "The Flintstone Kids",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -44708,7 +44752,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Gourdy (in \"Farmer's Genii\" @ The Smurfs (1981 TV series)",
+   "from": "Gourdy @ The Smurfs (1981 TV series)",
    "to_label": "Show",
    "to": "The Smurfs (1981 TV series)",
    "props": {
@@ -44883,6 +44927,16 @@
    "to": "The Smurfs (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Grandpa Stoney Flintstone @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -45808,16 +45862,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "I Can Do Betty\") @ The Flintstone Kids",
-   "to_label": "Show",
-   "to": "The Flintstone Kids",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "IG-88 @ Star Wars: Droids",
    "to_label": "Show",
    "to": "Star Wars: Droids",
@@ -46358,16 +46402,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Jokey Smurf (in \"The Smurfette\" @ The Smurfs (1981 TV series)",
-   "to_label": "Show",
-   "to": "The Smurfs (1981 TV series)",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Jokey Smurf @ The Smurfs (1981 TV series)",
    "to_label": "Show",
    "to": "The Smurfs (1981 TV series)",
@@ -46643,6 +46677,16 @@
    "to": "The Smurfs (1981 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Kevin Keene @ Captain N: The Game Master",
+   "to_label": "Show",
+   "to": "Captain N: The Game Master",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
    }
   },
   {
@@ -47828,7 +47872,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Madame Hildegarde (in \"Stop @ The Smurfs (1981 TV series)",
+   "from": "Madame Hildegarde @ The Smurfs (1981 TV series)",
    "to_label": "Show",
    "to": "The Smurfs (1981 TV series)",
    "props": {
@@ -47948,7 +47992,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Malakov (in \"Dancing Bear\" @ The Smurfs (1981 TV series)",
+   "from": "Malakov @ The Smurfs (1981 TV series)",
    "to_label": "Show",
    "to": "The Smurfs (1981 TV series)",
    "props": {
@@ -49118,7 +49162,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Morlock (in \"The Prince @ The Smurfs (1981 TV series)",
+   "from": "Morlock @ The Smurfs (1981 TV series)",
    "to_label": "Show",
    "to": "The Smurfs (1981 TV series)",
    "props": {
@@ -49278,7 +49322,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Mr. Billy Bad (\"Captain Caveman @ The Flintstone Kids",
+   "from": "Mr. Billy Bad @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
    "props": {
@@ -50528,6 +50572,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "O.K. Simpstone @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Octagon @ Thundarr the Barbarian",
    "to_label": "Show",
    "to": "Thundarr the Barbarian",
@@ -50698,7 +50752,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Oon (alternate @ Jayce and the Wheeled Warriors",
+   "from": "Oon @ Jayce and the Wheeled Warriors",
    "to_label": "Show",
    "to": "Jayce and the Wheeled Warriors",
    "props": {
@@ -51118,6 +51172,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "Pearl Slaghoople @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "Pebbles Flintstone",
    "to_label": "Show",
    "to": "Fred and Barney Meet the Shmoo",
@@ -51278,7 +51342,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Perfect Man (in \"Hero Today @ The Flintstone Kids",
+   "from": "Perfect Man @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
    "props": {
@@ -51668,7 +51732,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Police Commissioner (\"Captain Caveman @ The Flintstone Kids",
+   "from": "Police Commissioner @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
    "props": {
@@ -52098,7 +52162,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Professor Norman Dweeb (seasons 4 @ The Real Ghostbusters",
+   "from": "Professor Norman Dweeb @ The Real Ghostbusters",
    "to_label": "Show",
    "to": "The Real Ghostbusters",
    "props": {
@@ -52158,16 +52222,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Pterodactyl (in \"R.V. Fever\" @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Pterodactyl @ The Flintstone Comedy Show",
    "to_label": "Show",
    "to": "The Flintstone Comedy Show",
@@ -52203,16 +52257,6 @@
    "to": "The Plastic Man Comedy/Adventure Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Punishment\" @ The Flintstone Kids",
-   "to_label": "Show",
-   "to": "The Flintstone Kids",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -52768,16 +52812,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Red (in \"Barney @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Red @ Dink, the Little Dinosaur",
    "to_label": "Show",
    "to": "Dink, the Little Dinosaur",
@@ -52793,6 +52827,16 @@
    "to": "The California Raisin Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_California_Raisin_Show"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Red @ The Flintstone Comedy Show",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -53008,7 +53052,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)",
+   "from": "Rick Marshall @ Land of the Lost (1974 TV series)",
    "to_label": "Show",
    "to": "Land of the Lost (1974 TV series)",
    "props": {
@@ -55018,26 +55062,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Son\" segment) @ The Flintstone Kids",
-   "to_label": "Show",
-   "to": "The Flintstone Kids",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Son\" segments) @ The Flintstone Kids",
-   "to_label": "Show",
-   "to": "The Flintstone Kids",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Sonja @ Heathcliff (1980 TV series)",
    "to_label": "Show",
    "to": "Heathcliff (1980 TV series)",
@@ -55228,16 +55252,6 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Spike (in \"Yard Wars\" @ The Flintstone Kids",
-   "to_label": "Show",
-   "to": "The Flintstone Kids",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
    "from": "Spike @ Fred and Barney Meet the Shmoo",
    "to_label": "Show",
    "to": "Fred and Barney Meet the Shmoo",
@@ -55283,6 +55297,16 @@
    "to": "Potato Head Kids",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Potato_Head_Kids"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Spike @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -56318,6 +56342,16 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
+   "from": "The Lone Ranger @ The Tarzan/Lone Ranger Adventure Hour",
+   "to_label": "Show",
+   "to": "The Tarzan/Lone Ranger Adventure Hour",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Tarzan/Lone_Ranger_Adventure_Hour"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
    "from": "The Master Blaster @ Kidd Video",
    "to_label": "Show",
    "to": "Kidd Video",
@@ -56453,16 +56487,6 @@
    "to": "Alvin and the Chipmunks (1983 TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Alvin_and_the_Chipmunks_%281983_TV_series%29"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "There's a Creep\") @ The Plastic Man Comedy/Adventure Show",
-   "to_label": "Show",
-   "to": "The Plastic Man Comedy/Adventure Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
    }
   },
   {
@@ -56918,7 +56942,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Trash Man (in \"Grime @ The Flintstone Kids",
+   "from": "Trash Man @ The Flintstone Kids",
    "to_label": "Show",
    "to": "The Flintstone Kids",
    "props": {
@@ -57138,7 +57162,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Tye (in \"Harvest of Doom\" @ Thundarr the Barbarian",
+   "from": "Tye @ Thundarr the Barbarian",
    "to_label": "Show",
    "to": "Thundarr the Barbarian",
    "props": {
@@ -57658,17 +57682,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Weathergirl (in \"Stormfront @ The Flintstone Comedy Show",
-   "to_label": "Show",
-   "to": "The Flintstone Comedy Show",
-   "props": {
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "APPEARS_IN",
-   "from_label": "Character",
-   "from": "Weathergirl\") @ The Flintstone Comedy Show",
+   "from": "Weathergirl @ The Flintstone Comedy Show",
    "to_label": "Show",
    "to": "The Flintstone Comedy Show",
    "props": {
@@ -57718,7 +57732,7 @@
   {
    "type": "APPEARS_IN",
    "from_label": "Character",
-   "from": "Weed (in \"The Weed\" @ The Plastic Man Comedy/Adventure Show",
+   "from": "Weed @ The Plastic Man Comedy/Adventure Show",
    "to_label": "Show",
    "to": "The Plastic Man Comedy/Adventure Show",
    "props": {
@@ -58323,6 +58337,16 @@
    "to": "Camp Candy",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Camp_Candy"
+   }
+  },
+  {
+   "type": "APPEARS_IN",
+   "from_label": "Character",
+   "from": "Yuckster @ The Flintstone Kids",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -78408,6 +78432,16 @@
   {
    "type": "VOICED_IN",
    "from_label": "Person",
+   "from": "Aron Kincaid",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
    "from": "Arsenio Hall",
    "to_label": "Show",
    "to": "The Real Ghostbusters",
@@ -79973,6 +80007,16 @@
    "to": "Super Friends: The Legendary Super Powers Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Super_Friends%3A_The_Legendary_Super_Powers_Show"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Buster Jones",
+   "to_label": "Show",
+   "to": "The Flintstone Comedy Show",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -86270,6 +86314,16 @@
    "from_label": "Person",
    "from": "Howard Morris",
    "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Howard Morris",
+   "to_label": "Show",
    "to": "The Further Adventures of SuperTed",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Further_Adventures_of_SuperTed"
@@ -86913,6 +86967,16 @@
    "to": "The Flintstone Comedy Show",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Jean Vander Pyl",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -88540,6 +88604,16 @@
    "from_label": "Person",
    "from": "Julie McWhirter",
    "to_label": "Show",
+   "to": "Pac-Man (TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Julie McWhirter",
+   "to_label": "Show",
    "to": "Pandamonium (TV series)",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Pandamonium_%28TV_series%29"
@@ -88993,6 +89067,16 @@
    "to": "The Real Ghostbusters",
    "props": {
     "source": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Katie Leigh",
+   "to_label": "Show",
+   "to": "The Smurfs (1981 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
    }
   },
   {
@@ -93408,6 +93492,16 @@
   {
    "type": "VOICED_IN",
    "from_label": "Person",
+   "from": "Patty Maloney",
+   "to_label": "Show",
+   "to": "The Smurfs (1981 TV series)",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
    "from": "Paul Chato",
    "to_label": "Show",
    "to": "Star Wars: Ewoks",
@@ -94628,6 +94722,16 @@
   {
    "type": "VOICED_IN",
    "from_label": "Person",
+   "from": "Richard Erdman",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
    "from": "Richard Felgate",
    "to_label": "Show",
    "to": "The Bluffers",
@@ -95483,6 +95587,16 @@
    "to": "Shirt Tales",
    "props": {
     "source": "https://en.wikipedia.org/wiki/Shirt_Tales"
+   }
+  },
+  {
+   "type": "VOICED_IN",
+   "from_label": "Person",
+   "from": "Ronnie Schell",
+   "to_label": "Show",
+   "to": "The Flintstone Kids",
+   "props": {
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -99680,6 +99794,19 @@
   {
    "type": "VOICES",
    "from_label": "Person",
+   "from": "Aron Kincaid",
+   "to_label": "Character",
+   "to": "Brad McBricker @ The Flintstone Kids",
+   "props": {
+    "shows": [
+     "The Flintstone Kids"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
    "from": "Arsenio Hall",
    "to_label": "Character",
    "to": "Winston Zeddemore",
@@ -99890,7 +100017,7 @@
    "from_label": "Person",
    "from": "B. J. Ward (actress)",
    "to_label": "Character",
-   "to": "Dusty Rubble (in \"Dusty Disappears\" @ The Flintstone Kids",
+   "to": "Dusty Rubble @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -101250,6 +101377,19 @@
      "Defenders of the Earth"
     ],
     "source": "https://en.wikipedia.org/wiki/Defenders_of_the_Earth"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Buster Jones",
+   "to_label": "Character",
+   "to": "O.K. Simpstone @ The Flintstone Comedy Show",
+   "props": {
+    "shows": [
+     "The Flintstone Comedy Show"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -106084,12 +106224,12 @@
    "from_label": "Person",
    "from": "Frank Welker",
    "to_label": "Character",
-   "to": "Charlie (in \"Barney @ The Flintstone Comedy Show",
+   "to": "Charlie @ Muppet Babies (1984 TV series)",
    "props": {
     "shows": [
-     "The Flintstone Comedy Show"
+     "Muppet Babies (1984 TV series)"
     ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+    "source": "https://en.wikipedia.org/wiki/Muppet_Babies_%281984_TV_series%29"
    }
   },
   {
@@ -106097,12 +106237,12 @@
    "from_label": "Person",
    "from": "Frank Welker",
    "to_label": "Character",
-   "to": "Charlie @ Muppet Babies (1984 TV series)",
+   "to": "Charlie @ The Flintstone Comedy Show",
    "props": {
     "shows": [
-     "Muppet Babies (1984 TV series)"
+     "The Flintstone Comedy Show"
     ],
-    "source": "https://en.wikipedia.org/wiki/Muppet_Babies_%281984_TV_series%29"
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -106513,7 +106653,7 @@
    "from_label": "Person",
    "from": "Frank Welker",
    "to_label": "Character",
-   "to": "Fluffy (in \"Dreamchip's Cur Wash\" @ The Flintstone Kids",
+   "to": "Fluffy @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -106676,19 +106816,6 @@
      "Kissyfur"
     ],
     "source": "https://en.wikipedia.org/wiki/Kissyfur"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Frank Welker",
-   "to_label": "Character",
-   "to": "I Can Do Betty\") @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -107556,7 +107683,7 @@
    "from_label": "Person",
    "from": "Frank Welker",
    "to_label": "Character",
-   "to": "Spike (in \"Yard Wars\" @ The Flintstone Kids",
+   "to": "Spike @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -109458,6 +109585,19 @@
    "from_label": "Person",
    "from": "Henry Corden",
    "to_label": "Character",
+   "to": "Gemini @ Thundarr the Barbarian",
+   "props": {
+    "shows": [
+     "Thundarr the Barbarian"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thundarr_the_Barbarian"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Henry Corden",
+   "to_label": "Character",
    "to": "Grako @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
@@ -109880,6 +110020,19 @@
      "The Adventures of Teddy Ruxpin"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Adventures_of_Teddy_Ruxpin"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Howard Morris",
+   "to_label": "Character",
+   "to": "Grandpa Stoney Flintstone @ The Flintstone Kids",
+   "props": {
+    "shows": [
+     "The Flintstone Kids"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -110615,6 +110768,19 @@
    "from_label": "Person",
    "from": "Jean Vander Pyl",
    "to_label": "Character",
+   "to": "Pearl Slaghoople @ The Flintstone Kids",
+   "props": {
+    "shows": [
+     "The Flintstone Kids"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Jean Vander Pyl",
+   "to_label": "Character",
    "to": "Pebbles Flintstone",
    "props": {
     "shows": [
@@ -110734,7 +110900,7 @@
    "from_label": "Person",
    "from": "Jeff Altman",
    "to_label": "Character",
-   "to": "Professor Norman Dweeb (seasons 4 @ The Real Ghostbusters",
+   "to": "Professor Norman Dweeb @ The Real Ghostbusters",
    "props": {
     "shows": [
      "The Real Ghostbusters"
@@ -112229,6 +112395,19 @@
    "from_label": "Person",
    "from": "John Stephenson (actor)",
    "to_label": "Character",
+   "to": "Clyde @ The Plastic Man Comedy/Adventure Show",
+   "props": {
+    "shows": [
+     "The Plastic Man Comedy/Adventure Show"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "John Stephenson (actor)",
+   "to_label": "Character",
    "to": "Commander @ Casper and the Angels",
    "props": {
     "shows": [
@@ -112261,6 +112440,19 @@
      "The Super Globetrotters"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Super_Globetrotters"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "John Stephenson (actor)",
+   "to_label": "Character",
+   "to": "Ditto Master @ The Flintstone Kids",
+   "props": {
+    "shows": [
+     "The Flintstone Kids"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -112450,7 +112642,7 @@
    "from_label": "Person",
    "from": "John Stephenson (actor)",
    "to_label": "Character",
-   "to": "Malakov (in \"Dancing Bear\" @ The Smurfs (1981 TV series)",
+   "to": "Malakov @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -112827,20 +113019,7 @@
    "from_label": "Person",
    "from": "John Stephenson (actor)",
    "to_label": "Character",
-   "to": "There's a Creep\") @ The Plastic Man Comedy/Adventure Show",
-   "props": {
-    "shows": [
-     "The Plastic Man Comedy/Adventure Show"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Plastic_Man_Comedy/Adventure_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "John Stephenson (actor)",
-   "to_label": "Character",
-   "to": "Weed (in \"The Weed\" @ The Plastic Man Comedy/Adventure Show",
+   "to": "Weed @ The Plastic Man Comedy/Adventure Show",
    "props": {
     "shows": [
      "The Plastic Man Comedy/Adventure Show"
@@ -113425,6 +113604,19 @@
    "from_label": "Person",
    "from": "Julie McWhirter",
    "to_label": "Character",
+   "to": "Dinky @ Pac-Man (TV series)",
+   "props": {
+    "shows": [
+     "Pac-Man (TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pac-Man_%28TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Julie McWhirter",
+   "to_label": "Character",
    "to": "Eugene \"Porky\" Lee",
    "props": {
     "shows": [
@@ -113854,7 +114046,7 @@
    "from_label": "Person",
    "from": "Kath Soucie",
    "to_label": "Character",
-   "to": "Adella (in \"Stop @ The Smurfs (1981 TV series)",
+   "to": "Adella @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -113868,19 +114060,6 @@
    "from": "Kath Soucie",
    "to_label": "Character",
    "to": "Ali Baby @ The Smurfs (1981 TV series)",
-   "props": {
-    "shows": [
-     "The Smurfs (1981 TV series)"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Kath Soucie",
-   "to_label": "Character",
-   "to": "Go Smurfs\") @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -114029,6 +114208,19 @@
      "My Little Pony (TV series)"
     ],
     "source": "https://en.wikipedia.org/wiki/My_Little_Pony_%28TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Katie Leigh",
+   "to_label": "Character",
+   "to": "Denisa @ The Smurfs (1981 TV series)",
+   "props": {
+    "shows": [
+     "The Smurfs (1981 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
    }
   },
   {
@@ -114413,19 +114605,6 @@
    "from_label": "Person",
    "from": "Kenneth Mars",
    "to_label": "Character",
-   "to": "Punishment\" @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Kenneth Mars",
-   "to_label": "Character",
    "to": "Sgt. Turnbuckle @ Laverne & Shirley (1981 TV series)",
    "props": {
     "shows": [
@@ -114465,20 +114644,7 @@
    "from_label": "Person",
    "from": "Kenneth Mars",
    "to_label": "Character",
-   "to": "Son\" segments) @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Kenneth Mars",
-   "to_label": "Character",
-   "to": "Trash Man (in \"Grime @ The Flintstone Kids",
+   "to": "Trash Man @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -115284,7 +115450,7 @@
    "from_label": "Person",
    "from": "Lennie Weinrib",
    "to_label": "Character",
-   "to": "Police Commissioner (\"Captain Caveman @ The Flintstone Kids",
+   "to": "Police Commissioner @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -115342,19 +115508,6 @@
      "The Flintstone Comedy Show"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Lennie Weinrib",
-   "to_label": "Character",
-   "to": "Son\" segment) @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -116220,7 +116373,7 @@
    "from_label": "Person",
    "from": "Luba Goy",
    "to_label": "Character",
-   "to": "Oon (alternate @ Jayce and the Wheeled Warriors",
+   "to": "Oon @ Jayce and the Wheeled Warriors",
    "props": {
     "shows": [
      "Jayce and the Wheeled Warriors"
@@ -116688,20 +116841,7 @@
    "from_label": "Person",
    "from": "Marilyn Schreffler",
    "to_label": "Character",
-   "to": "Weathergirl (in \"Stormfront @ The Flintstone Comedy Show",
-   "props": {
-    "shows": [
-     "The Flintstone Comedy Show"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Marilyn Schreffler",
-   "to_label": "Character",
-   "to": "Weathergirl\") @ The Flintstone Comedy Show",
+   "to": "Weathergirl @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -117052,7 +117192,7 @@
    "from_label": "Person",
    "from": "Marvin Kaplan",
    "to_label": "Character",
-   "to": "Gourdy (in \"Farmer's Genii\" @ The Smurfs (1981 TV series)",
+   "to": "Gourdy @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -117065,7 +117205,7 @@
    "from_label": "Person",
    "from": "Mary Jo Catlett",
    "to_label": "Character",
-   "to": "Go Smurfs\") @ The Smurfs (1981 TV series)",
+   "to": "Madame Hildegarde @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -117076,14 +117216,14 @@
   {
    "type": "VOICES",
    "from_label": "Person",
-   "from": "Mary Jo Catlett",
+   "from": "Matt Hill",
    "to_label": "Character",
-   "to": "Madame Hildegarde (in \"Stop @ The Smurfs (1981 TV series)",
+   "to": "Kevin Keene @ Captain N: The Game Master",
    "props": {
     "shows": [
-     "The Smurfs (1981 TV series)"
+     "Captain N: The Game Master"
     ],
-    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+    "source": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master"
    }
   },
   {
@@ -117305,7 +117445,7 @@
    "from_label": "Person",
    "from": "Mel Blanc",
    "to_label": "Character",
-   "to": "Dragonasaurus (in \"The Incredible Hunk\" @ The Flintstone Comedy Show",
+   "to": "Dragonasaurus @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -117435,25 +117575,12 @@
    "from_label": "Person",
    "from": "Mel Blanc",
    "to_label": "Character",
-   "to": "Pterodactyl (in \"R.V. Fever\" @ The Flintstone Comedy Show",
+   "to": "Pterodactyl @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Mel Blanc",
-   "to_label": "Character",
-   "to": "Son\" segment) @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -117981,7 +118108,7 @@
    "from_label": "Person",
    "from": "Michael Bell (actor)",
    "to_label": "Character",
-   "to": "Mr. Billy Bad (\"Captain Caveman @ The Flintstone Kids",
+   "to": "Mr. Billy Bad @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -118052,19 +118179,6 @@
      "Rubik, the Amazing Cube"
     ],
     "source": "https://en.wikipedia.org/wiki/Rubik%2C_the_Amazing_Cube"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Michael Bell (actor)",
-   "to_label": "Character",
-   "to": "Son\" segment) @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -118410,7 +118524,7 @@
    "from_label": "Person",
    "from": "Michael Rye",
    "to_label": "Character",
-   "to": "Morlock (in \"The Prince @ The Smurfs (1981 TV series)",
+   "to": "Morlock @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -118891,7 +119005,7 @@
    "from_label": "Person",
    "from": "Nancy McKeon",
    "to_label": "Character",
-   "to": "Tye (in \"Harvest of Doom\" @ Thundarr the Barbarian",
+   "to": "Tye @ Thundarr the Barbarian",
    "props": {
     "shows": [
      "Thundarr the Barbarian"
@@ -119944,6 +120058,19 @@
    "from_label": "Person",
    "from": "Patty Maloney",
    "to_label": "Character",
+   "to": "Blue Eyes @ The Smurfs (1981 TV series)",
+   "props": {
+    "shows": [
+     "The Smurfs (1981 TV series)"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Patty Maloney",
+   "to_label": "Character",
    "to": "Darla Hood",
    "props": {
     "shows": [
@@ -120075,6 +120202,19 @@
    "from_label": "Person",
    "from": "Paul Winchell",
    "to_label": "Character",
+   "to": "Animal Control Officer @ The Flintstone Comedy Show",
+   "props": {
+    "shows": [
+     "The Flintstone Comedy Show"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Paul Winchell",
+   "to_label": "Character",
    "to": "Bad Blue Bart @ The Super Globetrotters",
    "props": {
     "shows": [
@@ -120101,20 +120241,7 @@
    "from_label": "Person",
    "from": "Paul Winchell",
    "to_label": "Character",
-   "to": "Dino\") @ The Flintstone Comedy Show",
-   "props": {
-    "shows": [
-     "The Flintstone Comedy Show"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Paul Winchell",
-   "to_label": "Character",
-   "to": "Dr. Cronkrock (in \"Be Patient @ The Flintstone Comedy Show",
+   "to": "Dr. Cronkrock @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -120146,19 +120273,6 @@
      "The Smurfs (1981 TV series)"
     ],
     "source": "https://en.wikipedia.org/wiki/The_Smurfs_%281981_TV_series%29"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Paul Winchell",
-   "to_label": "Character",
-   "to": "Fred\") @ The Flintstone Comedy Show",
-   "props": {
-    "shows": [
-     "The Flintstone Comedy Show"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
    }
   },
   {
@@ -121388,7 +121502,7 @@
    "from_label": "Person",
    "from": "René Auberjonois",
    "to_label": "Character",
-   "to": "Red (in \"Barney @ The Flintstone Comedy Show",
+   "to": "Red @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -121420,6 +121534,19 @@
      "Star Wars: Ewoks"
     ],
     "source": "https://en.wikipedia.org/wiki/Star_Wars%3A_Ewoks"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Richard Erdman",
+   "to_label": "Character",
+   "to": "Dr. Icemare @ The Flintstone Kids",
+   "props": {
+    "shows": [
+     "The Flintstone Kids"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -121518,20 +121645,7 @@
    "from_label": "Person",
    "from": "Rick Dees",
    "to_label": "Character",
-   "to": "Gone Tomorrow\") @ The Flintstone Kids",
-   "props": {
-    "shows": [
-     "The Flintstone Kids"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Rick Dees",
-   "to_label": "Character",
-   "to": "Perfect Man (in \"Hero Today @ The Flintstone Kids",
+   "to": "Perfect Man @ The Flintstone Kids",
    "props": {
     "shows": [
      "The Flintstone Kids"
@@ -122454,7 +122568,7 @@
    "from_label": "Person",
    "from": "Ronnie Schell",
    "to_label": "Character",
-   "to": "Jokey Smurf (in \"The Smurfette\" @ The Smurfs (1981 TV series)",
+   "to": "Jokey Smurf @ The Smurfs (1981 TV series)",
    "props": {
     "shows": [
      "The Smurfs (1981 TV series)"
@@ -122499,6 +122613,19 @@
      "Battle of the Planets"
     ],
     "source": "https://en.wikipedia.org/wiki/Battle_of_the_Planets"
+   }
+  },
+  {
+   "type": "VOICES",
+   "from_label": "Person",
+   "from": "Ronnie Schell",
+   "to_label": "Character",
+   "to": "Yuckster @ The Flintstone Kids",
+   "props": {
+    "shows": [
+     "The Flintstone Kids"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Kids"
    }
   },
   {
@@ -122701,20 +122828,7 @@
    "from_label": "Person",
    "from": "Russi Taylor",
    "to_label": "Character",
-   "to": "Cavemouse (\"Dino @ The Flintstone Comedy Show",
-   "props": {
-    "shows": [
-     "The Flintstone Comedy Show"
-    ],
-    "source": "https://en.wikipedia.org/wiki/The_Flintstone_Comedy_Show"
-   }
-  },
-  {
-   "type": "VOICES",
-   "from_label": "Person",
-   "from": "Russi Taylor",
-   "to_label": "Character",
-   "to": "Cavemouse\" segments\") @ The Flintstone Comedy Show",
+   "to": "Cavemouse @ The Flintstone Comedy Show",
    "props": {
     "shows": [
      "The Flintstone Comedy Show"
@@ -123728,7 +123842,7 @@
    "from_label": "Person",
    "from": "Spencer Milligan",
    "to_label": "Character",
-   "to": "Rick Marshall (seasons 1 @ Land of the Lost (1974 TV series)",
+   "to": "Rick Marshall @ Land of the Lost (1974 TV series)",
    "props": {
     "shows": [
      "Land of the Lost (1974 TV series)"
@@ -126055,7 +126169,7 @@
    "from_label": "Person",
    "from": "William Conrad",
    "to_label": "Character",
-   "to": "Conrad spelled backwards) @ The Tarzan/Lone Ranger Adventure Hour",
+   "to": "The Lone Ranger @ The Tarzan/Lone Ranger Adventure Hour",
    "props": {
     "shows": [
      "The Tarzan/Lone Ranger Adventure Hour"

@@ -271,6 +271,11 @@ def _characters(fragment: str) -> list[tuple[str, str | None]]:
         return f"\x00{len(links) - 1}\x00"
 
     held = LINK.sub(hold, drop_templates(fragment))
+    # Parentheticals go before the cut and split too (`Rick Marshall (seasons 1 and 2)`),
+    # innermost first, and so does one the voiced-by form left open.
+    while (unwrapped := re.sub(r"\([^()]*\)", "", held)) != held:
+        held = unwrapped
+    held = re.sub(r"\([^()]*$", "", held)
     held = re.split(r"\s+(?:–|—)\s+|:\s|\s-\s", held, maxsplit=1)[0]
     out = []
     for piece in re.split(r",|/|\band\b|;", held):
